@@ -1,34 +1,34 @@
 # Put the name of your locale in the same language
-Locale Name: 'Türkçe'
+Locale Name: "Türkçe"
 
 # Webkit Menu Bar
-File: 'Dosya'
-Quit: 'Çık'
-Edit: 'Düzenle'
-Undo: 'Geri al'
-Redo: 'Yinele'
-Cut: 'Kes'
-Copy: 'Kopyala'
-Paste: 'Yapıştır'
-Delete: 'Sil'
-Select all: 'Tümünü seç'
-Reload: 'Yeniden yükle'
-Force Reload: 'Yeniden Yüklemeyi Zorla'
-Toggle Developer Tools: 'Geliştirici Araçlarını Aç/Kapat'
-Actual size: 'Gerçek boyut'
-Zoom in: 'Yakınlaştır'
-Zoom out: 'Uzaklaştır'
-Toggle fullscreen: 'Tam Ekran'
-Window: 'Pencere'
-Minimize: 'Küçült'
-Close: 'Kapat'
-Back: 'Geri'
-Forward: 'İleri'
+File: "Dosya"
+Quit: "Çık"
+Edit: "Düzenle"
+Undo: "Geri al"
+Redo: "Yinele"
+Cut: "Kes"
+Copy: "Kopyala"
+Paste: "Yapıştır"
+Delete: "Sil"
+Select all: "Tümünü seç"
+Reload: "Yeniden yükle"
+Force Reload: "Yeniden Yüklemeyi Zorla"
+Toggle Developer Tools: "Geliştirici Araçlarını Aç/Kapat"
+Actual size: "Gerçek boyut"
+Zoom in: "Yakınlaştır"
+Zoom out: "Uzaklaştır"
+Toggle fullscreen: "Tam Ekran"
+Window: "Pencere"
+Minimize: "Küçült"
+Close: "Kapat"
+Back: "Geri"
+Forward: "İleri"
 
 # Global
 # Anything shared among components / views should be put here
 Global:
-  Videos: 'Videolar'
+  Videos: "Videolar"
   Shorts: Kısa Videolar
   Live: Canlı
   Posts: Gönderiler
@@ -42,46 +42,47 @@ Global:
     Watching Count: 1 izliyor | {count} izliyor
     Like Count: 1 beğenme | {count} beğenme
     Comment Count: 1 yorum | {count} yorum
-Version {versionNumber} is now available!  Click for more details: '{versionNumber} sürümü çıktı!  Daha fazla ayrıntı için tıklayın'
-Download From Site: 'Siteden indir'
-A new blog is now available, {blogTitle}. Click to view more: 'Yeni blog gönderisi var, {blogTitle}. Daha fazlasını görüntülemek için tıklayın'
+Version {versionNumber} is now available!  Click for more details: "{versionNumber} sürümü çıktı!  Daha fazla ayrıntı için tıklayın"
+Download From Site: "Siteden indir"
+A new blog is now available, {blogTitle}. Click to view more: "Yeni blog gönderisi var, {blogTitle}. Daha fazlasını görüntülemek için tıklayın"
 
 # Search Bar
-Search / Go to URL: 'Ara / URL''ye git'
+Search / Go to URL:
+  "Ara / URL'ye git"
   # In Filter Button
 Search Filters:
-  Search Filters: 'Arama Süzgeçleri'
+  Search Filters: "Arama Süzgeçleri"
   Sort By:
-    Most Relevant: 'En Uygun'
-    Rating: 'Derecelendirme'
-    Upload Date: 'Yükleme Tarihi'
-    View Count: 'İzlenme Sayısı'
+    Most Relevant: "En Uygun"
+    Rating: "Derecelendirme"
+    Upload Date: "Yükleme Tarihi"
+    View Count: "İzlenme Sayısı"
   Time:
-    Time: 'Zaman'
-    Any Time: 'Herhangi Bir Zaman'
-    Last Hour: 'Son Bir Saat'
-    Today: 'Bugün'
-    This Week: 'Bu Hafta'
-    This Month: 'Bu Ay'
-    This Year: 'Bu Yıl'
+    Time: "Zaman"
+    Any Time: "Herhangi Bir Zaman"
+    Last Hour: "Son Bir Saat"
+    Today: "Bugün"
+    This Week: "Bu Hafta"
+    This Month: "Bu Ay"
+    This Year: "Bu Yıl"
   Type:
-    Type: 'Tür'
-    All Types: 'Tüm Türler'
-    Videos: 'Videolar'
-    Channels: 'Kanallar'
+    Type: "Tür"
+    All Types: "Tüm Türler"
+    Videos: "Videolar"
+    Channels: "Kanallar"
     #& Playlists
     Movies: Film
   Duration:
-    Duration: 'Süre'
-    All Durations: 'Tüm Süreler'
-    Short (< 4 minutes): 'Kısa (4 dakikadan az)'
-    Long (> 20 minutes): 'Uzun (20 dakikadan fazla)'
-  # On Search Page
+    Duration: "Süre"
+    All Durations: "Tüm Süreler"
+    Short (< 4 minutes): "Kısa (4 dakikadan az)"
+    Long (> 20 minutes): "Uzun (20 dakikadan fazla)"
+    # On Search Page
     Medium (4 - 20 minutes): Orta (4 - 20 dakika)
-  Search Results: 'Arama Sonuçları'
-  Fetching results. Please wait: 'Sonuçlar getiriliyor. Lütfen bekleyin'
-  Fetch more results: 'Daha fazla sonuç getir'
-# Sidebar
+  Search Results: "Arama Sonuçları"
+  Fetching results. Please wait: "Sonuçlar getiriliyor. Lütfen bekleyin"
+  Fetch more results: "Daha fazla sonuç getir"
+  # Sidebar
   There are no more results for this search: Bu arama için başka sonuç yok
   Features:
     HD: HD
@@ -97,9 +98,9 @@ Search Filters:
     VR180: VR180
   Clear Filters: Süzgeci Temizle
 Subscriptions:
-    # On Subscriptions Page
-  Subscriptions: 'Abonelikler'
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': 'Abonelik listeniz şu anda boş. Aboneliklerinizi içe aktarmak istiyorsanız Veri Ayarları''na gidip Abonelikleri İçe Aktar''ı seçebilir veya bir kanal arayıp abone olabilirsiniz.'
+  # On Subscriptions Page
+  Subscriptions: "Abonelikler"
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.": "Abonelik listeniz şu anda boş. Aboneliklerinizi içe aktarmak istiyorsanız Veri Ayarları'na gidip Abonelikleri İçe Aktar'ı seçebilir veya bir kanal arayıp abone olabilirsiniz."
   This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: Bu profilin çok sayıda abonesi var.  Hız sınırlamalarından kaçınmak için RSS zorlanıyor
   Load More Videos: Daha Fazla Video Yükle
   Error Channels: Hatalı Kanallar
@@ -110,16 +111,16 @@ Subscriptions:
   Load More Posts: Daha Fazla Gönderi Yükle
   Empty Posts: Abone olduğunuz kanallarda şu anda herhangi bir gönderi yok.
 Trending:
-  Trending: 'Öne Çıkanlar'
+  Trending: "Öne Çıkanlar"
   Trending Tabs: Öne Çıkanlar Sekmeleri
   Movies: Film
   Gaming: Oyun
   Music: Müzik
   Default: Öntanımlı
-Most Popular: 'Popüler Olanlar'
-Playlists: 'Oynatma Listeleri'
+Most Popular: "Popüler Olanlar"
+Playlists: "Oynatma Listeleri"
 User Playlists:
-  Your Playlists: 'Oynatma Listelerin'
+  Your Playlists: "Oynatma Listelerin"
   Search bar placeholder: Oynatma Listesi Ara
   Empty Search Message: Bu oynatma listesinde aramanızla eşleşen video yok
   This playlist currently has no videos.: Bu oynatma listesinde şu anda hiç video yok.
@@ -146,7 +147,7 @@ User Playlists:
       Playlist has been updated.: Oynatma listesi güncellendi.
       There was an issue with updating this playlist.: Bu oynatma listesi güncellenirken bir sorun oluştu.
       "{videoCount} video(s) have been removed": 1 video kaldırıldı | {videoCount} video kaldırıldı
-      Playlist {playlistName} has been deleted.: '{playlistName} oynatma listesi silindi.'
+      Playlist {playlistName} has been deleted.: "{playlistName} oynatma listesi silindi."
       Video has been removed: Video kaldırıldı
       There was a problem with removing this video: Bu videoyu kaldırırken bir sorun oluştu
       Some videos in the playlist are not loaded yet. Click here to copy anyway.: Oynatma listesindeki bazı videolar henüz yüklenmedi. Yine de kopyalamak için buraya tıklayın.
@@ -167,19 +168,19 @@ User Playlists:
       You haven't selected any playlist yet.: Henüz bir oynatma listesi seçmediniz.
       "{videoCount} video(s) added to {playlistCount} playlists": 1 video {playlistCount} oynatma listesine eklendi | {videoCount} video {playlistCount} oynatma listesine eklendi
       "{videoCount} video(s) added to 1 playlist": 1 video 1 oynatma listesine eklendi | {videoCount} video 1 oynatma listesine eklendi
-    N playlists selected: '{playlistCount} Seçildi'
+    N playlists selected: "{playlistCount} Seçildi"
     Search in Playlists: Oynatma Listelerinde Ara
-    Added {count} Times: 'Zaten Eklendi | {count} Defa Eklendi'
+    Added {count} Times: "Zaten Eklendi | {count} Defa Eklendi"
     Allow Adding Duplicate Video(s): Yinelenen Video(lar) Eklemeye İzin Ver
-    "{videoCount}/{totalVideoCount} Videos Already Added": '{videoCount}/{totalVideoCount} Video Zaten Eklendi'
-    "{videoCount}/{totalVideoCount} Videos Will Be Added": '{videoCount}/{totalVideoCount} Video Eklenecek'
+    "{videoCount}/{totalVideoCount} Videos Already Added": "{videoCount}/{totalVideoCount} Video Zaten Eklendi"
+    "{videoCount}/{totalVideoCount} Videos Will Be Added": "{videoCount}/{totalVideoCount} Video Eklenecek"
   CreatePlaylistPrompt:
     New Playlist Name: Yeni Oynatma Listesi Adı
     Create: Oluştur
     Toast:
       There was an issue with creating the playlist.: Oynatma listesi oluşturulurken bir sorun oluştu.
       There is already a playlist with this name. Please pick a different name.: Bu ada sahip bir oynatma listesi zaten var. Lütfen farklı bir ad seçin.
-      Playlist {playlistName} has been successfully created.: '{playlistName} oynatma listesi başarıyla oluşturuldu.'
+      Playlist {playlistName} has been successfully created.: "{playlistName} oynatma listesi başarıyla oluşturuldu."
   You have no playlists. Click on the create new playlist button to create a new one.: Hiç oynatma listeniz yok. Yeni bir oynatma listesi oluşturmak için yeni oynatma listesi oluştur düğmesine tıklayın.
   Are you sure you want to delete this playlist? This cannot be undone: Bu oynatma listesini silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.
   Move Video Up: Videoyu Yukarı Taşı
@@ -189,8 +190,8 @@ User Playlists:
   Edit Playlist Info: Oynatma Listesi Bilgilerini Düzenle
   Copy Playlist: Oynatma Listesini Kopyala
   Remove Watched Videos: İzlenen Videoları Kaldır
-  Add to Favorites: '{playlistName} listesine ekle'
-  Remove from Favorites: '{playlistName} listesinden kaldır'
+  Add to Favorites: "{playlistName} listesine ekle"
+  Remove from Favorites: "{playlistName} listesinden kaldır"
   Enable Quick Bookmark With This Playlist: Bu Oynatma Listesiyle Hızlı Yer İmini Etkinleştir
   Playlists with Matching Videos: Eşleşen Videoları İçeren Oynatma Listeleri
   Quick Bookmark Enabled: Hızlı Yer İmi Etkin
@@ -200,44 +201,45 @@ User Playlists:
   Are you sure you want to remove {playlistItemCount} duplicate videos from this playlist? This cannot be undone: Bu oynatma listesinden 1 yinelenen videoyu kaldırmak istediğinizden emin misiniz? Bu geri alınamaz. | Bu oynatma listesinden {playlistItemCount} yinelenen videoyu kaldırmak istediğinizden emin misiniz? Bu geri alınamaz.
   Export Playlist: Bu Oynatma Listesini Dışa Aktar
   The playlist has been successfully exported: Oynatma listesi başarılı bir şekilde dışa aktarıldı
-  TotalTimePlaylist: 'Toplam süre: {duration}'
+  TotalTimePlaylist: "Toplam süre: {duration}"
 History:
   # On History Page
-  History: 'Geçmiş'
-  Watch History: 'İzleme Geçmişi'
-  Your history list is currently empty.: 'Geçmişin şu anda boş.'
+  History: "Geçmiş"
+  Watch History: "İzleme Geçmişi"
+  Your history list is currently empty.: "Geçmişin şu anda boş."
   Search bar placeholder: Geçmişte Ara
   Empty Search Message: Geçmişinizde aramanızla eşleşen video yok
   Case Sensitive Search: Büyük/Küçük Harfe Duyarlı Ara
 Settings:
   # On Settings Page
-  Settings: 'Ayarlar'
+  Settings: "Ayarlar"
   General Settings:
-    General Settings: 'Genel'
-    Check for Updates: 'Güncellemeleri Denetle'
-    Check for Latest Blog Posts: 'En Yeni Blog Gönderilerini Denetle'
-    Fallback to Non-Preferred Backend on Failure: 'Hata Durumunda Tercih Edilmeyen Arka Uca Geç'
-    Enable Search Suggestions: 'Arama Önerilerini Etkinleştir'
-    Default Landing Page: 'Öntanımlı Açılış Ekranı'
-    Locale Preference: 'Tercih Edilen Yerel Ayar'
+    General Settings: "Genel"
+    Check for Updates: "Güncellemeleri Denetle"
+    Check for Latest Blog Posts: "En Yeni Blog Gönderilerini Denetle"
+    Fallback to Non-Preferred Backend on Failure: "Hata Durumunda Tercih Edilmeyen Arka Uca Geç"
+    Enable Search Suggestions: "Arama Önerilerini Etkinleştir"
+    Default Landing Page: "Öntanımlı Açılış Ekranı"
+    Locale Preference: "Tercih Edilen Yerel Ayar"
     Preferred API Backend:
-      Preferred API Backend: 'Tercih Edilen API Arka Ucu'
-      Local API: 'Yerel API'
-      Invidious API: 'Invidious API'
+      Preferred API Backend: "Tercih Edilen API Arka Ucu"
+      Local API: "Yerel API"
+      Invidious API: "Invidious API"
     Video View Type:
-      Video View Type: 'Video Görüntüleme Düzeni'
-      Grid: 'Izgara'
-      List: 'Liste'
+      Video View Type: "Video Görüntüleme Düzeni"
+      Grid: "Izgara"
+      List: "Liste"
     Thumbnail Preference:
-      Thumbnail Preference: 'Önizleme Görseli Tercihi'
-      Default: 'Öntanımlı'
-      Beginning: 'Başlangıç'
-      Middle: 'Orta'
-      End: 'Bitiş'
+      Thumbnail Preference: "Önizleme Görseli Tercihi"
+      Default: "Öntanımlı"
+      Beginning: "Başlangıç"
+      Middle: "Orta"
+      End: "Bitiş"
       Hidden: Gizli
       Blur: Bulanıklık
-    Region for Trending: 'Öne Çıkanlar İçin Bölge Tercihi'
-        #! List countries
+    Region for Trending:
+      "Öne Çıkanlar İçin Bölge Tercihi"
+      #! List countries
     View all Invidious instance information: Tüm Invidious örnek bilgilerini görüntüle
     System Default: Sistem Öntanımlı Değeri
     Clear Default Instance: Öntanımlı Örneği Temizle
@@ -256,14 +258,14 @@ Settings:
       Tooltip: Sonraki sayfaları ve yorumları otomatik olarak yükle.
     Open Deep Links In New Window: FreeTube'a Geçen URL'leri Yeni Pencerede Aç
   Theme Settings:
-    Theme Settings: 'Tema'
-    Match Top Bar with Main Color: 'Üst Barı Ana Renk ile Eşleştir'
+    Theme Settings: "Tema"
+    Match Top Bar with Main Color: "Üst Barı Ana Renk ile Eşleştir"
     Base Theme:
-      Base Theme: 'Uygulama Teması'
-      Black: 'Siyah'
-      Dark: 'Koyu'
-      Light: 'Açık'
-      Dracula: 'Drakula'
+      Base Theme: "Uygulama Teması"
+      Black: "Siyah"
+      Dark: "Koyu"
+      Light: "Açık"
+      Dracula: "Drakula"
       System Default: Sistem Varsayılanı
       Catppuccin Mocha: Catppuccin Mocha
       Pastel Pink: Pastel Pembe
@@ -281,30 +283,30 @@ Settings:
       Everforest Light Medium: Everforest Açık Orta
       Everforest Light Low: Everforest Açık Düşük
     Main Color Theme:
-      Main Color Theme: 'Ana Renk Teması'
-      Red: 'Kırmızı'
-      Pink: 'Pembe'
-      Purple: 'Mor'
-      Deep Purple: 'Koyu Mor'
-      Indigo: 'Çivit Mavisi'
-      Blue: 'Mavi'
-      Light Blue: 'Açık Mavi'
-      Cyan: 'Camgöbeği'
-      Teal: 'Deniz Mavisi'
-      Green: 'Yeşil'
-      Light Green: 'Açık Yeşil'
-      Lime: 'Limon Yeşili'
-      Yellow: 'Sarı'
-      Amber: 'Kehribar Rengi'
-      Orange: 'Turuncu'
-      Deep Orange: 'Koyu Turuncu'
-      Dracula Cyan: 'Drakula Camgöbeği'
-      Dracula Green: 'Drakula Yeşil'
-      Dracula Orange: 'Drakula Turuncu'
-      Dracula Pink: 'Drakula Pembe'
-      Dracula Purple: 'Drakula Mor'
-      Dracula Red: 'Drakula Kırmızı'
-      Dracula Yellow: 'Drakula Sarı'
+      Main Color Theme: "Ana Renk Teması"
+      Red: "Kırmızı"
+      Pink: "Pembe"
+      Purple: "Mor"
+      Deep Purple: "Koyu Mor"
+      Indigo: "Çivit Mavisi"
+      Blue: "Mavi"
+      Light Blue: "Açık Mavi"
+      Cyan: "Camgöbeği"
+      Teal: "Deniz Mavisi"
+      Green: "Yeşil"
+      Light Green: "Açık Yeşil"
+      Lime: "Limon Yeşili"
+      Yellow: "Sarı"
+      Amber: "Kehribar Rengi"
+      Orange: "Turuncu"
+      Deep Orange: "Koyu Turuncu"
+      Dracula Cyan: "Drakula Camgöbeği"
+      Dracula Green: "Drakula Yeşil"
+      Dracula Orange: "Drakula Turuncu"
+      Dracula Pink: "Drakula Pembe"
+      Dracula Purple: "Drakula Mor"
+      Dracula Red: "Drakula Kırmızı"
+      Dracula Yellow: "Drakula Sarı"
       Catppuccin Mocha Rosewater: Catppuccin Mocha Gül Suyu
       Catppuccin Mocha Flamingo: Catppuccin Mocha Flamingo
       Catppuccin Mocha Mauve: Catppuccin Mocha Eflatun
@@ -365,40 +367,41 @@ Settings:
       Everforest Light Aqua: Everforest Açık Deniz
       Everforest Light Blue: Everforest Açık Mavi
       Everforest Light Purple: Everforest Açık Mor
-    Secondary Color Theme: 'İkincil Renk Teması'
-        #* Main Color Theme
+    Secondary Color Theme:
+      "İkincil Renk Teması"
+      #* Main Color Theme
     UI Scale: Kullanıcı Arayüzü Ölçeği
     Expand Side Bar by Default: Kenar Çubuğunu Öntanımlı Olarak Genişlet
     Disable Smooth Scrolling: Düzgün Kaydırmayı Devre Dışı Bırak
     Hide Side Bar Labels: Kenar Çubuğu Etiketlerini Gizle
     Hide FreeTube Header Logo: FreeTube Başlık Logosunu Gizle
   Player Settings:
-    Player Settings: 'Oynatıcı'
-    Play Next Video: 'Önerilen Videoları Otomatik Oynat'
-    Turn on Subtitles by Default: 'Altyazıları Sürekli Etkinleştir'
-    Autoplay Videos: 'Videoları Otomatik Oynat'
-    Proxy Videos Through Invidious: 'Videolari Invidious Üzerinden Aktar'
-    Autoplay Playlists: 'Oynatma Listelerini Otomatik Oynat'
-    Enable Theatre Mode by Default: 'Sinema Modunu Öntanımlı Olarak Etkinleştir'
-    Default Volume: 'Öntanımlı Ses Düzeyi'
-    Default Playback Rate: 'Öntanımlı Oynatma Hızı'
+    Player Settings: "Oynatıcı"
+    Play Next Video: "Önerilen Videoları Otomatik Oynat"
+    Turn on Subtitles by Default: "Altyazıları Sürekli Etkinleştir"
+    Autoplay Videos: "Videoları Otomatik Oynat"
+    Proxy Videos Through Invidious: "Videolari Invidious Üzerinden Aktar"
+    Autoplay Playlists: "Oynatma Listelerini Otomatik Oynat"
+    Enable Theatre Mode by Default: "Sinema Modunu Öntanımlı Olarak Etkinleştir"
+    Default Volume: "Öntanımlı Ses Düzeyi"
+    Default Playback Rate: "Öntanımlı Oynatma Hızı"
     Default Video Format:
-      Default Video Format: 'Öntanımlı Video Biçimi'
-      Dash Formats: 'DASH Biçimleri'
-      Legacy Formats: 'Eski Biçimler'
-      Audio Formats: 'Ses Biçimleri'
+      Default Video Format: "Öntanımlı Video Biçimi"
+      Dash Formats: "DASH Biçimleri"
+      Legacy Formats: "Eski Biçimler"
+      Audio Formats: "Ses Biçimleri"
     Default Quality:
-      Default Quality: 'Öntanımlı Kalite'
-      Auto: 'Otomatik'
-      144p: '144p'
-      240p: '240p'
-      360p: '360p'
-      480p: '480p'
-      720p: '720p'
-      1080p: '1080p'
-      1440p: '1440p'
-      4k: '4k'
-      8k: '8k'
+      Default Quality: "Öntanımlı Kalite"
+      Auto: "Otomatik"
+      144p: "144p"
+      240p: "240p"
+      360p: "360p"
+      480p: "480p"
+      720p: "720p"
+      1080p: "1080p"
+      1440p: "1440p"
+      4k: "4k"
+      8k: "8k"
     Next Video Interval: Otomatik Oynatma Geri Sayım Sayacı
     Scroll Volume Over Video Player: Ses Düzeyini Video Oynatıcı Üzerinden Kaydır
     Display Play Button In Video Player: Video Oynatıcıda Oynatma Düğmesini Göster
@@ -428,17 +431,17 @@ Settings:
       Theater: Sinema
       External Player: Harici Oynatıcı ({externalPlayerName})
   Privacy Settings:
-    Privacy Settings: 'Gizlilik'
-    Remember History: 'İzleme Geçmişini Hatırla'
-    Save Watched Progress: 'Kaldığım Yeri Hatırla'
-    Clear Search Cache: 'Arama Önbelleğini Temizle'
-    Are you sure you want to clear out your search cache?: 'Arama önbelleğini temizlemek istediğinizden emin misiniz?'
-    Search cache has been cleared: 'Arama önbelleği temizlendi'
-    Remove Watch History: 'İzleme Geçmişini Temizle'
-    Are you sure you want to remove your entire watch history?: 'Tüm izleme geçmişini silmek istediğinizden emin misiniz?'
-    Watch history has been cleared: 'İzleme geçmişi temizlendi'
-    Remove All Subscriptions / Profiles: 'Tüm Abonelikler/Profilleri Temizle'
-    Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.: 'Tüm abonelikler/profilleri temizlemek istediğinizden emin misiniz?  Geri alınamaz.'
+    Privacy Settings: "Gizlilik"
+    Remember History: "İzleme Geçmişini Hatırla"
+    Save Watched Progress: "Kaldığım Yeri Hatırla"
+    Clear Search Cache: "Arama Önbelleğini Temizle"
+    Are you sure you want to clear out your search cache?: "Arama önbelleğini temizlemek istediğinizden emin misiniz?"
+    Search cache has been cleared: "Arama önbelleği temizlendi"
+    Remove Watch History: "İzleme Geçmişini Temizle"
+    Are you sure you want to remove your entire watch history?: "Tüm izleme geçmişini silmek istediğinizden emin misiniz?"
+    Watch history has been cleared: "İzleme geçmişi temizlendi"
+    Remove All Subscriptions / Profiles: "Tüm Abonelikler/Profilleri Temizle"
+    Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.: "Tüm abonelikler/profilleri temizlemek istediğinizden emin misiniz?  Geri alınamaz."
     Save Watched Videos With Last Viewed Playlist: İzlenen Videoları Son Görüntülenen Oynatma Listesiyle Kaydet
     All playlists have been removed: Tüm oynatma listeleri kaldırıldı
     Remove All Playlists: Tüm Oynatma Listelerini Kaldır
@@ -454,36 +457,36 @@ Settings:
         Semi-auto: Yarı otomatik
       Tooltip: Otomatik = Video sona erdiğinde ve hatayla karşılaşıldığında (ör. hız sınırlı ve izleme oturumu sona erdiğinde) her video sayfası çıkışında kaydet. Yarı otomatik = Video sayfasından çıkış haricinde Otomatik gibi ve video oynatıcının altında bulunan İzlenen İlerlemeyi Kaydet adı verilen bir düğme aracılığıyla ilerlemeyi manuel olarak kaydedebilir.
   Subscription Settings:
-    Subscription Settings: 'Abonelik'
-    Fetch Feeds from RSS: 'Akışları RSS''den Getir'
+    Subscription Settings: "Abonelik"
+    Fetch Feeds from RSS: "Akışları RSS'den Getir"
     Fetch Automatically: Akışı Otomatik Olarak Getir
     Confirm Before Unsubscribing: Abonelikten Çıkmadan Önce Onayla
-    'Limit the number of videos displayed for each channel': Her kanal için gösterilen video sayısını sınırlayın
+    "Limit the number of videos displayed for each channel": Her kanal için gösterilen video sayısını sınırlayın
     To: To
   Data Settings:
-    Data Settings: 'Veri'
-    Select Export Type: 'Dışa Aktarma Türünü Seç'
-    Import Subscriptions: 'Abonelikleri İçe Aktar'
-    Export Subscriptions: 'Abonelikleri Dışa Aktar'
-    Export FreeTube: 'Freetube Biçiminde Dışa Aktar'
-    Export YouTube: 'YouTube Biçiminde Dışa Aktar'
-    Export NewPipe: 'NewPipe Biçiminde Dışa Aktar'
-    Import History: 'Geçmişi İçe Aktar'
-    Export History: 'Geçmişi Dışa Aktar'
-    Profile object has insufficient data, skipping item: 'Profil nesnesinde yetersiz veri var, öğe atlanıyor'
-    All subscriptions and profiles have been successfully imported: 'Tüm abonelikler ve profiller başarılı bir şekilde içe aktarıldı'
-    All subscriptions have been successfully imported: 'Tüm abonelikler başarılı bir şekilde içe aktarıldı'
-    Invalid subscriptions file: 'Geçersiz aboneler dosyası'
-    This might take a while, please wait: 'Biraz uzun sürebilir, lütfen bekleyin'
-    Invalid history file: 'Geçersiz geçmiş dosyası'
-    Subscriptions have been successfully exported: 'Tüm abonelikler başarılı bir şekilde dışa aktarıldı'
-    History object has insufficient data, skipping item: 'Geçmiş nesnesinde yetersiz veri var, öğe atlanıyor'
-    All watched history has been successfully imported: 'Tüm izleme geçmişi başarılı bir şekilde içe aktarıldı'
-    All watched history has been successfully exported: 'Tüm izleme geçmişi başarılı bir şekilde dışa aktarıldı'
-    Unable to read file: 'Dosya okunamadı'
-    Unable to write file: 'Dosya yazılamadı'
-    Unknown data key: 'Bilinmeyen veri anahtarı'
-    How do I import my subscriptions?: 'Aboneliklerimi nasıl içe artarırım?'
+    Data Settings: "Veri"
+    Select Export Type: "Dışa Aktarma Türünü Seç"
+    Import Subscriptions: "Abonelikleri İçe Aktar"
+    Export Subscriptions: "Abonelikleri Dışa Aktar"
+    Export FreeTube: "Freetube Biçiminde Dışa Aktar"
+    Export YouTube: "YouTube Biçiminde Dışa Aktar"
+    Export NewPipe: "NewPipe Biçiminde Dışa Aktar"
+    Import History: "Geçmişi İçe Aktar"
+    Export History: "Geçmişi Dışa Aktar"
+    Profile object has insufficient data, skipping item: "Profil nesnesinde yetersiz veri var, öğe atlanıyor"
+    All subscriptions and profiles have been successfully imported: "Tüm abonelikler ve profiller başarılı bir şekilde içe aktarıldı"
+    All subscriptions have been successfully imported: "Tüm abonelikler başarılı bir şekilde içe aktarıldı"
+    Invalid subscriptions file: "Geçersiz aboneler dosyası"
+    This might take a while, please wait: "Biraz uzun sürebilir, lütfen bekleyin"
+    Invalid history file: "Geçersiz geçmiş dosyası"
+    Subscriptions have been successfully exported: "Tüm abonelikler başarılı bir şekilde dışa aktarıldı"
+    History object has insufficient data, skipping item: "Geçmiş nesnesinde yetersiz veri var, öğe atlanıyor"
+    All watched history has been successfully imported: "Tüm izleme geçmişi başarılı bir şekilde içe aktarıldı"
+    All watched history has been successfully exported: "Tüm izleme geçmişi başarılı bir şekilde dışa aktarıldı"
+    Unable to read file: "Dosya okunamadı"
+    Unable to write file: "Dosya yazılamadı"
+    Unknown data key: "Bilinmeyen veri anahtarı"
+    How do I import my subscriptions?: "Aboneliklerimi nasıl içe artarırım?"
     Manage Subscriptions: Abonelikleri Yönet
     Export Playlists: Oynatma Listelerini Dışa Aktar
     All playlists has been successfully imported: Tüm oynatma listeleri başarıyla içe aktarıldı
@@ -511,7 +514,7 @@ Settings:
     Hide Playlists: Oynatma Listelerini Gizle
     Hide Live Streams: Canlı Yayınları Gizle
     Hide Sharing Actions: Paylaşım Eylemlerini Gizle
-    Hide Videos on Watch: 'İzlenmiş Videoları Gizle'
+    Hide Videos on Watch: "İzlenmiş Videoları Gizle"
     Hide Video Description: Video Açıklamasını Gizle
     Hide Comments: Yorumları Gizle
     Hide Chapters: Bölümleri Gizle
@@ -563,7 +566,7 @@ Settings:
     Proxy Warning: FreeTube yerleşik bir vekil sunucusu sağlamaz fakat cihazınızda çalışan Tor veya bazı VPN'ler tarafından sağlanan harici vekil sunucu SOCKS5 gibi harici bir vekil sunucuya bağlanabilir. İzin verildiği takdirde, vekil sunucu/Tor ağının düzgün ayarlandığından emin olun, aksi takdirde FreeTube herhangi bir veri sağlayamayacaktır.
   SponsorBlock Settings:
     Notify when sponsor segment is skipped: Sponsor bölümü atlandığında bildir
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': SponsorBlock API bağlantısı (Varsayılan https://sponsor.ajay.app)
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)": SponsorBlock API bağlantısı (Varsayılan https://sponsor.ajay.app)
     Enable SponsorBlock: SponsorBlock'u Etkinleştir
     SponsorBlock Settings: SponsorBlock
     Skip Options:
@@ -575,7 +578,7 @@ Settings:
     Category Color: Kategori Rengi
     UseDeArrowTitles: DeArrow Video Başlıklarını Kullan
     UseDeArrowThumbnails: Önizleme görselleri için DeArrow kullan
-    'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': DeArrow Önizleme Görseli Oluşturucu API URL'si (Öntanımlı https://dearrow-thumb.ajay.app)
+    "DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)": DeArrow Önizleme Görseli Oluşturucu API URL'si (Öntanımlı https://dearrow-thumb.ajay.app)
   External Player Settings:
     Custom External Player Arguments: Özel Harici Oynatıcı Argümanları
     Custom External Player Executable: Özel Harici Oynatıcı Çalıştırılabilir Dosyası
@@ -614,7 +617,7 @@ Settings:
   Return to Settings Menu: Ayarlar Menüsüne Dön
 About:
   #On About page
-  About: 'Hakkında'
+  About: "Hakkında"
   #& About
   Website: Web sitesi
   Blog: Blog
@@ -639,42 +642,41 @@ About:
   Downloads / Changelog: İndirmeler / Değişiklikler
   Source code: Kaynak kodları
   Discussions: Tartışmalar
-  Licensed under the: 'Lisans:'
+  Licensed under the: "Lisans:"
   AGPLv3: AGPLv3
 Profile:
-  Profile Select: 'Profil Seçimi'
-  All Channels: 'Tüm Kanallar'
-  Profile Manager: 'Profil Yöneticisi'
-  Create New Profile: 'Yeni Profil Oluştur'
-  Edit Profile: 'Profili Düzenle'
-  Color Picker: 'Renk Seçimi'
-  Custom Color: 'Özel Renk'
-  Profile Preview: 'Profil Önizleme'
-  Create Profile: 'Profil Oluştur'
-  Update Profile: 'Profili Güncelle'
-  Make Default Profile: 'Öntanımlı Profil Yap'
-  Delete Profile: 'Profili Sil'
-  Are you sure you want to delete this profile?: 'Bu profili silmek istediğinizden emin misiniz?'
-  All subscriptions will also be deleted.: 'Tüm abonelikler de silinecek.'
-  Your profile name cannot be empty: 'Profil adı boş bırakılamaz'
-  Profile has been created: 'Profil oluşturuldu'
-  Profile has been updated: 'Profil güncellendi'
-  Your default profile has been set to {profile}: 'Öntanımlı profiliniz {profile} olarak ayarlandı'
-  Removed {profile} from your profiles: '{profile} Profillerinizden kaldırıldı'
-  Your default profile has been changed to your primary profile: 'Öntanımlı profiliniz birincil profiliniz olarak değiştirildi'
-  '{profile} is now the active profile': '{profile} artık etkin profil'
-  Subscription List: 'Abonelik Listesi'
-  Other Channels: 'Diğer Kanallar'
-  '{number} selected': '{number} seçildi'
-  Select All: 'Tümünü Seç'
-  Select None: 'Hiçbirini Seçme'
-  Delete Selected: 'Seçilenleri Sil'
-  Add Selected To Profile: 'Seçilenleri Profile Ekle'
-  No channel(s) have been selected: 'Hiçbir kanal seçilmedi'
-  ? This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.
-  : 'Bu birincil profilinizdir. Seçili kanalları silmek istediğinizden emin misiniz? Aynı kanallar bulundukları tüm profillerden silinecek.'
-  Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: 'Seçili kanalları silmek istediğinizden emin misiniz?  Bu, kanalı başka bir profilden silmez.'
-#On Channel Page
+  Profile Select: "Profil Seçimi"
+  All Channels: "Tüm Kanallar"
+  Profile Manager: "Profil Yöneticisi"
+  Create New Profile: "Yeni Profil Oluştur"
+  Edit Profile: "Profili Düzenle"
+  Color Picker: "Renk Seçimi"
+  Custom Color: "Özel Renk"
+  Profile Preview: "Profil Önizleme"
+  Create Profile: "Profil Oluştur"
+  Update Profile: "Profili Güncelle"
+  Make Default Profile: "Öntanımlı Profil Yap"
+  Delete Profile: "Profili Sil"
+  Are you sure you want to delete this profile?: "Bu profili silmek istediğinizden emin misiniz?"
+  All subscriptions will also be deleted.: "Tüm abonelikler de silinecek."
+  Your profile name cannot be empty: "Profil adı boş bırakılamaz"
+  Profile has been created: "Profil oluşturuldu"
+  Profile has been updated: "Profil güncellendi"
+  Your default profile has been set to {profile}: "Öntanımlı profiliniz {profile} olarak ayarlandı"
+  Removed {profile} from your profiles: "{profile} Profillerinizden kaldırıldı"
+  Your default profile has been changed to your primary profile: "Öntanımlı profiliniz birincil profiliniz olarak değiştirildi"
+  "{profile} is now the active profile": "{profile} artık etkin profil"
+  Subscription List: "Abonelik Listesi"
+  Other Channels: "Diğer Kanallar"
+  "{number} selected": "{number} seçildi"
+  Select All: "Tümünü Seç"
+  Select None: "Hiçbirini Seçme"
+  Delete Selected: "Seçilenleri Sil"
+  Add Selected To Profile: "Seçilenleri Profile Ekle"
+  No channel(s) have been selected: "Hiçbir kanal seçilmedi"
+  This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.: "Bu birincil profilinizdir. Seçili kanalları silmek istediğinizden emin misiniz? Aynı kanallar bulundukları tüm profillerden silinecek."
+  Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: "Seçili kanalları silmek istediğinizden emin misiniz?  Bu, kanalı başka bir profilden silmez."
+  #On Channel Page
   Profile Filter: Profil Süzgeci
   Profile Settings: Profil
   Toggle Profile List: Profil Listesini Aç/Kapat
@@ -684,34 +686,34 @@ Profile:
   Open Profile Dropdown: Profil Açılır Menüsünü Aç
   Close Profile Dropdown: Profil Açılır Menüsünü Kapat
 Channel:
-  Subscribe: 'Abone ol'
-  Unsubscribe: 'Abonelikten çık'
-  Channel has been removed from your subscriptions: 'Kanal aboneliklerinizden kaldırıldı'
-  Removed subscription from {count} other channel(s): 'Diğer {count} kanallarından abonelik kaldırıldı'
-  Added channel to your subscriptions: 'Kanal aboneliklerinize eklendi'
-  Search Channel: 'Kanalda ara'
-  Your search results have returned 0 results: 'Arama sonuçlarınız 0 sonuç verdi'
+  Subscribe: "Abone ol"
+  Unsubscribe: "Abonelikten çık"
+  Channel has been removed from your subscriptions: "Kanal aboneliklerinizden kaldırıldı"
+  Removed subscription from {count} other channel(s): "Diğer {count} kanallarından abonelik kaldırıldı"
+  Added channel to your subscriptions: "Kanal aboneliklerinize eklendi"
+  Search Channel: "Kanalda ara"
+  Your search results have returned 0 results: "Arama sonuçlarınız 0 sonuç verdi"
   Videos:
-    Videos: 'Videolar'
-    This channel does not currently have any videos: 'Bu kanalda şu anda herhangi bir video yok'
+    Videos: "Videolar"
+    This channel does not currently have any videos: "Bu kanalda şu anda herhangi bir video yok"
     Sort Types:
-      Newest: 'En yeni'
-      Oldest: 'En eski'
-      Most Popular: 'En Popüler'
+      Newest: "En yeni"
+      Oldest: "En eski"
+      Most Popular: "En Popüler"
   Playlists:
-    Playlists: 'Oynatma Listeleri'
-    This channel does not currently have any playlists: 'Bu kanalda şu anda herhangi bir oynatma listesi yok'
+    Playlists: "Oynatma Listeleri"
+    This channel does not currently have any playlists: "Bu kanalda şu anda herhangi bir oynatma listesi yok"
     Sort Types:
-      Last Video Added: 'Son Eklenen Video'
-      Newest: 'En yeni'
-      Oldest: 'En eski'
+      Last Video Added: "Son Eklenen Video"
+      Newest: "En yeni"
+      Oldest: "En eski"
   About:
-    About: 'Hakkında'
-    Channel Description: 'Kanal Açıklaması'
-    Featured Channels: 'Öne Çıkan Kanallar'
+    About: "Hakkında"
+    Channel Description: "Kanal Açıklaması"
+    Featured Channels: "Öne Çıkan Kanallar"
     Tags:
       Tags: Etiketler
-      Search for: '“{tag}” için ara'
+      Search for: "“{tag}” için ara"
     Details: Ayrıntılar
     Joined: Katıldı
     Location: Konum
@@ -721,7 +723,7 @@ Channel:
   This channel does not exist: Bu kanal mevcut değil
   Posts:
     This channel currently does not have any posts: Bu kanalda şu anda herhangi bir gönderi yok
-    votes: '{votes} oy'
+    votes: "{votes} oy"
     Reveal Answers: Yanıtları Göster
     Hide Answers: Yanıtları Gizle
     Video hidden by FreeTube: FreeTube tarafından gizlenen video
@@ -745,37 +747,37 @@ Channel:
     Courses: Kurslar
     This channel does not currently have any courses: Bu kanalda şu anda herhangi bir kurs bulunmamaktadır
 Video:
-  Mark As Watched: 'İzlendi Olarak İşaretle'
-  Remove From History: 'Geçmişten Kaldır'
-  Video has been marked as watched: 'Video izlendi olarak işaretlendi'
-  Video has been removed from your history: 'Video geçmişinizden kaldırıldı'
-  Open in YouTube: 'YouTube''da aç'
-  Copy YouTube Link: 'YouTube Bağlantısını Kopyala'
-  Open YouTube Embedded Player: 'Youtube Bütünleşik Oynatıcıda Aç'
-  Copy YouTube Embedded Player Link: 'Youtube Bütünleşik Oynatıcı Bağlantısını Kopyala'
-  Open in Invidious: 'Invidious''da aç'
-  Copy Invidious Link: 'Invidious Bağlantısını Kopyala'
-  Views: 'İzlenme'
-  Loop Playlist: 'Listeyi Döngüye Al'
-  Shuffle Playlist: 'Oynatma Listesini Karıştır'
-  Reverse Playlist: 'Oynatma Listesini Geriden Oynat'
-  Play Next Video: 'Sonraki Videoyu Oynat'
-  Play Previous Video: 'Önceki Videoyu Oynat'
-  Watched: 'İzlendi'
-  Autoplay: 'Otomatik Oynat'
-  Starting soon, please refresh the page to check again: 'Yakında başlayacak, lütfen tekrar denetlemek için sayfayı yenileyin'
+  Mark As Watched: "İzlendi Olarak İşaretle"
+  Remove From History: "Geçmişten Kaldır"
+  Video has been marked as watched: "Video izlendi olarak işaretlendi"
+  Video has been removed from your history: "Video geçmişinizden kaldırıldı"
+  Open in YouTube: "YouTube'da aç"
+  Copy YouTube Link: "YouTube Bağlantısını Kopyala"
+  Open YouTube Embedded Player: "Youtube Bütünleşik Oynatıcıda Aç"
+  Copy YouTube Embedded Player Link: "Youtube Bütünleşik Oynatıcı Bağlantısını Kopyala"
+  Open in Invidious: "Invidious'da aç"
+  Copy Invidious Link: "Invidious Bağlantısını Kopyala"
+  Views: "İzlenme"
+  Loop Playlist: "Listeyi Döngüye Al"
+  Shuffle Playlist: "Oynatma Listesini Karıştır"
+  Reverse Playlist: "Oynatma Listesini Geriden Oynat"
+  Play Next Video: "Sonraki Videoyu Oynat"
+  Play Previous Video: "Önceki Videoyu Oynat"
+  Watched: "İzlendi"
+  Autoplay: "Otomatik Oynat"
+  Starting soon, please refresh the page to check again: "Yakında başlayacak, lütfen tekrar denetlemek için sayfayı yenileyin"
   # As in a Live Video
-  Live: 'Canlı'
-  Live Now: 'Şimdi Canlı'
-  Live Chat: 'Canlı Sohbet'
-  Enable Live Chat: 'Canlı Sohbeti Etkinleştir'
-  Live Chat is currently not supported in this build.: 'Canlı Sohbet bu sürümde desteklenmiyor.'
-  Live chat is enabled. Chat messages will appear here once sent.: 'Canlı Sohbet etkinleştirildi. Sohbet mesajları gönderildikten sonra burada görünecektir.'
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': 'Canlı Sohbet şu anda Invidious API ile desteklenmemektedir. YouTube ile doğrudan bağlantı gerekli.'
+  Live: "Canlı"
+  Live Now: "Şimdi Canlı"
+  Live Chat: "Canlı Sohbet"
+  Enable Live Chat: "Canlı Sohbeti Etkinleştir"
+  Live Chat is currently not supported in this build.: "Canlı Sohbet bu sürümde desteklenmiyor."
+  Live chat is enabled. Chat messages will appear here once sent.: "Canlı Sohbet etkinleştirildi. Sohbet mesajları gönderildikten sonra burada görünecektir."
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.": "Canlı Sohbet şu anda Invidious API ile desteklenmemektedir. YouTube ile doğrudan bağlantı gerekli."
   Published:
     In less than a minute: Bir dakikadan kısa sürede
-  Published on: 'Yayımlanma tarihi'
-#& Videos
+  Published on: "Yayımlanma tarihi"
+  #& Videos
   audio only: yalnızca ses
   video only: yalnızca video
   Download Video: Video İndir
@@ -797,6 +799,7 @@ Video:
     sponsor: Sponsor
     recap: Özet
     filler: Dolgu
+    hook: Hook
   External Player:
     Unsupported Actions:
       looping playlists: döngüsel oynatma listeleri
@@ -806,16 +809,16 @@ Video:
       opening playlists: oynatma listelerini aç
       setting a playback rate: oynatma hızını ayarla
       starting video at offset: belirli bir konumda video başlatma
-    UnsupportedActionTemplate: '{externalPlayer} desteklemiyor: {action}'
-    OpeningTemplate: '{videoOrPlaylist}, {externalPlayer} içinde açılıyor...'
+    UnsupportedActionTemplate: "{externalPlayer} desteklemiyor: {action}"
+    OpeningTemplate: "{videoOrPlaylist}, {externalPlayer} içinde açılıyor..."
     playlist: oynatma listesi
     video: video
-    OpenInTemplate: '{externalPlayer} içinde aç'
+    OpenInTemplate: "{externalPlayer} içinde aç"
   Premieres: İlk gösterim
   Scroll to Bottom: Aşağıya Kaydır
   Show Super Chat Comment: Süper Sohbet Yorumunu Göster
   Upcoming: Yakında
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': Canlı sohbet bu yayın için kullanılamıyor. Yükleyen tarafından devre dışı bırakılmış olabilir.
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.": Canlı sohbet bu yayın için kullanılamıyor. Yükleyen tarafından devre dışı bırakılmış olabilir.
   Unhide Channel: Kanalı Göster
   Hide Channel: Kanalı Gizle
   More Options: Daha Fazla Seçenek
@@ -823,19 +826,19 @@ Video:
     TranslatedCaptionTemplate: '{language} ("{originalLanguage}" dilinden çevrildi)'
     Audio Tracks: Ses Parçaları
     Stats:
-      Media Formats: 'Medya Biçimleri: {formats}'
-      Bitrate: 'Bit Hızı: {bitrate} kbps'
-      CodecsVideoAudioNoItags: 'Kod Çözücüler: {videoCodec} / {audioCodec}'
+      Media Formats: "Medya Biçimleri: {formats}"
+      Bitrate: "Bit Hızı: {bitrate} kbps"
+      CodecsVideoAudioNoItags: "Kod Çözücüler: {videoCodec} / {audioCodec}"
       Stats: İstatistikler
-      Video ID: 'Video Kimliği: {videoId}'
-      Resolution: 'Çözünürlük: {width}x{height}@{frameRate}'
-      Player Dimensions: 'Oynatıcı Boyutları: {width}x{height}'
-      Volume: 'Ses Düzeyi: {volumePercentage}%'
-      Bandwidth: 'Bant Genişliği: {bandwidth} kbps'
-      Buffered: 'Ara Belleğe Alınan: {bufferedPercentage}%'
-      Dropped Frames / Total Frames: 'Kaybedilen Çerçeve: {droppedFrames} / Toplam Çerçeve: {totalFrames}'
-      CodecAudio: 'Kod Çözücü: {audioCodec} ({audioItag})'
-      CodecsVideoAudio: 'Kod Çözücüler: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})'
+      Video ID: "Video Kimliği: {videoId}"
+      Resolution: "Çözünürlük: {width}x{height}@{frameRate}"
+      Player Dimensions: "Oynatıcı Boyutları: {width}x{height}"
+      Volume: "Ses Düzeyi: {volumePercentage}%"
+      Bandwidth: "Bant Genişliği: {bandwidth} kbps"
+      Buffered: "Ara Belleğe Alınan: {bufferedPercentage}%"
+      Dropped Frames / Total Frames: "Kaybedilen Çerçeve: {droppedFrames} / Toplam Çerçeve: {totalFrames}"
+      CodecAudio: "Kod Çözücü: {audioCodec} ({audioItag})"
+      CodecsVideoAudio: "Kod Çözücüler: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})"
     Theatre Mode: Tiyatro Modu
     Exit Theatre Mode: Tiyatro Modundan Çık
     Full Window: Tam Pencere
@@ -845,7 +848,7 @@ Video:
     Hide Stats: İstatistikleri Gizle
     You appear to be offline: Çevrim dışı görünüyorsunuz.
     Playback will resume automatically when your connection comes back: Bağlantınız geri geldiğinde oynatma otomatik olarak devam edecektir.
-    Skipped segment: '{segmentCategory} bölümü atlandı'
+    Skipped segment: "{segmentCategory} bölümü atlandı"
     Autoplay is off: Otomatik Oynat Kapalı
     Autoplay is on: Otomatik Oynat Açık
   IP block: YouTube, IP adresinizin video izlemesini engelledi. Lütfen farklı bir VPN veya vekil sunucuya geçmeyi deneyin.
@@ -855,18 +858,18 @@ Video:
   DeArrow:
     Show Original Details: Düzenlenmemiş Detayları Göster
     Show Modified Details: Düzenlenmiş Detayları Göster
-#& Playlists
+  #& Playlists
   DRMProtected: DRM korumalı videolar, özel kapalı kaynak bileşenleri gerektirdiğinden FreeTube ile oynatılamaz. Bu videoyu izlemek istiyorsanız lütfen resmi YouTube web sitesinde DRM etkinleştirilmiş bir web tarayıcısında izleyin.
   Watched Progress Saved: İzlenen İlerleme Kaydedildi
   Save Watched Progress: İzlenen İlerlemeyi Kaydet
 Playlist:
   #& About
-  View Full Playlist: 'Tüm oynatma listesini görüntüle'
-  Last Updated On: 'Son güncelleme tarihi'
+  View Full Playlist: "Tüm oynatma listesini görüntüle"
+  Last Updated On: "Son güncelleme tarihi"
 
-# On Video Watch Page
-#* Published
-#& Views
+  # On Video Watch Page
+  #* Published
+  #& Views
   Playlist: Oynatma Listesi
   Sort By:
     DateAddedNewest: Son eklenen önce
@@ -881,43 +884,43 @@ Playlist:
     PublishedOldest: En erken yayınlanan ilk
     PublishedNewest: En son yayınlanan ilk
 Change Format:
-  Change Media Formats: 'Medya Biçimlerini Değiştir'
-  Use Dash Formats: 'DASH Biçimlerini Kullan'
-  Use Legacy Formats: 'Eski Biçimleri Kullan'
-  Use Audio Formats: 'Ses Biçimlerini Kullan'
-  Dash formats are not available for this video: 'DASH biçimleri bu video için kullanılabilir değil'
-  Audio formats are not available for this video: 'Ses biçimleri bu video için kullanılabilir değil'
+  Change Media Formats: "Medya Biçimlerini Değiştir"
+  Use Dash Formats: "DASH Biçimlerini Kullan"
+  Use Legacy Formats: "Eski Biçimleri Kullan"
+  Use Audio Formats: "Ses Biçimlerini Kullan"
+  Dash formats are not available for this video: "DASH biçimleri bu video için kullanılabilir değil"
+  Audio formats are not available for this video: "Ses biçimleri bu video için kullanılabilir değil"
   Legacy formats are not available for this video: Eski biçimler bu video için kullanılabilir değil
 Share:
-  Share Video: 'Videoyu Paylaş'
-  Share Playlist: 'Oynatma Listesini Paylaş'
-  Include Timestamp: 'Zaman Damgasını Dahil Et'
-  Copy Link: 'Bağlantıyı Kopyala'
-  Open Link: 'Bağlantıyı Aç'
-  Copy Embed: 'Bütünleşik Oynatıcı Kopyala'
-  Open Embed: 'Bütünleşik Oynatıcı Aç'
+  Share Video: "Videoyu Paylaş"
+  Share Playlist: "Oynatma Listesini Paylaş"
+  Include Timestamp: "Zaman Damgasını Dahil Et"
+  Copy Link: "Bağlantıyı Kopyala"
+  Open Link: "Bağlantıyı Aç"
+  Copy Embed: "Bütünleşik Oynatıcı Kopyala"
+  Open Embed: "Bütünleşik Oynatıcı Aç"
   # On Click
-  Invidious URL copied to clipboard: 'Invidious bağlantısı panoya kopyalandı'
-  Invidious Embed URL copied to clipboard: 'Invidious bütünleşik oynatıcı bağlantısı panoya kopyalandı'
-  YouTube URL copied to clipboard: 'YouTube bağlantısı panoya kopyalandı'
-  YouTube Embed URL copied to clipboard: 'YouTube bütünleşik oynatıcı bağlantısı panoya kopyalandı'
+  Invidious URL copied to clipboard: "Invidious bağlantısı panoya kopyalandı"
+  Invidious Embed URL copied to clipboard: "Invidious bütünleşik oynatıcı bağlantısı panoya kopyalandı"
+  YouTube URL copied to clipboard: "YouTube bağlantısı panoya kopyalandı"
+  YouTube Embed URL copied to clipboard: "YouTube bütünleşik oynatıcı bağlantısı panoya kopyalandı"
   YouTube Channel URL copied to clipboard: Youtube Kanalı Adresi panoya kopyalandı
   Invidious Channel URL copied to clipboard: Invidious Kanalı Adresi panoya kopyalandı
   Share Channel: Kanalı Paylaş
-Mini Player: 'Mini Oynatıcı'
+Mini Player: "Mini Oynatıcı"
 Comments:
-  Comments: 'Yorumlar'
-  Click to View Comments: 'Yorumları Görüntülemek İçin Tıklayın'
-  Getting comment replies, please wait: 'Yorum yanıtları yükleniyor, lütfen bekleyin'
-  There are no more comments for this video: 'Bu video için daha fazla yorum yok'
-  Hide Comments: 'Yorumları Gizle'
+  Comments: "Yorumlar"
+  Click to View Comments: "Yorumları Görüntülemek İçin Tıklayın"
+  Getting comment replies, please wait: "Yorum yanıtları yükleniyor, lütfen bekleyin"
+  There are no more comments for this video: "Bu video için daha fazla yorum yok"
+  Hide Comments: "Yorumları Gizle"
   # Context: View 10 Replies, View 1 Reply
-  View: 'Görüntüle'
-  Hide: 'Gizle'
-  Replies: 'Yanıtlar'
-  Reply: 'Yanıt'
-  There are no comments available for this video: 'Bu videoya hiç yorum yapılmamış'
-  Load More Comments: 'Daha Fazla Yorum Yükle'
+  View: "Görüntüle"
+  Hide: "Gizle"
+  Replies: "Yanıtlar"
+  Reply: "Yanıt"
+  There are no comments available for this video: "Bu videoya hiç yorum yapılmamış"
+  Load More Comments: "Daha Fazla Yorum Yükle"
   Newest first: En yeni ilk önce
   Top comments: En iyi yorumlar
   Show More Replies: Daha Fazla Yanıt Göster
@@ -925,29 +928,29 @@ Comments:
   And others: ve diğerleri
   Pinned by: Sabitleyen
   Member: Üye
-  View {replyCount} replies: '{replyCount} yanıtı görüntüle'
+  View {replyCount} replies: "{replyCount} yanıtı görüntüle"
   Hearted: Kalplendi
   Subscribed: Abone olundu
   There are no comments available for this post: Bu gönderi için hiç yorum yok
-Up Next: 'Sonraki'
+Up Next: "Sonraki"
 
 # Toast Messages
-Local API Error (Click to copy): 'Yerel API Hatası (Kopyalamak için tıklayın)'
-Invidious API Error (Click to copy): 'Invidious API Hatası (Kopyalamak için tıklayın)'
-Falling back to Invidious API: 'Invidious API''ye geri dönülüyor'
-Falling back to Local API: 'Yerel API''ye geri dönülüyor'
-Loop is now disabled: 'Döngü artık devre dışı'
-Loop is now enabled: 'Döngü artık etkin'
-Shuffle is now disabled: 'Karıştır artık devre dışı'
-Shuffle is now enabled: 'Karıştır artık etkin'
-The playlist has been reversed: 'Oynatma listesi tersine çevrildi'
-Playing Next Video: 'Sonraki Video Oynatılıyor'
-Playing Previous Video: 'Önceki Video Oynatılıyor'
-Canceled next video autoplay: 'Sonraki video otomatik oynatımı iptal edildi'
-'The playlist has ended. Enable loop to continue playing': 'Oynatma listesi sona erdi.  Devam etmek için döngüyü etkinleştir'
+Local API Error (Click to copy): "Yerel API Hatası (Kopyalamak için tıklayın)"
+Invidious API Error (Click to copy): "Invidious API Hatası (Kopyalamak için tıklayın)"
+Falling back to Invidious API: "Invidious API'ye geri dönülüyor"
+Falling back to Local API: "Yerel API'ye geri dönülüyor"
+Loop is now disabled: "Döngü artık devre dışı"
+Loop is now enabled: "Döngü artık etkin"
+Shuffle is now disabled: "Karıştır artık devre dışı"
+Shuffle is now enabled: "Karıştır artık etkin"
+The playlist has been reversed: "Oynatma listesi tersine çevrildi"
+Playing Next Video: "Sonraki Video Oynatılıyor"
+Playing Previous Video: "Önceki Video Oynatılıyor"
+Canceled next video autoplay: "Sonraki video otomatik oynatımı iptal edildi"
+"The playlist has ended. Enable loop to continue playing": "Oynatma listesi sona erdi.  Devam etmek için döngüyü etkinleştir"
 
-Yes: 'Evet'
-No: 'Hayır'
+Yes: "Evet"
+No: "Hayır"
 This video is unavailable because of missing formats. This can happen due to country unavailability.: Eksik biçimler nedeniyle bu video kullanılamıyor. Bu durum, ülke kullanılamazlığı nedeniyle gerçekleşebilir.
 Tooltips:
   Subscription Settings:
@@ -970,7 +973,7 @@ Tooltips:
     Custom External Player Arguments: Harici oynatıcıya iletmek isteyeceğiniz, herhangi özel komut satırı argümanları.
     Ignore Warnings: Mevcut harici oynatıcının geçerli eylemi desteklemediği durumlar için uyarıları bastır (örn. oynatma listelerini ters çevirme vb.).
     Custom External Player Executable: Öntanımlı olarak FreeTube, seçilen harici oynatıcının PATH ortam değişkeni aracılığıyla bulunabileceğini varsayacaktır. Gerekirse, burada özel bir yol ayarlanabilir.
-    External Player: 'Harici bir oynatıcı seçmek, videoyu (destekleniyorsa oynatma listesini) harici oynatıcıda açmak için önizleme görselinde bir simge görüntüleyecektir. Uyarı: Invidious ayarları harici oynatıcıları etkilemez.'
+    External Player: "Harici bir oynatıcı seçmek, videoyu (destekleniyorsa oynatma listesini) harici oynatıcıda açmak için önizleme görselinde bir simge görüntüleyecektir. Uyarı: Invidious ayarları harici oynatıcıları etkilemez."
     DefaultCustomArgumentsTemplate: "(Öntanımlı: '{defaultCustomArguments}')"
     Ignore Default Arguments: Harici oynatıcıya video URL'si dışında herhangi bir öntanımlı argüman gönderme (örn. oynatma hızı, oynatma listesi URL'si vb.). Özel argümanlar yine de gönderilecektir.
   Experimental Settings:
@@ -1006,35 +1009,35 @@ Channels:
   Channels: Kanallar
   Title: Kanal Listesi
   Search bar placeholder: Kanalları Ara
-  Count: '{number} kanal bulundu.'
+  Count: "{number} kanal bulundu."
   Unsubscribe Prompt: '"{channelName}" aboneliğinden çıkmak istediğinizden emin misiniz?'
 Clipboard:
   Copy failed: Panoya kopyalanamadı
   Cannot access clipboard without a secure connection: Güvenli bağlantı olmadan panoya erişilemiyor
 Chapters:
   Chapters: Bölümler
-  'Chapters list visible, current chapter: {chapterName}': 'Bölüm listesi görünür, geçerli bölüm: {chapterName}'
-  'Chapters list hidden, current chapter: {chapterName}': 'Bölüm listesi gizli, geçerli bölüm: {chapterName}'
+  "Chapters list visible, current chapter: {chapterName}": "Bölüm listesi görünür, geçerli bölüm: {chapterName}"
+  "Chapters list hidden, current chapter: {chapterName}": "Bölüm listesi gizli, geçerli bölüm: {chapterName}"
   Key Moments: Kilit Anlar
 Preferences: Tercihler
 Ok: Tamam
 Hashtag:
   Hashtag: Hashtag
   This hashtag does not currently have any videos: Bu hashtag'in şu anda herhangi bir videosu yok
-Channel Hidden: '{channel} kanal süzgecine eklendi'
-Go to page: '{page}. sayfaya git'
-Channel Unhidden: '{channel} kanal süzgecinden kaldırıldı'
+Channel Hidden: "{channel} kanal süzgecine eklendi"
+Go to page: "{page}. sayfaya git"
+Channel Unhidden: "{channel} kanal süzgecinden kaldırıldı"
 Trimmed input must be at least N characters long: Kırpılan girdi en az 1 karakter uzunluğunda olmalıdır | Kırpılan girdi en az {length} karakter uzunluğunda olmalıdır
 Tag already exists: '"{tagName}" etiketi zaten var'
 Close Banner: Afişi Kapat
 Age Restricted:
   This video is age restricted: Bu videoda yaş sınırlaması var
   This channel is age restricted: Bu kanalda yaş sınırlaması var
-Display Label: '{label}: {value}'
+Display Label: "{label}: {value}"
 checkmark: ✓
 Feed:
-  Refresh Feed: '{subscriptionName} yenile'
-  Feed Last Updated: '{feedName} akışı son güncelenme: {date}'
+  Refresh Feed: "{subscriptionName} yenile"
+  Feed Last Updated: "{feedName} akışı son güncelenme: {date}"
 Moments Ago: az önce
 Yes, Restart: Evet, yeniden başlat
 Yes, Open Link: Evet, bağlantıyı aç
@@ -1051,7 +1054,7 @@ Search Listing:
     New: Yeni
     3D: 3B
     8K: 8K
-KeyboardShortcutTemplate: '{label} ({shortcut})'
+KeyboardShortcutTemplate: "{label} ({shortcut})"
 Keys:
   arrowdown: Aşağı Ok
   arrowleft: Sol Ok
@@ -1065,7 +1068,7 @@ Keys:
 shortcutJoinOperator: +
 Right-click or hold to see history: Geçmişi görmek için sağ tıklayın ya da basılı tutun
 Description:
-  Expand Description: '...devamı'
+  Expand Description: "...devamı"
   Collapse Description: Daha az göster
 Autoplay Interruption Timer: Otomatik oynatma, {autoplayInterruptionIntervalHours} saattir aktif olmadığı için iptal edildi
 shortcutLabelSeparator: ｜
@@ -1112,7 +1115,7 @@ KeyboardShortcutPrompt:
   Sections:
     App:
       General: Uygulama: Genel
-      Situational: 'Uygulama: Durumsal'
+      Situational: "Uygulama: Durumsal"
     Video:
       General: Video: Genel
       Playback: Video: Oynatım

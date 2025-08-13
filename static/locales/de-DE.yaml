@@ -31,7 +31,7 @@ Global:
   Posts: Beiträge
   Sort By: Sortieren nach
 
-# Search Bar
+  # Search Bar
   Counts:
     Video Count: 1 Video | {count} Videos
     Channel Count: 1 Kanal | {count} Kanäle
@@ -40,7 +40,8 @@ Global:
     Watching Count: 1 Zuschauer | {count} Zuschauende
     Comment Count: 1 Kommentar | {count} Kommentare
     Like Count: 1 Gefällt mir | {count} Gefällt mir
-Search / Go to URL: Suchen / URL öffnen
+Search / Go to URL:
+  Suchen / URL öffnen
   # In Filter Button
 Search Filters:
   Search Filters: Suchfilter
@@ -69,12 +70,12 @@ Search Filters:
     All Durations: Jede Dauer
     Short (< 4 minutes): Kurz (< 4 Minuten)
     Long (> 20 minutes): Lang (> 20 Minuten)
-  # On Search Page
+    # On Search Page
     Medium (4 - 20 minutes): Mittel (4 - 20 Minuten)
   Search Results: Suchergebnisse
   Fetching results. Please wait: Ergebnisse werden abgerufen. Bitte warten
   Fetch more results: Weitere Ergebnisse abrufen
-# Sidebar
+  # Sidebar
   There are no more results for this search: Für diese Suche gibt es keine weiteren Ergebnisse
   Features:
     3D: 3D
@@ -90,9 +91,9 @@ Search Filters:
     Location: Region
   Clear Filters: Suchfilter zurücksetzen
 Subscriptions:
-    # On Subscriptions Page
+  # On Subscriptions Page
   Subscriptions: Abos
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': Deine Aboliste ist derzeit leer. Wenn du deine Abos importieren möchtest, wähle in den Einstellungen unter dem Bereich „Daten“ „Abos importieren“. Alternativ kannst du nach einem Kanal suchen und diesen abonnieren.
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.": Deine Aboliste ist derzeit leer. Wenn du deine Abos importieren möchtest, wähle in den Einstellungen unter dem Bereich „Daten“ „Abos importieren“. Alternativ kannst du nach einem Kanal suchen und diesen abonnieren.
   This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: Dieses Profil hat eine große Anzahl von Abos.  RSS zur Vermeidung von Geschwindigkeitsbeschränkungen erzwingen
   Load More Videos: Weitere Videos laden
   Error Channels: Kanäle mit Fehlern
@@ -155,13 +156,13 @@ User Playlists:
       This playlist does not exist: Diese Playlist existiert nicht
       This playlist is now used for quick bookmark: Diese Playlist wird jetzt für „Schnelle Lesezeichen“ genutzt
       This playlist is now used for quick bookmark instead of {oldPlaylistName}. Click here to undo: Diese Playlist wird jetzt anstatt {oldPlaylistName} für „Schnelle Lesezeichen“ genutzt. Hier klicken, um dies rückgängig zu machen
-      Reverted to use {oldPlaylistName} for quick bookmark: '{oldPlaylistName} wird wieder für „Schnelle Lesezeichen“ genutzt'
+      Reverted to use {oldPlaylistName} for quick bookmark: "{oldPlaylistName} wird wieder für „Schnelle Lesezeichen“ genutzt"
       This playlist is already being used for quick bookmark.: Diese Playlist wird bereits für „Schnelle Lesezeichen“ verwendet.
       This playlist has a video with a duration error: Diese Playlist enthält mindestens ein Video ohne Dauer. Daher wird die Playlist so sortiert, als ob die Dauer null wäre.
       Video has been removed. Click here to undo.: Video wurde entfernt. Klicke hier, um das Entfernen rückgängig zu machen.
     Search for Videos: Nach Videos suchen
   AddVideoPrompt:
-    N playlists selected: '{playlistCount} ausgewählt'
+    N playlists selected: "{playlistCount} ausgewählt"
     Search in Playlists: In Playlists suchen
     Save: Speichern
     Toast:
@@ -169,10 +170,10 @@ User Playlists:
       "{videoCount} video(s) added to 1 playlist": 1 Video zu 1 Playlist hinzugefügt | {videoCount} Videos zu 1 Playlist hinzugefügt
       "{videoCount} video(s) added to {playlistCount} playlists": 1 Video zu {playlistCount} Playlists hinzugefügt | {videoCount} Videos zu {playlistCount} Playlists hinzugefügt
     Select a playlist to add your N videos to: Wähle eine Playlist, der du dein Video hinzufügen möchtest | Wähle eine Playlist, der du deine {videoCount} Videos hinzufügen möchtest
-    Added {count} Times: 'Bereits hinzugefügt | {count} Mal hinzugefügt'
+    Added {count} Times: "Bereits hinzugefügt | {count} Mal hinzugefügt"
     Allow Adding Duplicate Video(s): Hinzufügen doppelter Videos zulassen
-    "{videoCount}/{totalVideoCount} Videos Will Be Added": '{videoCount}/{totalVideoCount} Videos werden hinzugefügt'
-    "{videoCount}/{totalVideoCount} Videos Already Added": '{videoCount}/{totalVideoCount} bereits hinzugefügte Videos'
+    "{videoCount}/{totalVideoCount} Videos Will Be Added": "{videoCount}/{totalVideoCount} Videos werden hinzugefügt"
+    "{videoCount}/{totalVideoCount} Videos Already Added": "{videoCount}/{totalVideoCount} bereits hinzugefügte Videos"
   CreatePlaylistPrompt:
     New Playlist Name: Neuer Name der Playlist
     Create: Erstellen
@@ -193,7 +194,7 @@ User Playlists:
   Are you sure you want to remove {playlistItemCount} watched videos from this playlist? This cannot be undone: Bist du sicher, dass du ein angesehenes Video aus dieser Playlist entfernen möchtest? Dies kann nicht rückgängig gemacht werden. | Bist du sicher, dass du {playlistItemCount} angesehene Videos aus dieser Playlist entfernen möchtest? Dies kann nicht rückgängig gemacht werden.
   Export Playlist: Diese Playlist exportieren
   The playlist has been successfully exported: Die Playlist wurde erfolgreich exportiert
-  TotalTimePlaylist: 'Gesamtzeit: {duration}'
+  TotalTimePlaylist: "Gesamtzeit: {duration}"
 History:
   # On History Page
   History: Verlauf
@@ -230,8 +231,9 @@ Settings:
       End: Ende
       Hidden: Versteckt
       Blur: Unschärfe
-    Region for Trending: Region für Trends
-        #! List countries
+    Region for Trending:
+      Region für Trends
+      #! List countries
     Check for Latest Blog Posts: Nach neuen Blogeinträgen suchen
     Check for Updates: Auf Updates prüfen
     View all Invidious instance information: Alle Informationen zur Invidious-Instanz anzeigen
@@ -361,8 +363,9 @@ Settings:
       Everforest Light Aqua: Everforest Helltürkis
       Everforest Light Blue: Everforest Hellblau
       Everforest Light Purple: Everforest Helllilla
-    Secondary Color Theme: Sekundäres Farbschema
-        #* Main Color Theme
+    Secondary Color Theme:
+      Sekundäres Farbschema
+      #* Main Color Theme
     UI Scale: Skalierung der Benutzeroberfläche
     Disable Smooth Scrolling: Gleichmäßiges Scrollen deaktivieren
     Expand Side Bar by Default: Seitenleiste standardmäßig erweitern
@@ -429,7 +432,7 @@ Settings:
     Fetch Automatically: Abos automatisch abrufen
     Confirm Before Unsubscribing: Unbeabsichtigtes Deabonnieren verhindern
 
-    'Limit the number of videos displayed for each channel': Anzahl der für jeden Kanal angezeigten Videos begrenzen
+    "Limit the number of videos displayed for each channel": Anzahl der für jeden Kanal angezeigten Videos begrenzen
     To: Limitieren auf
   Privacy Settings:
     Watch history has been cleared: Wiedergabeverlauf wurde gelöscht
@@ -515,8 +518,8 @@ Settings:
     Hide Channels: Videos aus Kanälen ausblenden
     Hide Channels Placeholder: Kanal-ID
     Display Titles Without Excessive Capitalisation: Titel ohne übermäßige Großschreibung und Zeichensetzung anzeigen
-    Hide Channel Playlists: 'Tab „Playlists“ im Kanal ausblenden'
-    Hide Channel Shorts: 'Tab „Shorts“ im Kanal ausblenden'
+    Hide Channel Playlists: "Tab „Playlists“ im Kanal ausblenden"
+    Hide Channel Shorts: "Tab „Shorts“ im Kanal ausblenden"
     Hide Featured Channels: Hervorgehobene Kanäle ausblenden
     Sections:
       Side Bar: Seitenleiste
@@ -524,10 +527,10 @@ Settings:
       General: Allgemein
       Watch Page: Während dem Anschauen
       Subscriptions Page: Abos
-    Hide Channel Podcasts: 'Tab „Podcasts“ im Kanal ausblenden'
+    Hide Channel Podcasts: "Tab „Podcasts“ im Kanal ausblenden"
     Hide Subscriptions Videos: Videos aus Abos ausblenden
     Hide Subscriptions Shorts: Shorts aus Abos ausblenden
-    Hide Channel Releases: 'Tab „Veröffentlichungen“ im Kanal ausblenden'
+    Hide Channel Releases: "Tab „Veröffentlichungen“ im Kanal ausblenden"
     Hide Subscriptions Live: Livestreams aus Abos ausblenden
     Hide Profile Pictures in Comments: Profilbilder in den Kommentaren ausblenden
     Hide Channels Invalid: Kanal-ID war ungültig
@@ -536,7 +539,7 @@ Settings:
     Hide Channels API Error: Fehler beim Abrufen des Kontos mit der bereitgestellten ID. Bitte überprüfe erneut, ob die ID korrekt ist.
     Hide Videos and Playlists Containing Text: Videos und Playlists, die Text enthalten, ausblenden
     Hide Videos and Playlists Containing Text Placeholder: Wort, Wortfragment oder Phrase
-    Hide Channel Home: 'Tab „Startseite“ im Kanal ausblenden'
+    Hide Channel Home: "Tab „Startseite“ im Kanal ausblenden"
     Show Added Items: Hinzugefügte Elemente anzeigen
     Hide Channel Courses: Tab „Kurse“ im Kanal ausblenden
     Hide Channel Posts: Tab „Beiträge“ im Kanal ausblenden
@@ -559,7 +562,7 @@ Settings:
     Proxy Warning: FreeTube hat keinen eingebauten Proxy, kann aber mit einem externen Proxy verbunden werden, wie z. B. einem, der auf deinem Gerät läuft wie Tor, oder einem externen Proxy wie einem SOCKS5-Proxy, der von einigen VPNs bereitgestellt wird. Falls aktiviert, stelle sicher, dass dein Proxy/Tor richtig konfiguriert ist, da FreeTube ansonsten keine Daten abrufen kann.
   SponsorBlock Settings:
     Notify when sponsor segment is skipped: Benachrichtigen, wenn ein Abschnitt übersprungen wird
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': SponsorBlock-API-URL (Standard ist https://sponsor.ajay.app)
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)": SponsorBlock-API-URL (Standard ist https://sponsor.ajay.app)
     Enable SponsorBlock: SponsorBlock aktivieren
     SponsorBlock Settings: SponsorBlock
     Skip Options:
@@ -571,7 +574,7 @@ Settings:
     Category Color: Kategoriefarbe
     UseDeArrowTitles: DeArrow-Videotitel verwenden
     UseDeArrowThumbnails: DeArrow für Miniaturansichten verwenden
-    'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': DeArrow Thumbnail Generator API URL (Standard ist https://dearrow-thumb.ajay.app)
+    "DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)": DeArrow Thumbnail Generator API URL (Standard ist https://dearrow-thumb.ajay.app)
   External Player Settings:
     Ignore Unsupported Action Warnings: Warnungen vor nicht unterstützten Aktionen ignorieren
     External Player: Externer Video-Player
@@ -613,7 +616,7 @@ About:
   #On About page
   About: Über
   #& About
-#On Channel Page
+  #On Channel Page
   Website: Website
   Blog: Blog
   Credits: Danksagungen
@@ -677,7 +680,7 @@ Channel:
   This channel does not exist: Dieser Kanal existiert nicht
   Posts:
     This channel currently does not have any posts: Dieser Kanal hat derzeit keine Beiträge
-    votes: '{votes} Stimmen'
+    votes: "{votes} Stimmen"
     Reveal Answers: Antworten anzeigen
     Hide Answers: Antworten verbergen
     Video hidden by FreeTube: Video versteckt von FreeTube
@@ -716,12 +719,12 @@ Video:
   Enable Live Chat: Live-Chat aktivieren
   Live Chat is currently not supported in this build.: Live-Chat wird in diesem Build derzeit nicht unterstützt.
   Live chat is enabled. Chat messages will appear here once sent.: Live-Chat ist aktiviert. Chat-Nachrichten werden hier angezeigt, sobald sie gesendet wurden.
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': Live-Chat wird von der Invidious-API derzeit nicht unterstützt. Eine direkte Verbindung zu YouTube ist erforderlich.
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.": Live-Chat wird von der Invidious-API derzeit nicht unterstützt. Eine direkte Verbindung zu YouTube ist erforderlich.
   Published:
     In less than a minute: In weniger als einer Minute
   Published on: Veröffentlicht am
 
-#& Videos
+  #& Videos
   Video has been removed from your history: Video wurde aus deinem Verlauf entfernt
   Video has been marked as watched: Video wurde als angesehen markiert
   Remove From History: Aus dem Verlauf entfernen
@@ -754,6 +757,7 @@ Video:
     sponsor: Sponsor
     recap: Vorschau/Rückblick
     filler: Füller
+    hook: Hook
   External Player:
     OpenInTemplate: In {externalPlayer} öffnen
     Unsupported Actions:
@@ -764,15 +768,15 @@ Video:
       reversing playlists: Playlists umkehren
       opening specific video in a playlist (falling back to opening the video): Bestimmtes Video aus einer Playlist öffnen (Rückgriff auf Öffnen des Videos)
       opening playlists: Playlists öffnen
-    UnsupportedActionTemplate: '{externalPlayer} unterstützt nicht: {action}'
-    OpeningTemplate: '{videoOrPlaylist} wird in {externalPlayer} geöffnet ...'
+    UnsupportedActionTemplate: "{externalPlayer} unterstützt nicht: {action}"
+    OpeningTemplate: "{videoOrPlaylist} wird in {externalPlayer} geöffnet ..."
     playlist: Playlist
     video: Video
   Premieres: Premiere
   Show Super Chat Comment: Super-Chat-Kommentar anzeigen
   Scroll to Bottom: Nach unten scrollen
   Upcoming: Demnächst
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': Live-Chat ist für diesen Stream nicht verfügbar. Möglicherweise wurde er vom Uploader deaktiviert.
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.": Live-Chat ist für diesen Stream nicht verfügbar. Möglicherweise wurde er vom Uploader deaktiviert.
   Unhide Channel: Kanal anzeigen
   Hide Channel: Kanal ausblenden
   More Options: Weitere Optionen
@@ -785,22 +789,22 @@ Video:
     Show Stats: Statistiken anzeigen
     Stats:
       Stats: Statistiken
-      Video ID: 'Videokennung (ID): {videoId}'
-      Media Formats: 'Medienformate: {formats}'
-      Resolution: 'Auflösung: {width}×{height}@{frameRate}'
-      Player Dimensions: 'Player-Dimensionen: {width}×{height}'
-      Bitrate: 'Bitrate: {bitrate} kb/s'
-      Volume: 'Lautstärke: {volumePercentage} %'
-      Bandwidth: 'Bandbreite: {bandwidth} kb/s'
-      Buffered: 'Gepuffert: {bufferedPercentage} %'
-      CodecAudio: 'Codec: {audioCodec} ({audioItag})'
-      CodecsVideoAudio: 'Codecs: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})'
-      Dropped Frames / Total Frames: 'Ausgelassene Einzelbilder: {droppedFrames} / Einzelbilder insgesamt: {totalFrames}'
-      CodecsVideoAudioNoItags: 'Codecs: {videoCodec} / {audioCodec}'
+      Video ID: "Videokennung (ID): {videoId}"
+      Media Formats: "Medienformate: {formats}"
+      Resolution: "Auflösung: {width}×{height}@{frameRate}"
+      Player Dimensions: "Player-Dimensionen: {width}×{height}"
+      Bitrate: "Bitrate: {bitrate} kb/s"
+      Volume: "Lautstärke: {volumePercentage} %"
+      Bandwidth: "Bandbreite: {bandwidth} kb/s"
+      Buffered: "Gepuffert: {bufferedPercentage} %"
+      CodecAudio: "Codec: {audioCodec} ({audioItag})"
+      CodecsVideoAudio: "Codecs: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})"
+      Dropped Frames / Total Frames: "Ausgelassene Einzelbilder: {droppedFrames} / Einzelbilder insgesamt: {totalFrames}"
+      CodecsVideoAudioNoItags: "Codecs: {videoCodec} / {audioCodec}"
     You appear to be offline: Du scheinst offline zu sein.
     Playback will resume automatically when your connection comes back: Die Wiedergabe wird automatisch fortgesetzt, wenn deine Verbindung wiederhergestellt ist.
-    Skipped segment: 'Segment {segmentCategory} übersprungen'
-    TranslatedCaptionTemplate: '{language} (übersetzt von {originalLanguage})'
+    Skipped segment: "Segment {segmentCategory} übersprungen"
+    TranslatedCaptionTemplate: "{language} (übersetzt von {originalLanguage})"
     Exit Full Window: Vollständiges Fenster beenden
     Hide Stats: Statistiken ausblenden
     Autoplay is off: Automatische Wiedergabe ist ausgeschaltet
@@ -813,7 +817,7 @@ Video:
     Show Modified Details: Geänderte Details anzeigen
     Show Original Details: Originaldetails anzeigen
   DRMProtected: DRM-geschützte Videos können in FreeTube nicht abgespielt werden, da sie proprietäre Closed-Source-Komponenten benötigen. Wenn du dieses Video ansehen möchtest, sieh es dir bitte auf der offiziellen YouTube-Website in einem DRM-fähigen Webbrowser an.
-#& Playlists
+  #& Playlists
   Save Watched Progress: Videofortschritt speichern
   Watched Progress Saved: Videofortschritt gespeichert
 Playlist:
@@ -822,9 +826,9 @@ Playlist:
   Last Updated On: Zuletzt aktualisiert am
   Playlist: Playlist
 
-# On Video Watch Page
-#* Published
-#& Views
+  # On Video Watch Page
+  #* Published
+  #& Views
   Sort By:
     VideoTitleDescending: Titel (Z-A)
     DateAddedNewest: Zuletzt hinzugefügt zuerst
@@ -882,7 +886,7 @@ Comments:
   And others: und andere
   Pinned by: Angeheftet von
   Member: Mitglied
-  View {replyCount} replies: '{replyCount} Antworten ansehen'
+  View {replyCount} replies: "{replyCount} Antworten ansehen"
   Hearted: Gefällt mir
   Subscribed: Abonniert
   There are no comments available for this post: Keine Kommentare für diesen Beitrag vorhanden
@@ -901,16 +905,16 @@ Shuffle is now enabled: Zufallswiedergabe ist jetzt aktiviert
 Playing Next Video: Nächstes Video wird abgespielt
 Playing Previous Video: Vorheriges Video wird abgespielt
 Canceled next video autoplay: Automatische Wiedergabe des nächsten Videos abgebrochen
-'The playlist has ended. Enable loop to continue playing': 'Ende der Playlist erreicht. Aktiviere die Wiederholung, um die Wiedergabe fortzusetzen'
+"The playlist has ended. Enable loop to continue playing": "Ende der Playlist erreicht. Aktiviere die Wiederholung, um die Wiedergabe fortzusetzen"
 
 Yes: Ja
 No: Nein
 Locale Name: Deutsch
 Profile:
-  '{profile} is now the active profile': '{profile} ist jetzt dein aktives Profil'
+  "{profile} is now the active profile": "{profile} ist jetzt dein aktives Profil"
   Your default profile has been changed to your primary profile: Dein Standardprofil wurde in dein Hauptprofil geändert
-  Removed {profile} from your profiles: '{profile} wurde aus deinen Profilen entfernt'
-  Your default profile has been set to {profile}: 'Dein Standardprofil wurde auf {profile} eingestellt'
+  Removed {profile} from your profiles: "{profile} wurde aus deinen Profilen entfernt"
+  Your default profile has been set to {profile}: "Dein Standardprofil wurde auf {profile} eingestellt"
   Profile has been created: Profil wurde erstellt
   Profile has been updated: Profil wurde aktualisiert
   Your profile name cannot be empty: Dein Profilname darf nicht leer sein
@@ -928,14 +932,13 @@ Profile:
   Profile Manager: Profilverwaltung
   All Channels: Alle Kanäle
   Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: Bist du sicher, dass du die ausgewählten Kanäle löschen möchtest? Dadurch wird der Kanal nicht aus einem anderen Profil gelöscht.
-  ? This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.
-  : Dies ist dein Hauptprofil. Bist du sicher, dass du die ausgewählten Kanäle löschen möchtest? Die gleichen Kanäle werden auch in allen anderen Profilen gelöscht.
+  This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.: Dies ist dein Hauptprofil. Bist du sicher, dass du die ausgewählten Kanäle löschen möchtest? Die gleichen Kanäle werden auch in allen anderen Profilen gelöscht.
   No channel(s) have been selected: Es wurde kein Kanal/keine Kanäle ausgewählt
   Add Selected To Profile: Ausgewählte zum Profil hinzufügen
   Delete Selected: Ausgewählte löschen
   Select None: Alles abwählen
   Select All: Alles auswählen
-  '{number} selected': '{number} ausgewählt'
+  "{number} selected": "{number} ausgewählt"
   Other Channels: Andere Kanäle
   Subscription List: Abo-Liste
   Profile Select: Profilauswahl
@@ -973,7 +976,7 @@ Tooltips:
     Ignore Warnings: Warnungen unterdrücken, wenn der aktuelle externe Video-Player die aktuelle Aktion nicht unterstützt (z. B. das Umkehren von Playlists usw.).
     Custom External Player Executable: Standardmäßig wird FreeTube annehmen, dass der gewählte externe Video-Player unter der PATH-Umgebungsvariable gefunden werden kann. Falls nötig, kann hier ein benutzerdefinierter Pfad festgelegt werden.
     External Player: Wenn du einen externen Video-Player auswählst, wird auf dem Vorschaubild ein Symbol angezeigt, mit dem du das Video (die Playlist, falls unterstützt) im externen Video-Player öffnen kannst. Achtung, die Einstellungen von Invidious wirken sich nicht auf externe Video-Player aus.
-    DefaultCustomArgumentsTemplate: '(Standardwert: „{defaultCustomArguments}“)'
+    DefaultCustomArgumentsTemplate: "(Standardwert: „{defaultCustomArguments}“)"
     Ignore Default Arguments: Schicke keine Standardargumente an den externen Video-Player außer der Video URL (z.B. Abspiel-Geschwindigkeit, Playlist-URL etc.). Besondere Argumente werden weiterhin weitergeleitet.
   Experimental Settings:
     Replace HTTP Cache: Deaktiviert den festplattenbasierten HTTP-Cache von Electron und aktiviert einen benutzerdefinierten In-Memory-Image-Cache. Dies führt zu einer erhöhten RAM-Auslastung.
@@ -1006,7 +1009,7 @@ Channels:
   Channels: Kanäle
   Title: Kanal-Liste
   Search bar placeholder: Kanäle durchsuchen
-  Count: '{number} Kanal/Kanäle gefunden.'
+  Count: "{number} Kanal/Kanäle gefunden."
   Empty: Deine Kanalliste ist derzeit leer.
   Unsubscribe Prompt: Bist du sicher, dass du dein Abo für „{channelName}“ entfernen willst?
 Clipboard:
@@ -1014,29 +1017,29 @@ Clipboard:
   Cannot access clipboard without a secure connection: Zugriff auf die Zwischenablage ist ohne sichere Verbindung nicht möglich
 Chapters:
   Chapters: Kapitel
-  'Chapters list visible, current chapter: {chapterName}': 'Kapitelliste sichtbar, aktuelles Kapitel: {chapterName}'
-  'Chapters list hidden, current chapter: {chapterName}': 'Kapitelliste ausgeblendet, aktuelles Kapitel: {chapterName}'
+  "Chapters list visible, current chapter: {chapterName}": "Kapitelliste sichtbar, aktuelles Kapitel: {chapterName}"
+  "Chapters list hidden, current chapter: {chapterName}": "Kapitelliste ausgeblendet, aktuelles Kapitel: {chapterName}"
   Key Moments: Highlights
 Preferences: Einstellungen
 Ok: OK
 Hashtag:
   Hashtag: Hashtag
   This hashtag does not currently have any videos: Dieser Hashtag enthält derzeit keine Videos
-Channel Hidden: '{channel} wurde zum Kanalfilter hinzugefügt'
+Channel Hidden: "{channel} wurde zum Kanalfilter hinzugefügt"
 Go to page: Zu {page} gehen
-Channel Unhidden: '{channel} wurde aus dem Kanalfilter entfernt'
+Channel Unhidden: "{channel} wurde aus dem Kanalfilter entfernt"
 Trimmed input must be at least N characters long: Gekürzte Eingaben müssen mindestens 1 Zeichen lang sein | Gekürzte Eingaben müssen mindestens {length} Zeichen lang sein
 Tag already exists: Das Schlagwort „{tagName}“ existiert bereits
 Close Banner: Banner schließen
 Age Restricted:
   This channel is age restricted: Dieser Kanal ist altersbeschränkt
   This video is age restricted: Dieses Video ist altersbeschränkt
-Display Label: '{label}: {value}'
+Display Label: "{label}: {value}"
 checkmark: ✓
 Moments Ago: vor wenigen Augenblicken
 Feed:
-  Refresh Feed: '{subscriptionName} neu laden'
-  Feed Last Updated: '{feedName} zuletzt aktualisiert: {date}'
+  Refresh Feed: "{subscriptionName} neu laden"
+  Feed Last Updated: "{feedName} zuletzt aktualisiert: {date}"
 Yes, Delete: Ja, löschen
 Cancel: Abbrechen
 Search character limit: Die Suche ist länger als das {searchCharacterLimit}-Zeichen-Limit
@@ -1062,22 +1065,22 @@ Keys:
   plus: Plus
   enter: Enter
   shift: Shift
-KeyboardShortcutTemplate: '{label} ({shortcut})'
+KeyboardShortcutTemplate: "{label} ({shortcut})"
 shortcutJoinOperator: +
 Right-click or hold to see history: Mit der rechten Maustaste klicken oder halten, um den Verlauf zu sehen
 Autoplay Interruption Timer: Automatische Wiedergabe wurde aufgrund von {autoplayInterruptionIntervalHours} Stunden Inaktivität abgebrochen
 Description:
   Collapse Description: Weniger anzeigen
-  Expand Description: '...mehr'
+  Expand Description: "...mehr"
 KeyboardShortcutPrompt:
   Keyboard Shortcuts: Tastenkombinationen
   Sections:
     Video:
-      Playback: 'Video: Wiedergabe'
-      General: 'Video: Allgemein'
+      Playback: "Video: Wiedergabe"
+      General: "Video: Allgemein"
     App:
-      Situational: 'App: Situationsbezogen'
-      General: 'App: Allgemein'
+      Situational: "App: Situationsbezogen"
+      General: "App: Allgemein"
   History Backward: Eine Seite zurückgehen
   New Window: Ein neues Fenster öffnen
   Navigate to Settings: Zur Einstellungsseite navigieren

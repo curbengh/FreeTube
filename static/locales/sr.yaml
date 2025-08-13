@@ -1,34 +1,34 @@
 # Put the name of your locale in the same language
-Locale Name: 'Српски'
+Locale Name: "Српски"
 
 # Webkit Menu Bar
-File: 'Фајл'
-Quit: 'Напусти'
-Edit: 'Измени'
-Undo: 'Поништи'
-Redo: 'Обнови'
-Cut: 'Исеци'
-Copy: 'Копирај'
-Paste: 'Налепи'
-Delete: 'Избриши'
-Select all: 'Изабери све'
-Reload: 'Освежи'
-Force Reload: 'Присилно освежи'
-Toggle Developer Tools: 'Укључи алатке за програмере'
-Actual size: 'Стварна величина'
-Zoom in: 'Увећај'
-Zoom out: 'Умањи'
-Toggle fullscreen: 'Укључи цео екран'
-Window: 'Прозор'
-Minimize: 'Минимизирај'
-Close: 'Затвори'
-Back: 'Назад'
-Forward: 'Напред'
+File: "Фајл"
+Quit: "Напусти"
+Edit: "Измени"
+Undo: "Поништи"
+Redo: "Обнови"
+Cut: "Исеци"
+Copy: "Копирај"
+Paste: "Налепи"
+Delete: "Избриши"
+Select all: "Изабери све"
+Reload: "Освежи"
+Force Reload: "Присилно освежи"
+Toggle Developer Tools: "Укључи алатке за програмере"
+Actual size: "Стварна величина"
+Zoom in: "Увећај"
+Zoom out: "Умањи"
+Toggle fullscreen: "Укључи цео екран"
+Window: "Прозор"
+Minimize: "Минимизирај"
+Close: "Затвори"
+Back: "Назад"
+Forward: "Напред"
 
 # Global
 # Anything shared among components / views should be put here
 Global:
-  Videos: 'Видео снимци'
+  Videos: "Видео снимци"
 
   Counts:
     Video Count: 1 видео снимак | {count} видео снимака
@@ -42,47 +42,48 @@ Global:
   Posts: Постови
   Shorts: Кратки
   Sort By: Сортирање по
-Version {versionNumber} is now available!  Click for more details: 'Верзија {versionNumber} је сада достуна!  Кликните за више детаља'
-Download From Site: 'Преузми са сајта'
-A new blog is now available, {blogTitle}. Click to view more: 'Нови блог је сада доступан, {blogTitle}. Кликните да бисте видели више'
+Version {versionNumber} is now available!  Click for more details: "Верзија {versionNumber} је сада достуна!  Кликните за више детаља"
+Download From Site: "Преузми са сајта"
+A new blog is now available, {blogTitle}. Click to view more: "Нови блог је сада доступан, {blogTitle}. Кликните да бисте видели више"
 
 # Search Bar
-Search / Go to URL: 'Претрага / Иди на URL'
+Search / Go to URL:
+  "Претрага / Иди на URL"
   # In Filter Button
 Search Filters:
-  Search Filters: 'Филтери претраге'
+  Search Filters: "Филтери претраге"
   Sort By:
-    Most Relevant: 'Најрелевантније'
-    Rating: 'Оцена'
-    Upload Date: 'Датум отпремања'
-    View Count: 'Број прегледа'
+    Most Relevant: "Најрелевантније"
+    Rating: "Оцена"
+    Upload Date: "Датум отпремања"
+    View Count: "Број прегледа"
   Time:
-    Time: 'Време'
-    Any Time: 'Било које време'
-    Last Hour: 'Последњи сат'
-    Today: 'Данас'
-    This Week: 'Ове недеље'
-    This Month: 'Овог месеца'
-    This Year: 'Ове године'
+    Time: "Време"
+    Any Time: "Било које време"
+    Last Hour: "Последњи сат"
+    Today: "Данас"
+    This Week: "Ове недеље"
+    This Month: "Овог месеца"
+    This Year: "Ове године"
   Type:
-    Type: 'Врста'
-    All Types: 'Све врсте'
-    Videos: 'Видео снимци'
-    Channels: 'Канали'
+    Type: "Врста"
+    All Types: "Све врсте"
+    Videos: "Видео снимци"
+    Channels: "Канали"
     #& Playlists
     Movies: Филмови
   Duration:
-    Duration: 'Трајање'
-    All Durations: 'Сва трајања'
-    Short (< 4 minutes): 'Кратко (< 4 минута)'
-    Long (> 20 minutes): 'Дуго (> 20 минута)'
-  # On Search Page
+    Duration: "Трајање"
+    All Durations: "Сва трајања"
+    Short (< 4 minutes): "Кратко (< 4 минута)"
+    Long (> 20 minutes): "Дуго (> 20 минута)"
+    # On Search Page
     Medium (4 - 20 minutes): Средње (4 - 20 минута)
-  Search Results: 'Резултати претраге'
-  Fetching results. Please wait: 'Прикупљање резултата. Сачекајте'
-  Fetch more results: 'Прикупити више резултата'
-  There are no more results for this search: 'Нема више резултата за ову претрагу'
-# Sidebar
+  Search Results: "Резултати претраге"
+  Fetching results. Please wait: "Прикупљање резултата. Сачекајте"
+  Fetch more results: "Прикупити више резултата"
+  There are no more results for this search: "Нема више резултата за ову претрагу"
+  # Sidebar
   Features:
     Creative Commons: Creative Commons
     3D: 3D
@@ -97,11 +98,11 @@ Search Filters:
     360 Video: 360 видео
   Clear Filters: Очисти филтере
 Subscriptions:
-    # On Subscriptions Page
-  Subscriptions: 'Праћења'
-  This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: 'Овај профил има велики број праћења.  Присиљавање RSS-а да се избегне ограничавање брзине'
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': 'Ваша листа праћења је тренутно празна. Ако желите да увезете своја праћења, можете отићи у Подешавања података и изабрати Увоз праћења или можете претражити канал и запратити га.'
-  Load More Videos: 'Учитај више видео снимака'
+  # On Subscriptions Page
+  Subscriptions: "Праћења"
+  This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: "Овај профил има велики број праћења.  Присиљавање RSS-а да се избегне ограничавање брзине"
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.": "Ваша листа праћења је тренутно празна. Ако желите да увезете своја праћења, можете отићи у Подешавања података и изабрати Увоз праћења или можете претражити канал и запратити га."
+  Load More Videos: "Учитај више видео снимака"
   Load More Posts: Учитај више објава
   Empty Channels: Канали које пратите тренутно немају ниједан видео снимак.
   Subscriptions Tabs: Картице праћења
@@ -109,18 +110,18 @@ Subscriptions:
   All Subscription Tabs Hidden: Све картице праћења су скривене. Да бисте видели садржај овде, откријте неке картице у одељку „{subsection}“ у „{settingsSection}“.
   Disabled Automatic Fetching: Онемогућили сте аутоматско прикупљање праћења. Освежите праћења да бисте их видели овде.
   Error Channels: Канали са грешкама
-More: 'Више'
+More: "Више"
 Trending:
-  Trending: 'У тренду'
+  Trending: "У тренду"
   Gaming: Видео игре
   Default: Подразумевано
   Music: Музика
   Movies: Филмови
   Trending Tabs: Картице у тренду
-Most Popular: 'Најпопуларније'
-Playlists: 'Плејлисте'
+Most Popular: "Најпопуларније"
+Playlists: "Плејлисте"
 User Playlists:
-  Your Playlists: 'Ваше плејлисте'
+  Your Playlists: "Ваше плејлисте"
   Empty Search Message: На овој плејлисти нема видео снимака који одговарају вашој претрази
   Search bar placeholder: Претрага плејлиста
   AddVideoPrompt:
@@ -131,11 +132,11 @@ User Playlists:
       "{videoCount} video(s) added to 1 playlist": 1 видео снимак додат је на 1 плејлисту | {videoCount} видео снимака додато је на 1 плејлисту
       You haven't selected any playlist yet.: Још увек нисте изабрали ниједну плејлисту.
     Select a playlist to add your N videos to: Изаберите плејлисту на коју желите да додате видео снимак | Изаберите плејлисту на коју желите да додате {videoCount} видео снимака
-    N playlists selected: 'Изабрано: {playlistCount}'
+    N playlists selected: "Изабрано: {playlistCount}"
     Added {count} Times: Већ додато | Додато {count} пута
     Allow Adding Duplicate Video(s): Дозволи додавање дупликата видео снимака
-    "{videoCount}/{totalVideoCount} Videos Will Be Added": '{videoCount}/{totalVideoCount} видео снимака ће бити додато'
-    "{videoCount}/{totalVideoCount} Videos Already Added": '{videoCount}/{totalVideoCount} видео снимака је већ додато'
+    "{videoCount}/{totalVideoCount} Videos Will Be Added": "{videoCount}/{totalVideoCount} видео снимака ће бити додато"
+    "{videoCount}/{totalVideoCount} Videos Already Added": "{videoCount}/{totalVideoCount} видео снимака је већ додато"
   SinglePlaylistView:
     Toast:
       There were no videos to remove.: Није било видео снимака за уклањање.
@@ -201,12 +202,12 @@ User Playlists:
   Are you sure you want to remove {playlistItemCount} watched videos from this playlist? This cannot be undone: Желите ли заиста да уклоните 1 одгледани видео с ове плејлисте? Ово не може бити опозвано. | Желите ли заиста да уклоните {playlistItemCount} одледаних видео снимака с ове плејлисте? Ово не може бити опозвано.
   Export Playlist: Извези ову плејлисту
   The playlist has been successfully exported: Плејлиста је успешно извезена
-  TotalTimePlaylist: 'Укупно време: {duration}'
+  TotalTimePlaylist: "Укупно време: {duration}"
 History:
   # On History Page
-  History: 'Историја'
-  Watch History: 'Историја гледања'
-  Your history list is currently empty.: 'Ваша историја је тренутно празна.'
+  History: "Историја"
+  Watch History: "Историја гледања"
+  Your history list is currently empty.: "Ваша историја је тренутно празна."
   Search bar placeholder: Претрага у историји
   Empty Search Message: У вашој историји нема видео снимака који одговарају вашој претрази
   Case Sensitive Search: Претрага осетљива на велика и мала слова
@@ -214,35 +215,36 @@ History:
   DateNewestHistory: Најкасније гледано прво
 Settings:
   # On Settings Page
-  Settings: 'Подешавања'
-  The app needs to restart for changes to take effect. Restart and apply change?: 'Апликација се мора рестартовати да би се примениле промене. Рестартовати и применити промене?'
+  Settings: "Подешавања"
+  The app needs to restart for changes to take effect. Restart and apply change?: "Апликација се мора рестартовати да би се примениле промене. Рестартовати и применити промене?"
   General Settings:
-    General Settings: 'Опште'
-    Check for Updates: 'Провера ажурирања'
-    Check for Latest Blog Posts: 'Провера најновијих објава на блогу'
-    Fallback to Non-Preferred Backend on Failure: 'Повратак на непреферирани бек-енд у случају неуспеха'
-    Enable Search Suggestions: 'Омогући предлоге за претрагу'
-    Default Landing Page: 'Подразумевана почетна страница'
-    Locale Preference: 'Локална преференција'
+    General Settings: "Опште"
+    Check for Updates: "Провера ажурирања"
+    Check for Latest Blog Posts: "Провера најновијих објава на блогу"
+    Fallback to Non-Preferred Backend on Failure: "Повратак на непреферирани бек-енд у случају неуспеха"
+    Enable Search Suggestions: "Омогући предлоге за претрагу"
+    Default Landing Page: "Подразумевана почетна страница"
+    Locale Preference: "Локална преференција"
     Preferred API Backend:
-      Preferred API Backend: 'Преферирани API бек-енд'
-      Local API: 'Локални API'
-      Invidious API: 'Invidious API'
+      Preferred API Backend: "Преферирани API бек-енд"
+      Local API: "Локални API"
+      Invidious API: "Invidious API"
     Video View Type:
-      Video View Type: 'Врста приказа видео снимка'
-      Grid: 'Мрежа'
-      List: 'Листа'
+      Video View Type: "Врста приказа видео снимка"
+      Grid: "Мрежа"
+      List: "Листа"
     Thumbnail Preference:
-      Thumbnail Preference: 'Преференција сличице'
-      Default: 'Подразумевано'
-      Beginning: 'Почетак'
-      Middle: 'Средина'
-      End: 'Крај'
+      Thumbnail Preference: "Преференција сличице"
+      Default: "Подразумевано"
+      Beginning: "Почетак"
+      Middle: "Средина"
+      End: "Крај"
       Hidden: Скривено
       Blur: Замагљено
-    View all Invidious instance information: 'Погледај све информације о Invidious инстанци'
-    Region for Trending: 'Регион за „У тренду“'
-        #! List countries
+    View all Invidious instance information: "Погледај све информације о Invidious инстанци"
+    Region for Trending:
+      "Регион за „У тренду“"
+      #! List countries
     External Link Handling:
       Open Link: Отвори линк
       External Link Handling: Руковање спољним линковима
@@ -260,17 +262,17 @@ Settings:
       Tooltip: Аутоматско учитавање додатних страница и коментара.
     Open Deep Links In New Window: Отворите URL адресе прослеђене FreeTube-у у новом прозору
   Theme Settings:
-    Theme Settings: 'Тема'
-    Match Top Bar with Main Color: 'Усклади горњу траку са главном бојом'
-    Expand Side Bar by Default: 'Подразумевано прошири бочну траку'
-    Disable Smooth Scrolling: 'Онемогући глатко прелажење'
-    UI Scale: 'Скала корисничког интерфејса'
+    Theme Settings: "Тема"
+    Match Top Bar with Main Color: "Усклади горњу траку са главном бојом"
+    Expand Side Bar by Default: "Подразумевано прошири бочну траку"
+    Disable Smooth Scrolling: "Онемогући глатко прелажење"
+    UI Scale: "Скала корисничког интерфејса"
     Base Theme:
-      Base Theme: 'Основна тема'
-      Black: 'Црна'
-      Dark: 'Тамна'
-      Light: 'Светла'
-      Dracula: 'Дракула'
+      Base Theme: "Основна тема"
+      Black: "Црна"
+      Dark: "Тамна"
+      Light: "Светла"
+      Dracula: "Дракула"
       Pastel Pink: Пастелно розе
       Hot Pink: Врућа розе
       Catppuccin Mocha: Catppuccin Mocha
@@ -288,30 +290,30 @@ Settings:
       Everforest Light Medium: Everforest средње-светла
       Everforest Dark Medium: Everforest средње-тамна
     Main Color Theme:
-      Main Color Theme: 'Главна тема боја'
-      Red: 'Црвена'
-      Pink: 'Розе'
-      Purple: 'Љубичаста'
-      Deep Purple: 'Тамнољубичаста'
-      Indigo: 'Индиго'
-      Blue: 'Плава'
-      Light Blue: 'Светлоплава'
-      Cyan: 'Цијан'
-      Teal: 'Тиркизна'
-      Green: 'Зелена'
-      Light Green: 'Светлозелена'
-      Lime: 'Лимета'
-      Yellow: 'Жута'
-      Amber: 'Амбер'
-      Orange: 'Наранџаста'
-      Deep Orange: 'Тамнонаранџаста'
-      Dracula Cyan: 'Дракула цијан'
-      Dracula Green: 'Дракула зелена'
-      Dracula Orange: 'Дракула наранџаста'
-      Dracula Pink: 'Дракула розе'
-      Dracula Purple: 'Дракула љубичаста'
-      Dracula Red: 'Дракула црвена'
-      Dracula Yellow: 'Дракула жута'
+      Main Color Theme: "Главна тема боја"
+      Red: "Црвена"
+      Pink: "Розе"
+      Purple: "Љубичаста"
+      Deep Purple: "Тамнољубичаста"
+      Indigo: "Индиго"
+      Blue: "Плава"
+      Light Blue: "Светлоплава"
+      Cyan: "Цијан"
+      Teal: "Тиркизна"
+      Green: "Зелена"
+      Light Green: "Светлозелена"
+      Lime: "Лимета"
+      Yellow: "Жута"
+      Amber: "Амбер"
+      Orange: "Наранџаста"
+      Deep Orange: "Тамнонаранџаста"
+      Dracula Cyan: "Дракула цијан"
+      Dracula Green: "Дракула зелена"
+      Dracula Orange: "Дракула наранџаста"
+      Dracula Pink: "Дракула розе"
+      Dracula Purple: "Дракула љубичаста"
+      Dracula Red: "Дракула црвена"
+      Dracula Yellow: "Дракула жута"
       Catppuccin Mocha Red: Catppuccin Mocha црвена
       Catppuccin Mocha Maroon: Catppuccin Mocha тамноцрвена
       Catppuccin Mocha Sky: Catppuccin Mocha небеска
@@ -372,37 +374,38 @@ Settings:
       Everforest Light Aqua: Everforest светлоаква
       Everforest Light Blue: Everforest светлоплава
       Everforest Light Purple: Everforest светлољубичаста
-    Secondary Color Theme: 'Секундарна тема боје'
-        #* Main Color Theme
+    Secondary Color Theme:
+      "Секундарна тема боје"
+      #* Main Color Theme
     Hide FreeTube Header Logo: Сакриј FreeTube логотип у заглављу
     Hide Side Bar Labels: Сакриј ознаке бочне траке
   Player Settings:
-    Player Settings: 'Плејер'
-    Play Next Video: 'Аутоматски пусти препоручене видео снимке'
-    Turn on Subtitles by Default: 'Подразумевано омогући титлове'
-    Autoplay Videos: 'Аутоматски пусти видео снимке'
-    Proxy Videos Through Invidious: 'Прокси видео снимци преко Invidious-а'
-    Autoplay Playlists: 'Аутоматски пусти видео снимке с плејлисте'
-    Enable Theatre Mode by Default: 'Подразумевано омогући биоскопски режим'
-    Default Volume: 'Подразумевана јачина звука'
-    Default Playback Rate: 'Подразумевана брзина репродукције'
+    Player Settings: "Плејер"
+    Play Next Video: "Аутоматски пусти препоручене видео снимке"
+    Turn on Subtitles by Default: "Подразумевано омогући титлове"
+    Autoplay Videos: "Аутоматски пусти видео снимке"
+    Proxy Videos Through Invidious: "Прокси видео снимци преко Invidious-а"
+    Autoplay Playlists: "Аутоматски пусти видео снимке с плејлисте"
+    Enable Theatre Mode by Default: "Подразумевано омогући биоскопски режим"
+    Default Volume: "Подразумевана јачина звука"
+    Default Playback Rate: "Подразумевана брзина репродукције"
     Default Video Format:
-      Default Video Format: 'Подразумевани формат видео снимка'
-      Dash Formats: 'DASH формати'
-      Legacy Formats: 'Застарели формати'
-      Audio Formats: 'Аудио формати'
+      Default Video Format: "Подразумевани формат видео снимка"
+      Dash Formats: "DASH формати"
+      Legacy Formats: "Застарели формати"
+      Audio Formats: "Аудио формати"
     Default Quality:
-      Default Quality: 'Подразумевани квалитет'
-      Auto: 'Аутоматски'
-      144p: '144p'
-      240p: '240p'
-      360p: '360p'
-      480p: '480p'
-      720p: '720p'
-      1080p: '1080p'
-      1440p: '1440p'
-      4k: '4k'
-      8k: '8k'
+      Default Quality: "Подразумевани квалитет"
+      Auto: "Аутоматски"
+      144p: "144p"
+      240p: "240p"
+      360p: "360p"
+      480p: "480p"
+      720p: "720p"
+      1080p: "1080p"
+      1440p: "1440p"
+      4k: "4k"
+      8k: "8k"
     Screenshot:
       Folder Label: Фолдер за снимке екрана
       Error:
@@ -432,17 +435,17 @@ Settings:
       External Player: Спољни плејер ({externalPlayerName})
       Picture in Picture: Слика у слици
   Privacy Settings:
-    Privacy Settings: 'Приватност'
-    Remember History: 'Запамти историју гледања'
-    Save Watched Progress: 'Сачувај напредак одгледаног'
-    Clear Search Cache: 'Очисти кеш претраге'
-    Are you sure you want to clear out your search cache?: 'Желите ли заиста да очистите кеш претраге?'
-    Search cache has been cleared: 'Кеш претраге је очишћен'
-    Remove Watch History: 'Очисти историју гледања'
-    Are you sure you want to remove your entire watch history?: 'Желите ли заиста да очистите целу историју гледања?'
-    Watch history has been cleared: 'Историја гледања је очишћена'
-    Remove All Subscriptions / Profiles: 'Уклони сва праћења/профиле'
-    Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.: 'Желите ли заиста да уклоните сва праћења и профиле?   Ово се не може поништити.'
+    Privacy Settings: "Приватност"
+    Remember History: "Запамти историју гледања"
+    Save Watched Progress: "Сачувај напредак одгледаног"
+    Clear Search Cache: "Очисти кеш претраге"
+    Are you sure you want to clear out your search cache?: "Желите ли заиста да очистите кеш претраге?"
+    Search cache has been cleared: "Кеш претраге је очишћен"
+    Remove Watch History: "Очисти историју гледања"
+    Are you sure you want to remove your entire watch history?: "Желите ли заиста да очистите целу историју гледања?"
+    Watch history has been cleared: "Историја гледања је очишћена"
+    Remove All Subscriptions / Profiles: "Уклони сва праћења/профиле"
+    Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.: "Желите ли заиста да уклоните сва праћења и профиле?   Ово се не може поништити."
     Save Watched Videos With Last Viewed Playlist: Сачувај одгледане видео снимке са последње гледане плејлисте
     All playlists have been removed: Све плејлисте су уклоњене
     Remove All Playlists: Уклони све плејлисте
@@ -458,24 +461,24 @@ Settings:
         Never: Никада
       Tooltip: Аутоматски = Чување при сваком излазу са странице видео снимка, када се видео снимак заврши и дође до грешке (нпр. ограничење брзине и истекла сесија гледања). Полуаутоматски = Попут „Аутоматски“ осим на излазу са странице видео снимка и може ручно сачувати путем дугмета под називом „Сачувај напредак одгледаног“, које се налази испод видео плејера.
   Subscription Settings:
-    Subscription Settings: 'Праћење'
-    Fetch Feeds from RSS: 'Прикупи фидове из RSS-а'
+    Subscription Settings: "Праћење"
+    Fetch Feeds from RSS: "Прикупи фидове из RSS-а"
     Fetch Automatically: Аутоматски прикупи фид
     Confirm Before Unsubscribing: Избегни случајно отпраћивање
     To: На
-    'Limit the number of videos displayed for each channel': Ограничи број приказаних видео снимака за сваки канал
+    "Limit the number of videos displayed for each channel": Ограничи број приказаних видео снимака за сваки канал
   Distraction Free Settings:
-    Distraction Free Settings: 'Без ометања'
-    Hide Video Views: 'Сакриј прегледе видео снимка'
-    Hide Video Likes And Dislikes: 'Сакриј свиђања и несвиђања видео снимка'
-    Hide Channel Subscribers: 'Сакриј праћења канала'
-    Hide Comment Likes: 'Сакриј свиђања коментара'
-    Hide Recommended Videos: 'Сакриј препоручене видео снимке'
-    Hide Trending Videos: 'Сакриј видео снимке у тренду'
-    Hide Popular Videos: 'Сакриј популарне видео снимке'
-    Hide Playlists: 'Сакриј плејлисте'
-    Hide Live Chat: 'Сакриј ћаскање уживо'
-    Hide Active Subscriptions: 'Сакриј активна праћења'
+    Distraction Free Settings: "Без ометања"
+    Hide Video Views: "Сакриј прегледе видео снимка"
+    Hide Video Likes And Dislikes: "Сакриј свиђања и несвиђања видео снимка"
+    Hide Channel Subscribers: "Сакриј праћења канала"
+    Hide Comment Likes: "Сакриј свиђања коментара"
+    Hide Recommended Videos: "Сакриј препоручене видео снимке"
+    Hide Trending Videos: "Сакриј видео снимке у тренду"
+    Hide Popular Videos: "Сакриј популарне видео снимке"
+    Hide Playlists: "Сакриј плејлисте"
+    Hide Live Chat: "Сакриј ћаскање уживо"
+    Hide Active Subscriptions: "Сакриј активна праћења"
     Hide Channels Placeholder: ID канала
     Hide Video Description: Сакриј опис видео снимка
     Hide Chapters: Сакриј поглавља
@@ -489,7 +492,7 @@ Settings:
     Hide Comments: Сакриј коментаре
     Hide Channel Shorts: Сакриј картицу „Shorts“ канала
     Hide Sharing Actions: Сакриј радње дељења
-    Hide Videos on Watch: 'Сакриј видео снимке на гледању'
+    Hide Videos on Watch: "Сакриј видео снимке на гледању"
     Hide Channel Podcasts: Сакриј картицу „Подкасти“ канала
     Hide Live Streams: Сакриј стримове уживо
     Hide Channel Playlists: Сакриј картицу „Плејлисте“ канала
@@ -513,30 +516,30 @@ Settings:
     Hide Channel Posts: Сакриј картицу „Објаве“ канала
     Hide Subscriptions Posts: Сакриј објаве о претплатама
   Data Settings:
-    Data Settings: 'Подаци'
-    Select Export Type: 'Избор врсте извоза'
-    Import Subscriptions: 'Увоз праћења'
-    Export Subscriptions: 'Извоз праћења'
-    Export FreeTube: 'Извоз FreeTube-а'
-    Export YouTube: 'Извоз YouTube-а'
-    Export NewPipe: 'Извоз NewPipe-а'
-    Import History: 'Увоз историје'
-    Export History: 'Извоз историје'
-    Profile object has insufficient data, skipping item: 'Објекат профила нема довољно података, прескакање предмета'
-    All subscriptions and profiles have been successfully imported: 'Сва праћења и профили су успешно увезени'
-    All subscriptions have been successfully imported: 'Сва праћења су успешно увезена'
-    Invalid subscriptions file: 'Неважећи фајл праћења'
-    This might take a while, please wait: 'Ово може потрајати, сачекајте'
-    Invalid history file: 'Неважећи фајл историје'
-    Subscriptions have been successfully exported: 'Праћења су успешно извезена'
-    History object has insufficient data, skipping item: 'Објекат историје нема довољно података, прескакање предмета'
-    All watched history has been successfully imported: 'Цела историја гледања је успешно увезена'
-    All watched history has been successfully exported: 'Цела историја гледања је успешно извезена'
-    Unable to read file: 'Није могуће прочитати фајл'
-    Unable to write file: 'Није могуће написати фајл'
-    Unknown data key: 'Непознати кључ података'
-    How do I import my subscriptions?: 'Како да увезем своја праћења?'
-    Manage Subscriptions: 'Управљање праћењима'
+    Data Settings: "Подаци"
+    Select Export Type: "Избор врсте извоза"
+    Import Subscriptions: "Увоз праћења"
+    Export Subscriptions: "Извоз праћења"
+    Export FreeTube: "Извоз FreeTube-а"
+    Export YouTube: "Извоз YouTube-а"
+    Export NewPipe: "Извоз NewPipe-а"
+    Import History: "Увоз историје"
+    Export History: "Извоз историје"
+    Profile object has insufficient data, skipping item: "Објекат профила нема довољно података, прескакање предмета"
+    All subscriptions and profiles have been successfully imported: "Сва праћења и профили су успешно увезени"
+    All subscriptions have been successfully imported: "Сва праћења су успешно увезена"
+    Invalid subscriptions file: "Неважећи фајл праћења"
+    This might take a while, please wait: "Ово може потрајати, сачекајте"
+    Invalid history file: "Неважећи фајл историје"
+    Subscriptions have been successfully exported: "Праћења су успешно извезена"
+    History object has insufficient data, skipping item: "Објекат историје нема довољно података, прескакање предмета"
+    All watched history has been successfully imported: "Цела историја гледања је успешно увезена"
+    All watched history has been successfully exported: "Цела историја гледања је успешно извезена"
+    Unable to read file: "Није могуће прочитати фајл"
+    Unable to write file: "Није могуће написати фајл"
+    Unknown data key: "Непознати кључ података"
+    How do I import my subscriptions?: "Како да увезем своја праћења?"
+    Manage Subscriptions: "Управљање праћењима"
     All playlists has been successfully exported: Све плејлисте су успешно извезене
     Playlist File: Фајл плејлисте
     Subscription File: Фајл праћења
@@ -549,19 +552,19 @@ Settings:
       Tooltip: "Ова опција извози видео снимке са свих плејлиста у једну плејлисту под називом „Омиљено“.\nКако да извезете и увезете видео снимке у плејлисте за старију верзију FreeTube-а:\n1. Извезите своје плејлисте са омогућеном овом опцијом.\n2. Избришите све своје постојеће плејлисте користећи опцију „Уклони све плејлисте“ у оквиру подешавања приватности.\n3. Покрените старију верзију FreeTube-а и увезите извезене плејлисте."
       Label: Извоз плејлиста за старије верзије FreeTube-а
   Proxy Settings:
-    Proxy Settings: 'Прокси'
-    Enable Tor / Proxy: 'Омогући Tor / Прокси'
-    Proxy Protocol: 'Протокол проксија'
-    Proxy Host: 'Хост проксија'
-    Proxy Port Number: 'Број порта проксија'
-    Clicking on Test Proxy will send a request to: 'Клик на „Тестирај прокси“ послаће захтев на'
-    Test Proxy: 'Тестирај прокси'
-    Your Info: 'Ваше информације'
-    Ip: 'IP'
-    Country: 'Држава'
-    Region: 'Регион'
-    City: 'Град'
-    Error getting network information. Is your proxy configured properly?: 'Грешка при набављању информација о мрежи. Да ли је ваш прокси исправно конфигурисан?'
+    Proxy Settings: "Прокси"
+    Enable Tor / Proxy: "Омогући Tor / Прокси"
+    Proxy Protocol: "Протокол проксија"
+    Proxy Host: "Хост проксија"
+    Proxy Port Number: "Број порта проксија"
+    Clicking on Test Proxy will send a request to: "Клик на „Тестирај прокси“ послаће захтев на"
+    Test Proxy: "Тестирај прокси"
+    Your Info: "Ваше информације"
+    Ip: "IP"
+    Country: "Држава"
+    Region: "Регион"
+    City: "Град"
+    Error getting network information. Is your proxy configured properly?: "Грешка при набављању информација о мрежи. Да ли је ваш прокси исправно конфигурисан?"
     Proxy Warning: FreeTube нема уграђени прокси, али може да се повеже са спољним проксијем, као што је онај који ради на вашој машини као што је Tor или спољни прокси као што је SOCKS5 прокси који пружају неки VPN-ови. Ако је омогућено, уверите се да је ваш прокси/Tor исправно конфигурисан или FreeTube неће моћи да прикупи никакве податке.
   Experimental Settings:
     Replace HTTP Cache: Замени HTTP кеш
@@ -569,7 +572,7 @@ Settings:
     Warning: Ова подешавања су експериментална, могу да доведу до отказивања док су омогућена. Прављење резервних копија је веома препоручљиво. Користите на властиту одговорност!
   SponsorBlock Settings:
     Notify when sponsor segment is skipped: Обавештење када се спонзор сегмент прескочи
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': URL API-ја SponsorBlock-а (Подразумевано је https://sponsor.ajay.app)
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)": URL API-ја SponsorBlock-а (Подразумевано је https://sponsor.ajay.app)
     Skip Options:
       Skip Option: Опција прескакања
       Do Nothing: Не ради ништа
@@ -581,7 +584,7 @@ Settings:
     SponsorBlock Settings: SponsorBlock
     Category Color: Боја категорије
     UseDeArrowThumbnails: Користи DeArrow за сличице
-    'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': URL API-ја DeArrow генератора сличица (Подразумевано је https://dearrow-thumb.ajay.app)
+    "DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)": URL API-ја DeArrow генератора сличица (Подразумевано је https://dearrow-thumb.ajay.app)
   External Player Settings:
     External Player: Спољни плејер
     External Player Settings: Спољни плејер
@@ -617,68 +620,67 @@ Settings:
   Return to Settings Menu: Врати се у мени подешавања
 About:
   #On About page
-  About: 'О апликацији'
-  Beta: 'Бета'
-  Source code: 'Изворни кôд'
-  Downloads / Changelog: 'Преузимања / Евиденција промена'
-  GitHub releases: 'GitHub издања'
-  Help: 'Помоћ'
-  FreeTube Wiki: 'FreeTube Wiki'
-  FAQ: 'ЧПП'
-  Report a problem: 'Пријава проблема'
-  GitHub issues: 'Пријава проблема на GitHub-у'
-  Please check for duplicates before posting: 'Проверите да ли има дупликата пре објављивања'
-  Website: 'Веб-сајт'
-  Blog: 'Блог'
-  Email: 'Имејл'
-  Mastodon: 'Mastodon'
-  Chat on Matrix: 'Ћаскање на Matrix-у'
-  Please read the: 'Прочитајте'
-  room rules: 'правила собе'
-  Translate: 'Преведи'
-  Credits: 'Заслуге'
-  FreeTube is made possible by: 'FreeTube су омогућили'
-  these people and projects: 'ови људи и пројекти'
-  Donate: 'Донација'
+  About: "О апликацији"
+  Beta: "Бета"
+  Source code: "Изворни кôд"
+  Downloads / Changelog: "Преузимања / Евиденција промена"
+  GitHub releases: "GitHub издања"
+  Help: "Помоћ"
+  FreeTube Wiki: "FreeTube Wiki"
+  FAQ: "ЧПП"
+  Report a problem: "Пријава проблема"
+  GitHub issues: "Пријава проблема на GitHub-у"
+  Please check for duplicates before posting: "Проверите да ли има дупликата пре објављивања"
+  Website: "Веб-сајт"
+  Blog: "Блог"
+  Email: "Имејл"
+  Mastodon: "Mastodon"
+  Chat on Matrix: "Ћаскање на Matrix-у"
+  Please read the: "Прочитајте"
+  room rules: "правила собе"
+  Translate: "Преведи"
+  Credits: "Заслуге"
+  FreeTube is made possible by: "FreeTube су омогућили"
+  these people and projects: "ови људи и пројекти"
+  Donate: "Донација"
 
   Discussions: Дискусије
   Licensed under the: Лиценцирано под
   AGPLv3: AGPLv3
 Profile:
-  Profile Select: 'Избор профила'
-  Profile Filter: 'Филтер профила'
-  All Channels: 'Сви канали'
-  Profile Manager: 'Управљање профилом'
-  Create New Profile: 'Направи нови профил'
-  Edit Profile: 'Измени профил'
-  Color Picker: 'Бирач боје'
-  Custom Color: 'Прилагођена боја'
-  Profile Preview: 'Преглед профила'
-  Create Profile: 'Направи профил'
-  Update Profile: 'Ажурирај профил'
-  Make Default Profile: 'Направи подразумевани профил'
-  Delete Profile: 'Избриши профил'
-  Are you sure you want to delete this profile?: 'Желите ли заиста да избришете овај профил?'
-  All subscriptions will also be deleted.: 'Сва праћења ће такође бити избрисана.'
-  Your profile name cannot be empty: 'Име профила не може бити празно'
-  Profile has been created: 'Профил је направљен'
-  Profile has been updated: 'Профил је ажуриран'
-  Your default profile has been set to {profile}: 'Ваш подразумевани профил је постављен на {profile}'
-  Removed {profile} from your profiles: 'Уклоњен {profile} из ваших профила'
-  Your default profile has been changed to your primary profile: 'Ваш подразумевани профил је промењен на ваш примарни профил'
-  '{profile} is now the active profile': '{profile} је сада активан профил'
-  Subscription List: 'Листа праћења'
-  Other Channels: 'Остали канали'
-  '{number} selected': 'Изабрано: {number}'
-  Select All: 'Изабери све'
-  Select None: 'Ниједан'
-  Delete Selected: 'Избриши изабрано'
-  Add Selected To Profile: 'Додај изабрано на профил'
-  No channel(s) have been selected: 'Није изабран ниједан канал'
-  ? This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.
-  : 'Ово је ваш примарни профил.  Желите ли заиста да избришете изабране канале?  Исти канали ће бити избрисани у било ком профилу на којем се налазе.'
-  Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: 'Желите ли заиста да избришете изабране канале?  Ово неће избрисати канал из било ког другог профила.'
-#On Channel Page
+  Profile Select: "Избор профила"
+  Profile Filter: "Филтер профила"
+  All Channels: "Сви канали"
+  Profile Manager: "Управљање профилом"
+  Create New Profile: "Направи нови профил"
+  Edit Profile: "Измени профил"
+  Color Picker: "Бирач боје"
+  Custom Color: "Прилагођена боја"
+  Profile Preview: "Преглед профила"
+  Create Profile: "Направи профил"
+  Update Profile: "Ажурирај профил"
+  Make Default Profile: "Направи подразумевани профил"
+  Delete Profile: "Избриши профил"
+  Are you sure you want to delete this profile?: "Желите ли заиста да избришете овај профил?"
+  All subscriptions will also be deleted.: "Сва праћења ће такође бити избрисана."
+  Your profile name cannot be empty: "Име профила не може бити празно"
+  Profile has been created: "Профил је направљен"
+  Profile has been updated: "Профил је ажуриран"
+  Your default profile has been set to {profile}: "Ваш подразумевани профил је постављен на {profile}"
+  Removed {profile} from your profiles: "Уклоњен {profile} из ваших профила"
+  Your default profile has been changed to your primary profile: "Ваш подразумевани профил је промењен на ваш примарни профил"
+  "{profile} is now the active profile": "{profile} је сада активан профил"
+  Subscription List: "Листа праћења"
+  Other Channels: "Остали канали"
+  "{number} selected": "Изабрано: {number}"
+  Select All: "Изабери све"
+  Select None: "Ниједан"
+  Delete Selected: "Избриши изабрано"
+  Add Selected To Profile: "Додај изабрано на профил"
+  No channel(s) have been selected: "Није изабран ниједан канал"
+  This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.: "Ово је ваш примарни профил.  Желите ли заиста да избришете изабране канале?  Исти канали ће бити избрисани у било ком профилу на којем се налазе."
+  Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: "Желите ли заиста да избришете изабране канале?  Ово неће избрисати канал из било ког другог профила."
+  #On Channel Page
   Profile Settings: Профил
   Toggle Profile List: Укључи листу профила
   Open Profile Dropdown: Отвори падајући мени профила
@@ -687,31 +689,31 @@ Profile:
   Edit Profile Name: Измени име профила
   Create Profile Name: Направи име профила
 Channel:
-  Subscribe: 'Запрати'
-  Unsubscribe: 'Прекини праћење'
-  Channel has been removed from your subscriptions: 'Канал је уклоњен из ваших праћења'
-  Removed subscription from {count} other channel(s): 'Уклоњено праћење са {count} других канала'
-  Added channel to your subscriptions: 'Канал је додат у ваша праћења'
-  Search Channel: 'Претражи канал'
-  Your search results have returned 0 results: 'Резултати претраге су дали 0 резултата'
+  Subscribe: "Запрати"
+  Unsubscribe: "Прекини праћење"
+  Channel has been removed from your subscriptions: "Канал је уклоњен из ваших праћења"
+  Removed subscription from {count} other channel(s): "Уклоњено праћење са {count} других канала"
+  Added channel to your subscriptions: "Канал је додат у ваша праћења"
+  Search Channel: "Претражи канал"
+  Your search results have returned 0 results: "Резултати претраге су дали 0 резултата"
   Videos:
-    Videos: 'Видео снимци'
-    This channel does not currently have any videos: 'Овај канал тренутно нема ниједан видео снимак'
+    Videos: "Видео снимци"
+    This channel does not currently have any videos: "Овај канал тренутно нема ниједан видео снимак"
     Sort Types:
-      Newest: 'Најновије'
-      Oldest: 'Најстарије'
-      Most Popular: 'Најпопуларније'
+      Newest: "Најновије"
+      Oldest: "Најстарије"
+      Most Popular: "Најпопуларније"
   Playlists:
-    Playlists: 'Плејлисте'
-    This channel does not currently have any playlists: 'Овај канал тренутно нема ниједну плејлисту'
+    Playlists: "Плејлисте"
+    This channel does not currently have any playlists: "Овај канал тренутно нема ниједну плејлисту"
     Sort Types:
-      Last Video Added: 'Последњи додат видео снимак'
-      Newest: 'Најновије'
-      Oldest: 'Најстарије'
+      Last Video Added: "Последњи додат видео снимак"
+      Newest: "Најновије"
+      Oldest: "Најстарије"
   About:
-    About: 'О каналу'
-    Channel Description: 'Опис канала'
-    Featured Channels: 'Истакнути канали'
+    About: "О каналу"
+    Channel Description: "Опис канала"
+    Featured Channels: "Истакнути канали"
     Joined: Придружено
     Tags:
       Search for: Претрага „{tag}“
@@ -722,7 +724,7 @@ Channel:
     This channel currently does not have any posts: Овај канал тренутно нема ниједну објаву
     Reveal Answers: Откриј одговоре
     Hide Answers: Сакриј одговоре
-    votes: 'Гласова: {votes}'
+    votes: "Гласова: {votes}"
     Video hidden by FreeTube: Видео снимак сакрио је FreeTube
     View Full Post: Погледај целу објаву
     Viewing Posts Only Supported By Invidious: Гледање објава подржава само Invidious. Идите на картицу заједнице канала да видите садржај тамо без Invidious-a.
@@ -748,44 +750,45 @@ Channel:
     Courses: Курсеви
     This channel does not currently have any courses: Овај канал тренутно нема ниједан курс
 Video:
-  Mark As Watched: 'Означи као одгледано'
-  Remove From History: 'Уклони из историје'
-  Video has been marked as watched: 'Видео снимак је означен као одгледан'
-  Video has been removed from your history: 'Видео снимак је уклоњен из ваше историје'
-  Save Video: 'Сачувај видео снимак'
-  Video has been saved: 'Видео снимак је сачуван'
-  Video has been removed from your saved list: 'Видео снимак је уклоњен из ваше листе сачуваног'
-  Open in YouTube: 'Отвори у YouTube-у'
-  Copy YouTube Link: 'Копирај YouTube линк'
-  Open YouTube Embedded Player: 'Отвори YouTube уграђени плејер'
-  Copy YouTube Embedded Player Link: 'Копирај линк YouTube уграђеног плејера'
-  Open in Invidious: 'Отвори у Invidious-у'
-  Copy Invidious Link: 'Копирај Invidious линк'
-  Open Channel in YouTube: 'Отвори канал у YouTube-у'
-  Copy YouTube Channel Link: 'Копирај линк YouTube канала'
-  Open Channel in Invidious: 'Отвори канал у Invidious-у'
-  Copy Invidious Channel Link: 'Копирај линк Invidious канала'
-  Views: 'Прегледа'
-  Loop Playlist: 'Понављај плејлисту'
-  Shuffle Playlist: 'Мешање плејлисте'
-  Reverse Playlist: 'Обрнута плејлиста'
-  Play Next Video: 'Пусти следећи видео снимак'
-  Play Previous Video: 'Пусти претходни видео снимак'
-  Watched: 'Одгледано'
-  Autoplay: 'Аутоматско пуштање'
-  Starting soon, please refresh the page to check again: 'Почиње ускоро, освежите страницу да бисте поново проверили'
+  Mark As Watched: "Означи као одгледано"
+  Remove From History: "Уклони из историје"
+  Video has been marked as watched: "Видео снимак је означен као одгледан"
+  Video has been removed from your history: "Видео снимак је уклоњен из ваше историје"
+  Save Video: "Сачувај видео снимак"
+  Video has been saved: "Видео снимак је сачуван"
+  Video has been removed from your saved list: "Видео снимак је уклоњен из ваше листе сачуваног"
+  Open in YouTube: "Отвори у YouTube-у"
+  Copy YouTube Link: "Копирај YouTube линк"
+  Open YouTube Embedded Player: "Отвори YouTube уграђени плејер"
+  Copy YouTube Embedded Player Link: "Копирај линк YouTube уграђеног плејера"
+  Open in Invidious: "Отвори у Invidious-у"
+  Copy Invidious Link: "Копирај Invidious линк"
+  Open Channel in YouTube: "Отвори канал у YouTube-у"
+  Copy YouTube Channel Link: "Копирај линк YouTube канала"
+  Open Channel in Invidious: "Отвори канал у Invidious-у"
+  Copy Invidious Channel Link: "Копирај линк Invidious канала"
+  Views: "Прегледа"
+  Loop Playlist: "Понављај плејлисту"
+  Shuffle Playlist: "Мешање плејлисте"
+  Reverse Playlist: "Обрнута плејлиста"
+  Play Next Video: "Пусти следећи видео снимак"
+  Play Previous Video: "Пусти претходни видео снимак"
+  Watched: "Одгледано"
+  Autoplay: "Аутоматско пуштање"
+  Starting soon, please refresh the page to check again: "Почиње ускоро, освежите страницу да бисте поново проверили"
   # As in a Live Video
-  Live: 'Уживо'
-  Live Now: 'Уживо сада'
-  Live Chat: 'Ћаскање уживо'
-  Enable Live Chat: 'Омогући ћаскање уживо'
-  Live Chat is currently not supported in this build.: 'Ћаскање уживо тренутно није подржано у овом издању.'
+  Live: "Уживо"
+  Live Now: "Уживо сада"
+  Live Chat: "Ћаскање уживо"
+  Enable Live Chat: "Омогући ћаскање уживо"
+  Live Chat is currently not supported in this build.: "Ћаскање уживо тренутно није подржано у овом издању."
   Published:
     In less than a minute: За мање од једног минута
   Upcoming: Предстојеће
   Sponsor Block category:
     interaction: Интеракција
     filler: Попуњавање
+    hook: Hook
     music offtopic: Сегмент без музике
     outro: Завршна анимација
     self-promotion: Самопромоција
@@ -804,7 +807,7 @@ Video:
     OpeningTemplate: Отварање {videoOrPlaylist} у {externalPlayer}...
     OpenInTemplate: Отвори у {externalPlayer}
     video: видео снимак
-    UnsupportedActionTemplate: '{externalPlayer} не подржава: {action}'
+    UnsupportedActionTemplate: "{externalPlayer} не подржава: {action}"
     playlist: плејлиста
   Live chat is enabled. Chat messages will appear here once sent.: Ћаскање уживо је омогућено.  Поруке ћаскања ће се појавити овде када буду послате.
   Streamed on: Стримовано
@@ -816,13 +819,13 @@ Video:
   Premieres: Премијера
   Download Video: Преузми видео снимак
   Published on: Објављено
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': Ћаскање уживо тренутно није подржано са Invidious API-јем. Потребна је директна веза са YouTube-ом.
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': Ћаскање уживо није доступно за овај стрим. Можда га је онемогућио аутор.
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.": Ћаскање уживо тренутно није подржано са Invidious API-јем. Потребна је директна веза са YouTube-ом.
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.": Ћаскање уживо није доступно за овај стрим. Можда га је онемогућио аутор.
   Unhide Channel: Прикажи канал
   Hide Channel: Сакриј канал
   More Options: Више опција
   Player:
-    TranslatedCaptionTemplate: '{language} (преведено са „{originalLanguage}“)'
+    TranslatedCaptionTemplate: "{language} (преведено са „{originalLanguage}“)"
     Theatre Mode: Режим биоскопа
     Exit Theatre Mode: Изађи из режима биоскопа
     Exit Full Window: Изађи из целог прозора
@@ -830,19 +833,19 @@ Video:
     Show Stats: Прикажи статистику
     Hide Stats: Сакриј статистику
     Stats:
-      Video ID: 'ID видеа: {videoId}'
-      Media Formats: 'Формат медија: {formats}'
-      Resolution: 'Резолуција: {width}x{height}@{frameRate}'
-      Volume: 'Волумен: {volumePercentage}%'
+      Video ID: "ID видеа: {videoId}"
+      Media Formats: "Формат медија: {formats}"
+      Resolution: "Резолуција: {width}x{height}@{frameRate}"
+      Volume: "Волумен: {volumePercentage}%"
       Stats: Статистика
-      Dropped Frames / Total Frames: 'Испуштени кадрови: {droppedFrames} / Укупан број кадрова: {totalFrames}'
-      CodecAudio: 'Кодек: {audioCodec} ({audioItag})'
-      Player Dimensions: 'Димензије плејера: {width}x{height}'
-      Bitrate: 'Брзина преноса: {bitrate} kbps'
-      Bandwidth: 'Пропусни опсег: {bandwidth} kbps'
-      Buffered: 'Баферовано: {bufferedPercentage}%'
-      CodecsVideoAudio: 'Кодеци: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})'
-      CodecsVideoAudioNoItags: 'Кодеци: {videoCodec} / {audioCodec}'
+      Dropped Frames / Total Frames: "Испуштени кадрови: {droppedFrames} / Укупан број кадрова: {totalFrames}"
+      CodecAudio: "Кодек: {audioCodec} ({audioItag})"
+      Player Dimensions: "Димензије плејера: {width}x{height}"
+      Bitrate: "Брзина преноса: {bitrate} kbps"
+      Bandwidth: "Пропусни опсег: {bandwidth} kbps"
+      Buffered: "Баферовано: {bufferedPercentage}%"
+      CodecsVideoAudio: "Кодеци: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})"
+      CodecsVideoAudioNoItags: "Кодеци: {videoCodec} / {audioCodec}"
     Audio Tracks: Аудио нумере
     Full Window: Цео прозор
     You appear to be offline: Изгледа да сте офлајн.
@@ -862,9 +865,9 @@ Video:
   Watched Progress Saved: Напредак гледања је сачуван
 Tooltips:
   Subscription Settings:
-    Fetch Feeds from RSS: 'Када је омогућено, FreeTube ће користити RSS уместо свог подразумеваног метода за прикупљање вашег фида праћења. RSS је бржи и спречава блокирање IP адресе, али не пружа одређене информације као што су трајање видео снимка, статус уживо или објаве'
+    Fetch Feeds from RSS: "Када је омогућено, FreeTube ће користити RSS уместо свог подразумеваног метода за прикупљање вашег фида праћења. RSS је бржи и спречава блокирање IP адресе, али не пружа одређене информације као што су трајање видео снимка, статус уживо или објаве"
 
-# Toast Messages
+    # Toast Messages
     Fetch Automatically: Када је омогућено, FreeTube ће аутоматски преузети ваш фид претплата при покретању и када се отвори нови прозор.
   General Settings:
     External Link Handling: "Изаберите подразумевано понашање када се кликне на линк који се не може отворити у FreeTube-у.\nПодразумевано, FreeTube ће отворити линк на који сте кликнули у вашем подразумеваном прегледачу.\n"
@@ -981,7 +984,7 @@ Channels:
   Channels: Канали
   Title: Листа канала
   Empty: Ваша листа канала је тренутно празна.
-  Count: 'Пронађено канала: {number}.'
+  Count: "Пронађено канала: {number}."
 External link opening has been disabled in the general settings: Отварање спољног линка је онемогућено у општим подешавањима
 Screenshot Success: Снимак екрана је сачуван
 Canceled next video autoplay: Отказано аутоматско пуштање следећег видео снимка
@@ -989,9 +992,9 @@ Playing Next Video Interval: Пуштање следећег видео сним
 No: Не
 Yes: Да
 Chapters:
-  'Chapters list visible, current chapter: {chapterName}': 'Листа поглавља је видљива, тренутно поглавље: {chapterName}'
+  "Chapters list visible, current chapter: {chapterName}": "Листа поглавља је видљива, тренутно поглавље: {chapterName}"
   Chapters: Поглавља
-  'Chapters list hidden, current chapter: {chapterName}': 'Листа поглавља је скривена, тренутно поглавље: {chapterName}'
+  "Chapters list hidden, current chapter: {chapterName}": "Листа поглавља је скривена, тренутно поглавље: {chapterName}"
   Key Moments: Кључни тренуци
 Hashtag:
   This hashtag does not currently have any videos: Ова хеш-ознака тренутно нема ниједан видео снимак
@@ -1003,7 +1006,7 @@ Starting download: Почиње преузимање „{videoTitle}“
 Preferences: Преференце
 Default Invidious instance has been cleared: Подразумевана инстанца Invidious-а је избрисана
 Mini Player: Мини плејер
-'The playlist has ended. Enable loop to continue playing': Плејлиста је завршена. Омогућите понављање да бисте наставили пуштање
+"The playlist has ended. Enable loop to continue playing": Плејлиста је завршена. Омогућите понављање да бисте наставили пуштање
 Shuffle is now enabled: Мешање је сада омогућено
 Default Invidious instance has been set to {instance}: Подразумевана инстанца Invidious-а је подешена на {instance}
 Are you sure you want to open this link?: Желите ли заиста да отворите овај линк?
@@ -1012,19 +1015,19 @@ Screenshot Error: Снимак екрана није успео. {error}
 Downloading has completed: „{videoTitle}“ је завршио преузимање
 Loop is now enabled: Понављање је сада омогућено
 Downloading failed: Дошло је до проблема при преузимању „{videoTitle}“
-Channel Hidden: '{channel} је додат на филтер канала'
+Channel Hidden: "{channel} је додат на филтер канала"
 Go to page: Иди на {page}
-Channel Unhidden: '{channel} је уклоњен из филтера канала'
+Channel Unhidden: "{channel} је уклоњен из филтера канала"
 Trimmed input must be at least N characters long: Исечени унос мора да има најмање 1 знак | Исечени унос мора да има најмање {length} знакова
 Tag already exists: Ознака „{tagName}“ већ постоји
 Close Banner: Затвори банер
 Age Restricted:
   This channel is age restricted: Овај канал је ограничен према узрасту
   This video is age restricted: Овај видео снимак је ограничен према узрасту
-Display Label: '{label}: {value}'
+Display Label: "{label}: {value}"
 checkmark: ✓
 Feed:
-  Feed Last Updated: 'Фид {feedName} је последњи пут ажуриран: {date}'
+  Feed Last Updated: "Фид {feedName} је последњи пут ажуриран: {date}"
   Refresh Feed: Освежи {subscriptionName}
 Moments Ago: пре неколико тренутака
 Cancel: Откажи
@@ -1042,7 +1045,7 @@ Search Listing:
     360 Video: 360°
     New: Ново
     3D: 3D
-KeyboardShortcutTemplate: '{label} ({shortcut})'
+KeyboardShortcutTemplate: "{label} ({shortcut})"
 Keys:
   alt: Alt
   arrowdown: Стрелица доле
@@ -1063,11 +1066,11 @@ KeyboardShortcutPrompt:
   History Backward: Одлазак једну страницу уназад
   Sections:
     App:
-      Situational: 'Апликација: Ситуационална'
-      General: 'Апликација: Опште'
+      Situational: "Апликација: Ситуационална"
+      General: "Апликација: Опште"
     Video:
-      General: 'Видео снимак: Опште'
-      Playback: 'Видео снимак: Репродукција'
+      General: "Видео снимак: Опште"
+      Playback: "Видео снимак: Репродукција"
   Show Keyboard Shortcuts: Прикажи тастерске пречице
   Navigate to Settings: Одлазак на страницу „Подешавања“
   History Forward: Одлазак једну страницу унапред

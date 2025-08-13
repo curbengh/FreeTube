@@ -1,37 +1,37 @@
 # Webkit Menu Bar
-File: 'ファイル'
-Quit: '終了'
-Edit: '編集'
-Undo: '元に戻す'
-Redo: 'やり直し'
-Cut: '切り取り'
-Copy: 'コピー'
-Paste: '貼り付け'
-Delete: '削除'
-Select all: 'すべて選択'
-Reload: '再読み込み'
-Force Reload: '強制的に再読み込み'
-Toggle Developer Tools: '開発者ツールの切替'
-Actual size: '実際のサイズ'
-Zoom in: '拡大'
-Zoom out: '縮小'
-Toggle fullscreen: '全画面の切替'
-Window: 'ウィンドウ'
-Minimize: '最小化'
-Close: '閉じる'
-Back: '戻る'
-Forward: '進む'
+File: "ファイル"
+Quit: "終了"
+Edit: "編集"
+Undo: "元に戻す"
+Redo: "やり直し"
+Cut: "切り取り"
+Copy: "コピー"
+Paste: "貼り付け"
+Delete: "削除"
+Select all: "すべて選択"
+Reload: "再読み込み"
+Force Reload: "強制的に再読み込み"
+Toggle Developer Tools: "開発者ツールの切替"
+Actual size: "実際のサイズ"
+Zoom in: "拡大"
+Zoom out: "縮小"
+Toggle fullscreen: "全画面の切替"
+Window: "ウィンドウ"
+Minimize: "最小化"
+Close: "閉じる"
+Back: "戻る"
+Forward: "進む"
 
 # Global
 # Anything shared among components / views should be put here
 Global:
-  Videos: '動画'
+  Videos: "動画"
   Shorts: ショート動画
   Live: ライブ配信
   Posts: 投稿
   Sort By: 並び替え
 
-# Search Bar
+  # Search Bar
   Counts:
     Video Count: 1 件の動画 | {count} 件の動画
     Subscriber Count: 1 登録者 | {count} 登録者
@@ -40,41 +40,42 @@ Global:
     Channel Count: 1 チャンネル | {count} チャンネル
     Comment Count: 1 コメント｜{count} コメント
     Like Count: 1 いいね｜{count} いいね
-Search / Go to URL: '検索 / URL に移動'
+Search / Go to URL:
+  "検索 / URL に移動"
   # In Filter Button
 Search Filters:
-  Search Filters: '検索の絞り込み'
+  Search Filters: "検索の絞り込み"
   Sort By:
-    Most Relevant: '関連度'
-    Rating: '評価'
-    Upload Date: 'アップロード日'
-    View Count: '再生数'
+    Most Relevant: "関連度"
+    Rating: "評価"
+    Upload Date: "アップロード日"
+    View Count: "再生数"
   Time:
-    Time: '日時'
-    Any Time: '期間指定なし'
-    Last Hour: '1 時間以内'
-    Today: '今日'
-    This Week: '今週'
-    This Month: '今月'
-    This Year: '今年'
+    Time: "日時"
+    Any Time: "期間指定なし"
+    Last Hour: "1 時間以内"
+    Today: "今日"
+    This Week: "今週"
+    This Month: "今月"
+    This Year: "今年"
   Type:
-    Type: '種類'
-    All Types: '種類指定なし'
-    Videos: '動画'
-    Channels: 'チャンネル'
+    Type: "種類"
+    All Types: "種類指定なし"
+    Videos: "動画"
+    Channels: "チャンネル"
     #& Playlists
     Movies: 映画
   Duration:
-    Duration: '動画時間'
-    All Durations: 'すべての長さ'
-    Short (< 4 minutes): '短編（< 4 分未満）'
-    Long (> 20 minutes): '長編（> 20 分以上）'
-  # On Search Page
+    Duration: "動画時間"
+    All Durations: "すべての長さ"
+    Short (< 4 minutes): "短編（< 4 分未満）"
+    Long (> 20 minutes): "長編（> 20 分以上）"
+    # On Search Page
     Medium (4 - 20 minutes): 中編（4 - 20 分間）
-  Search Results: '検索結果'
-  Fetching results. Please wait: '結果の取得中。お待ちください'
-  Fetch more results: 'もっと見る'
-# Sidebar
+  Search Results: "検索結果"
+  Fetching results. Please wait: "結果の取得中。お待ちください"
+  Fetch more results: "もっと見る"
+  # Sidebar
   There are no more results for this search: 検索結果はこれ以上ありません
   Features:
     Features: 特徴
@@ -90,9 +91,9 @@ Search Filters:
     360 Video: 360° 動画
   Clear Filters: フィルターをクリア
 Subscriptions:
-    # On Subscriptions Page
-  Subscriptions: '登録チャンネル'
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': '登録チャンネルリストは現在空です。登録チャンネルをインポートするには、設定からデータの設定に移動して登録チャンネルをインポートするか、チャンネルを検索して登録することができます。'
+  # On Subscriptions Page
+  Subscriptions: "登録チャンネル"
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.": "登録チャンネルリストは現在空です。登録チャンネルをインポートするには、設定からデータの設定に移動して登録チャンネルをインポートするか、チャンネルを検索して登録することができます。"
   This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: このプロファイルの登録チャンネル数が多いようです。接続制限を回避するため RSS を使用します
   Load More Videos: もっと見る
   Error Channels: エラーが発生したチャンネル
@@ -103,16 +104,16 @@ Subscriptions:
   Load More Posts: もっと見る
   Empty Posts: 現在、登録しているチャンネルには動画はありません。
 Trending:
-  Trending: '急上昇'
+  Trending: "急上昇"
   Trending Tabs: 急上昇のタブ
   Movies: 映画
   Gaming: ゲーム
   Music: 音楽
   Default: デフォルト
-Most Popular: '人気'
-Playlists: '再生リスト'
+Most Popular: "人気"
+Playlists: "再生リスト"
 User Playlists:
-  Your Playlists: 'あなたの再生リスト'
+  Your Playlists: "あなたの再生リスト"
   Search bar placeholder: 再生リストの検索
   Empty Search Message: この再生リストに、検索に一致する動画はありません
   This playlist currently has no videos.: 現在、この再生リストには動画がありません。
@@ -126,7 +127,7 @@ User Playlists:
     LatestPlayedFirst: 最も新しい再生
     LatestCreatedFirst: 最も新しい作成日
     NameDescending: Z-A
-  Remove from Favorites: '{playlistName} から削除'
+  Remove from Favorites: "{playlistName} から削除"
   Move Video Down: 動画を下へ移動
   Playlist Name: 再生リストの名前
   Remove from Playlist: 再生リストから削除
@@ -159,7 +160,7 @@ User Playlists:
     Search for Videos: 動画検索
   Save Changes: 変更の保存
   Move Video Up: 動画を上へ移動
-  Add to Favorites: '{playlistName} に追加'
+  Add to Favorites: "{playlistName} に追加"
   Playlists with Matching Videos: 動画付き再生リスト
   Add to Playlist: 再生リストに追加
   Delete Playlist: 再生リストの削除
@@ -167,7 +168,7 @@ User Playlists:
   Are you sure you want to delete this playlist? This cannot be undone: この再生リストを削除してもいいですか？復元は不可能です。
   You have no playlists. Click on the create new playlist button to create a new one.: 再生リストがありません。新しい再生リストを作成するには、「新しい再生リストの作成」ボタンをクリックしてください。
   AddVideoPrompt:
-    "{videoCount}/{totalVideoCount} Videos Will Be Added": '{videoCount}/{totalVideoCount} 本の動画が追加されます'
+    "{videoCount}/{totalVideoCount} Videos Will Be Added": "{videoCount}/{totalVideoCount} 本の動画が追加されます"
     Select a playlist to add your N videos to: 動画を追加する再生リストを選択してください | {videoCount} 本の動画を追加する再生リストを選択してください
     Allow Adding Duplicate Video(s): 重複した動画の追加を許可する
     Toast:
@@ -175,9 +176,9 @@ User Playlists:
       "{videoCount} video(s) added to 1 playlist": 1本の動画が1個の再生リストに追加されました | {videoCount} 本の動画が1個の再生リストに追加されました
       "{videoCount} video(s) added to {playlistCount} playlists": 1本の動画が {playlistCount} 個の再生リストに追加されました | {videoCount} 本の動画が {playlistCount} 個の再生リストに追加されました
     Search in Playlists: 再生リストで検索
-    N playlists selected: '{playlistCount} 選択中'
+    N playlists selected: "{playlistCount} 選択中"
     Save: 保存
-    "{videoCount}/{totalVideoCount} Videos Already Added": '{videoCount}/{totalVideoCount} 本の動画はすでに追加されています'
+    "{videoCount}/{totalVideoCount} Videos Already Added": "{videoCount}/{totalVideoCount} 本の動画はすでに追加されています"
     Added {count} Times: すでに追加済み | {count} 回追加済み
   CreatePlaylistPrompt:
     Toast:
@@ -193,11 +194,11 @@ User Playlists:
   Are you sure you want to remove {playlistItemCount} watched videos from this playlist? This cannot be undone: この再生リストから視聴済みの動画を1本削除してもよろしいですか？この操作は元に戻せません。 | この再生リストから視聴済みの {playlistItemCount} 本の動画を削除してもよろしいですか？この操作は元に戻せません。
   The playlist has been successfully exported: 再生リストのエクスポートに成功しました
   Export Playlist: この再生リストをエクスポート
-  TotalTimePlaylist: '合計時間: {duration}'
+  TotalTimePlaylist: "合計時間: {duration}"
 History:
   # On History Page
-  History: '履歴'
-  Watch History: '視聴履歴'
+  History: "履歴"
+  Watch History: "視聴履歴"
   Your history list is currently empty.: 現在、履歴リストは空です。
   Search bar placeholder: 履歴の検索
   Empty Search Message: 検索条件に一致する動画は履歴にありません
@@ -206,31 +207,32 @@ History:
   DateNewestHistory: 最後に視聴した順
 Settings:
   # On Settings Page
-  Settings: '設定'
+  Settings: "設定"
   General Settings:
-    General Settings: '一般'
-    Fallback to Non-Preferred Backend on Failure: 'データ取得の問題発生時には取得方法を自動変更'
-    Enable Search Suggestions: '検索候補の有効化'
-    Default Landing Page: '起動時の表示'
-    Locale Preference: '言語設定'
+    General Settings: "一般"
+    Fallback to Non-Preferred Backend on Failure: "データ取得の問題発生時には取得方法を自動変更"
+    Enable Search Suggestions: "検索候補の有効化"
+    Default Landing Page: "起動時の表示"
+    Locale Preference: "言語設定"
     Preferred API Backend:
-      Preferred API Backend: 'データ取得方法の選択'
-      Local API: '内部 API'
-      Invidious API: 'Invidious API'
+      Preferred API Backend: "データ取得方法の選択"
+      Local API: "内部 API"
+      Invidious API: "Invidious API"
     Video View Type:
-      Video View Type: '動画一覧の表示方法'
-      Grid: 'グリッド'
-      List: 'リスト'
+      Video View Type: "動画一覧の表示方法"
+      Grid: "グリッド"
+      List: "リスト"
     Thumbnail Preference:
-      Thumbnail Preference: 'サムネイルの設定'
-      Default: 'デフォルト'
-      Beginning: '開始'
-      Middle: '中間'
-      End: '最後'
+      Thumbnail Preference: "サムネイルの設定"
+      Default: "デフォルト"
+      Beginning: "開始"
+      Middle: "中間"
+      End: "最後"
       Hidden: 非表示
       Blur: ぼかし
-    Region for Trending: '急上昇の地域設定'
-        #! List countries
+    Region for Trending:
+      "急上昇の地域設定"
+      #! List countries
     Check for Latest Blog Posts: 新着ブログの確認
     Check for Updates: 更新の確認
     View all Invidious instance information: すべての Invidious インスタンス情報の表示
@@ -251,14 +253,14 @@ Settings:
       Tooltip: 追加のページやコメント欄の続きを自動的に読み込みます。
     Open Deep Links In New Window: FreeTube に渡された URL を新しいウィンドウで開く
   Theme Settings:
-    Theme Settings: 'テーマ'
-    Match Top Bar with Main Color: '上部のバーをメインカラーに合わせる'
+    Theme Settings: "テーマ"
+    Match Top Bar with Main Color: "上部のバーをメインカラーに合わせる"
     Base Theme:
-      Base Theme: 'テーマの選択'
-      Black: '黒'
-      Dark: 'ダーク'
-      Light: 'ライト'
-      Dracula: 'ドラキュラ'
+      Base Theme: "テーマの選択"
+      Black: "黒"
+      Dark: "ダーク"
+      Light: "ライト"
+      Dracula: "ドラキュラ"
       System Default: システム初期設定
       Catppuccin Mocha: キャプチーノ・モカ
       Pastel Pink: パステルピンク
@@ -276,30 +278,30 @@ Settings:
       Everforest Dark Hard: エバーフォレスト・ダーク・ハード
       Everforest Dark Medium: エバーフォレスト・ダーク・ミディアム
     Main Color Theme:
-      Main Color Theme: 'テーマのメイン カラー'
-      Red: '赤'
-      Pink: '桃'
-      Purple: '紫'
-      Deep Purple: '濃い紫'
-      Indigo: '藍'
-      Blue: '青'
-      Light Blue: '明るい青'
-      Cyan: 'シアン'
-      Teal: '青緑'
-      Green: '緑'
-      Light Green: '明るい緑'
-      Lime: 'ライム'
-      Yellow: '黄'
-      Amber: '琥珀'
-      Orange: 'オレンジ'
-      Deep Orange: '濃いオレンジ'
-      Dracula Cyan: 'ドラキュラ シアン'
-      Dracula Green: 'ドラキュラ 緑'
-      Dracula Orange: 'ドラキュラ オレンジ'
-      Dracula Pink: 'ドラキュラ 桃'
-      Dracula Purple: 'ドラキュラ 紫'
-      Dracula Red: 'ドラキュラ 赤'
-      Dracula Yellow: 'ドラキュラ 黄'
+      Main Color Theme: "テーマのメイン カラー"
+      Red: "赤"
+      Pink: "桃"
+      Purple: "紫"
+      Deep Purple: "濃い紫"
+      Indigo: "藍"
+      Blue: "青"
+      Light Blue: "明るい青"
+      Cyan: "シアン"
+      Teal: "青緑"
+      Green: "緑"
+      Light Green: "明るい緑"
+      Lime: "ライム"
+      Yellow: "黄"
+      Amber: "琥珀"
+      Orange: "オレンジ"
+      Deep Orange: "濃いオレンジ"
+      Dracula Cyan: "ドラキュラ シアン"
+      Dracula Green: "ドラキュラ 緑"
+      Dracula Orange: "ドラキュラ オレンジ"
+      Dracula Pink: "ドラキュラ 桃"
+      Dracula Purple: "ドラキュラ 紫"
+      Dracula Red: "ドラキュラ 赤"
+      Dracula Yellow: "ドラキュラ 黄"
       Catppuccin Mocha Rosewater: キャプチーノ・モカ 淡いピンク
       Catppuccin Mocha Flamingo: キャプチーノ・モカ 明るいピンク
       Catppuccin Mocha Pink: キャプチーノ・モカ ピンク
@@ -360,40 +362,41 @@ Settings:
       Everforest Light Orange: エバーフォレスト・ライトオレンジ
       Everforest Light Blue: エバーフォレスト・ライトブルー
       Everforest Light Purple: エバーフォレスト・ライトパープル
-    Secondary Color Theme: 'テーマのアクセント カラー'
-        #* Main Color Theme
+    Secondary Color Theme:
+      "テーマのアクセント カラー"
+      #* Main Color Theme
     UI Scale: UIの拡大率
     Expand Side Bar by Default: 幅広のサイド バーで起動
     Disable Smooth Scrolling: スムーズ スクロールの無効化
     Hide Side Bar Labels: サイドバー ラベルの非表示
     Hide FreeTube Header Logo: FreeTube ヘッダー ロゴの非表示
   Player Settings:
-    Player Settings: 'プレーヤー'
-    Play Next Video: 'おすすめの動画を自動再生'
-    Turn on Subtitles by Default: 'デフォルトで字幕を有効にする'
-    Autoplay Videos: '動画を自動的に再生する'
-    Proxy Videos Through Invidious: '動画を Invidious プロキシを経由して取得'
-    Autoplay Playlists: '再生リスト動画の自動再生'
-    Enable Theatre Mode by Default: 'デフォルトでシアターモードを有効にする'
-    Default Volume: 'デフォルトの音量'
-    Default Playback Rate: 'デフォルトの再生速度'
+    Player Settings: "プレーヤー"
+    Play Next Video: "おすすめの動画を自動再生"
+    Turn on Subtitles by Default: "デフォルトで字幕を有効にする"
+    Autoplay Videos: "動画を自動的に再生する"
+    Proxy Videos Through Invidious: "動画を Invidious プロキシを経由して取得"
+    Autoplay Playlists: "再生リスト動画の自動再生"
+    Enable Theatre Mode by Default: "デフォルトでシアターモードを有効にする"
+    Default Volume: "デフォルトの音量"
+    Default Playback Rate: "デフォルトの再生速度"
     Default Video Format:
-      Default Video Format: '動画形式の設定'
-      Dash Formats: 'DASH 形式'
-      Legacy Formats: '旧形式'
-      Audio Formats: '音声形式'
+      Default Video Format: "動画形式の設定"
+      Dash Formats: "DASH 形式"
+      Legacy Formats: "旧形式"
+      Audio Formats: "音声形式"
     Default Quality:
-      Default Quality: '動画品質の設定'
-      Auto: '自動'
-      144p: '144p'
-      240p: '240p'
-      360p: '360p'
-      480p: '480p'
-      720p: '720p'
-      1080p: '1080p'
-      1440p: '1440p'
-      4k: '4K'
-      8k: '8K'
+      Default Quality: "動画品質の設定"
+      Auto: "自動"
+      144p: "144p"
+      240p: "240p"
+      360p: "360p"
+      480p: "480p"
+      720p: "720p"
+      1080p: "1080p"
+      1440p: "1440p"
+      4k: "4K"
+      8k: "8K"
     Next Video Interval: 次の動画までの間隔
     Fast-Forward / Rewind Interval: 早送り/巻き戻し間隔
     Display Play Button In Video Player: 動画プレーヤーに再生ボタンを表示する
@@ -423,11 +426,11 @@ Settings:
       Full Screen: フルスクリーン
       External Player: 外部プレーヤー ({externalPlayerName})
   Subscription Settings:
-    Subscription Settings: '登録チャンネル'
+    Subscription Settings: "登録チャンネル"
     Fetch Feeds from RSS: RSS から情報取得
     Fetch Automatically: フィードの自動取得
     Confirm Before Unsubscribing: 登録解除する前に確認画面を表示する
-    'Limit the number of videos displayed for each channel': 各チャンネルに表示する動画の数を制限する
+    "Limit the number of videos displayed for each channel": 各チャンネルに表示する動画の数を制限する
     To: 上限
   Privacy Settings:
     Save Watched Progress: 再生位置を記憶する
@@ -454,7 +457,7 @@ Settings:
         Auto: 自動
         Semi-auto: 半自動
         Never: 保存しない
-      Tooltip: '自動 = 動画ページを退出する際、動画が終了した際、またはエラーが発生した際（例: レート制限や視聴セッションの期限切れ）に進捗を保存します。半自動 = 自動と似ていますが、動画ページを退出する際には保存されません。代わりに、動画プレーヤーの下にある「視聴進捗を保存」というボタンを使って手動で進捗を保存できます。'
+      Tooltip: "自動 = 動画ページを退出する際、動画が終了した際、またはエラーが発生した際（例: レート制限や視聴セッションの期限切れ）に進捗を保存します。半自動 = 自動と似ていますが、動画ページを退出する際には保存されません。代わりに、動画プレーヤーの下にある「視聴進捗を保存」というボタンを使って手動で進捗を保存できます。"
   Data Settings:
     How do I import my subscriptions?: 登録チャンネルをインポートするには？
     Unknown data key: 不明なデータキー
@@ -507,7 +510,7 @@ Settings:
     Hide Comments: コメントの非表示
     Hide Live Streams: ライブ配信の非表示
     Hide Sharing Actions: 共有ボタンの非表示
-    Hide Videos on Watch: '視聴済みの動画を非表示にする'
+    Hide Videos on Watch: "視聴済みの動画を非表示にする"
     Hide Chapters: チャプターの非表示
     Hide Upcoming Premieres: 今後のプレミア公開を非表示
     Hide Channels: チャンネルから動画を非表示にする
@@ -557,7 +560,7 @@ Settings:
     Proxy Warning: FreeTube にはプロキシは内蔵されていませんが、Tor のようなご使用のマシン上で動作するものや、一部の VPN が提供する SOCKS5 プロキシのような外部プロキシに接続することができます。有効にした場合は、プロキシ/Tor が適切に設定されていることを確認してください。そうでないと、FreeTube はデータを取得できなくなります。
   SponsorBlock Settings:
     Notify when sponsor segment is skipped: スポンサーセグメントがスキップされたときに通知する
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': スポンサーブロック APIのURL（デフォルト https://sponsor.ajay.app）
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)": スポンサーブロック APIのURL（デフォルト https://sponsor.ajay.app）
     Enable SponsorBlock: スポンサーブロックの有効化
     SponsorBlock Settings: スポンサーブロック
     Skip Options:
@@ -569,7 +572,7 @@ Settings:
     Category Color: カテゴリの色
     UseDeArrowTitles: DeArrow の動画タイトルを使用する
     UseDeArrowThumbnails: DeArrow のサムネイルを使用する
-    'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': DeArrow Thumbnail Generator API Url (デフォルト https://dearrow-thumb.ajay.app)
+    "DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)": DeArrow Thumbnail Generator API Url (デフォルト https://dearrow-thumb.ajay.app)
   External Player Settings:
     Custom External Player Arguments: カスタム外部プレーヤー引数
     Custom External Player Executable: カスタム外部プレーヤーの実行可能ファイル
@@ -608,16 +611,16 @@ Settings:
   Return to Settings Menu: 設定に戻る
 About:
   #On About page
-  About: '概要'
+  About: "概要"
   #& About
-#On Channel Page
+  #On Channel Page
   Donate: 寄付
   FreeTube is made possible by: FreeTube が実現できているのは
   these people and projects: これらの人々とプロジェクトのおかげです
   Credits: クレジット
   Translate: 翻訳
   room rules: ルームの規則
-  Please read the: '次をお読みください：'
+  Please read the: "次をお読みください："
   Chat on Matrix: Matrix でチャット
   Mastodon: マストドン
   Email: メールアドレス
@@ -637,28 +640,28 @@ About:
   Licensed under the: ライセンス
   AGPLv3: AGPLv3
 Channel:
-  Subscribe: 'チャンネル登録'
-  Unsubscribe: '登録解除'
-  Search Channel: 'チャンネル内検索'
-  Your search results have returned 0 results: '検索結果が0件です'
+  Subscribe: "チャンネル登録"
+  Unsubscribe: "登録解除"
+  Search Channel: "チャンネル内検索"
+  Your search results have returned 0 results: "検索結果が0件です"
   Videos:
-    Videos: '動画'
-    This channel does not currently have any videos: 'このチャンネルには動画がありません'
+    Videos: "動画"
+    This channel does not currently have any videos: "このチャンネルには動画がありません"
     Sort Types:
-      Newest: '新しい'
-      Oldest: '古い'
-      Most Popular: '人気'
+      Newest: "新しい"
+      Oldest: "古い"
+      Most Popular: "人気"
   Playlists:
-    Playlists: '再生リスト'
-    This channel does not currently have any playlists: 'このチャンネルには再生リストがありません'
+    Playlists: "再生リスト"
+    This channel does not currently have any playlists: "このチャンネルには再生リストがありません"
     Sort Types:
-      Last Video Added: '最近追加された動画'
-      Newest: '新しい'
-      Oldest: '古い'
+      Last Video Added: "最近追加された動画"
+      Newest: "新しい"
+      Oldest: "古い"
   About:
-    About: '概要'
-    Channel Description: 'チャンネルの説明'
-    Featured Channels: '注目のチャンネル'
+    About: "概要"
+    Channel Description: "チャンネルの説明"
+    Featured Channels: "注目のチャンネル"
     Tags:
       Tags: タグ
       Search for: 「{tag}」を検索
@@ -670,7 +673,7 @@ Channel:
   Removed subscription from {count} other channel(s): ほかの {count} チャンネルから登録を削除しました
   Posts:
     This channel currently does not have any posts: このチャンネルには現在投稿がありません
-    votes: '{votes} 投票'
+    votes: "{votes} 投票"
     Reveal Answers: 回答を表示
     Hide Answers: 回答を非表示
     Video hidden by FreeTube: FreeTube によって非表示にされた動画
@@ -698,26 +701,26 @@ Channel:
     Courses: コース
     This channel does not currently have any courses: このチャンネルには現在コースはありません
 Video:
-  Open in YouTube: 'YouTube で表示'
-  Copy YouTube Link: 'YouTube リンクのコピー'
-  Open YouTube Embedded Player: 'YouTube 埋め込みプレーヤーで表示'
-  Copy YouTube Embedded Player Link: 'YouTube 埋め込みプレーヤーへのリンクのコピー'
-  Open in Invidious: 'Invidious で表示'
-  Copy Invidious Link: 'Invidious リンクのコピー'
-  Views: '総再生回数'
-  Watched: '視聴済み'
+  Open in YouTube: "YouTube で表示"
+  Copy YouTube Link: "YouTube リンクのコピー"
+  Open YouTube Embedded Player: "YouTube 埋め込みプレーヤーで表示"
+  Copy YouTube Embedded Player Link: "YouTube 埋め込みプレーヤーへのリンクのコピー"
+  Open in Invidious: "Invidious で表示"
+  Copy Invidious Link: "Invidious リンクのコピー"
+  Views: "総再生回数"
+  Watched: "視聴済み"
   # As in a Live Video
-  Live: 'ライブ配信'
-  Live Now: 'ライブ配信中'
-  Live Chat: 'ライブチャット'
-  Enable Live Chat: 'ライブチャットの有効化'
-  Live Chat is currently not supported in this build.: '現在、このビルドはライブチャットに未対応です。'
-  Live chat is enabled. Chat messages will appear here once sent.: 'ライブチャットは有効です。チャットが送信されるとここに表示されます。'
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': '現在、ライブチャットは Invidious API では未対応です。直接 YouTube への接続が必要です。'
+  Live: "ライブ配信"
+  Live Now: "ライブ配信中"
+  Live Chat: "ライブチャット"
+  Enable Live Chat: "ライブチャットの有効化"
+  Live Chat is currently not supported in this build.: "現在、このビルドはライブチャットに未対応です。"
+  Live chat is enabled. Chat messages will appear here once sent.: "ライブチャットは有効です。チャットが送信されるとここに表示されます。"
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.": "現在、ライブチャットは Invidious API では未対応です。直接 YouTube への接続が必要です。"
   Published:
     In less than a minute: 1 分以内
-  Published on: '公開日'
-#& Videos
+  Published on: "公開日"
+  #& Videos
   Video has been removed from your history: 動画を履歴から削除しました
   Remove From History: 履歴から削除
   Video has been marked as watched: 視聴済みに変更しました
@@ -729,9 +732,9 @@ Video:
   Shuffle Playlist: 再生リストをシャッフル
   Loop Playlist: 再生リストのループ
   Starting soon, please refresh the page to check again: すぐに再生されます、ページを再読み込みしてお待ちください
-  audio only: '音声のみ'
-  video only: '映像のみ'
-  Download Video: '動画のダウンロード'
+  audio only: "音声のみ"
+  video only: "映像のみ"
+  Download Video: "動画のダウンロード"
   Copy Invidious Channel Link: Invidious チャンネルへのリンクのコピー
   Open Channel in Invidious: Invidious でチャンネル表示
   Copy YouTube Channel Link: YouTube チャンネルへのリンクのコピー
@@ -750,8 +753,9 @@ Video:
     intro: イントロ（冒頭）
     recap: 要約
     filler: フィラー（穴埋め）
+    hook: Hook
   External Player:
-    OpeningTemplate: '{externalPlayer} で {videoOrPlaylist} を開く...'
+    OpeningTemplate: "{externalPlayer} で {videoOrPlaylist} を開く..."
     Unsupported Actions:
       looping playlists: 再生リストのループ
       shuffling playlists: シャッフル再生リスト
@@ -760,37 +764,37 @@ Video:
       opening playlists: 再生リストを開く
       setting a playback rate: 再生レートの設定
       starting video at offset: オフセットで動画の再生
-    UnsupportedActionTemplate: '{externalPlayer} はサポートしていません： {action}'
+    UnsupportedActionTemplate: "{externalPlayer} はサポートしていません： {action}"
     playlist: 再生リスト
     video: 動画
-    OpenInTemplate: '{externalPlayer} で開く'
+    OpenInTemplate: "{externalPlayer} で開く"
   Premieres: プレミア公開
   Show Super Chat Comment: Super Chat のコメント表示
   Scroll to Bottom: 下までスクロール
   Upcoming: 近日公開
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': この配信ではライブチャットは使用できません。配信者によって無効に設定されているようです。
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.": この配信ではライブチャットは使用できません。配信者によって無効に設定されているようです。
   Hide Channel: チャンネルを非表示
   Unhide Channel: チャンネルを表示
   More Options: その他の設定
   Player:
     Stats:
-      Dropped Frames / Total Frames: 'コマ落ち： {droppedFrames} / 総コマ数： {totalFrames}'
-      CodecAudio: 'コーデック： {audioCodec} ({audioItag})'
-      CodecsVideoAudio: 'コーデック： {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})'
-      CodecsVideoAudioNoItags: 'コーデック： {videoCodec} / {audioCodec}'
-      Video ID: '動画 ID： {videoId}'
-      Media Formats: 'メディア形式： {formats}'
-      Resolution: '解像度： {width}x{height}@{frameRate}'
-      Player Dimensions: 'プレーヤーの寸法： {width}x{height}'
-      Bitrate: 'ビットレート： {bitrate} kbps'
-      Volume: '音量： {volumePercentage}%'
-      Bandwidth: '帯域幅： {bandwidth} kbps'
-      Buffered: 'バッファ済み： {bufferedPercentage}%'
+      Dropped Frames / Total Frames: "コマ落ち： {droppedFrames} / 総コマ数： {totalFrames}"
+      CodecAudio: "コーデック： {audioCodec} ({audioItag})"
+      CodecsVideoAudio: "コーデック： {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})"
+      CodecsVideoAudioNoItags: "コーデック： {videoCodec} / {audioCodec}"
+      Video ID: "動画 ID： {videoId}"
+      Media Formats: "メディア形式： {formats}"
+      Resolution: "解像度： {width}x{height}@{frameRate}"
+      Player Dimensions: "プレーヤーの寸法： {width}x{height}"
+      Bitrate: "ビットレート： {bitrate} kbps"
+      Volume: "音量： {volumePercentage}%"
+      Bandwidth: "帯域幅： {bandwidth} kbps"
+      Buffered: "バッファ済み： {bufferedPercentage}%"
       Stats: 統計
     You appear to be offline: オフラインのようです。
     Playback will resume automatically when your connection comes back: ネットワーク接続が回復すると再生が自動的に再開されます。
-    Skipped segment: '{segmentCategory} 区分をスキップしました'
-    TranslatedCaptionTemplate: '{language}（「{originalLanguage}」から翻訳）'
+    Skipped segment: "{segmentCategory} 区分をスキップしました"
+    TranslatedCaptionTemplate: "{language}（「{originalLanguage}」から翻訳）"
     Audio Tracks: オーディオ トラック
     Theatre Mode: シアターモード
     Exit Theatre Mode: シアターモードを終了
@@ -809,17 +813,17 @@ Video:
     Show Original Details: 元の情報を表示
     Show Modified Details: 変更された詳細を表示
   DRMProtected: DRM保護された動画はFreeTubeでは再生できません。これらの動画には、独自の非オープンソースのコンポーネントが必要です。この動画を視聴したい場合は、DRM対応のウェブブラウザで公式のYouTubeウェブサイトでご覧ください。
-#& Playlists
+  #& Playlists
   Save Watched Progress: 視聴進捗を保存
   Watched Progress Saved: 視聴進捗を保存しました
 Playlist:
   #& About
-  View Full Playlist: '完全な再生リストの表示'
-  Last Updated On: '最終更新日'
+  View Full Playlist: "完全な再生リストの表示"
+  Last Updated On: "最終更新日"
 
-# On Video Watch Page
-#* Published
-#& Views
+  # On Video Watch Page
+  #* Published
+  #& Views
   Playlist: 再生リスト
   Sort By:
     Custom: カスタム
@@ -834,75 +838,75 @@ Playlist:
     PublishedNewest: 新しい公開動画順
     PublishedOldest: 古い公開動画順
 Change Format:
-  Change Media Formats: '動画形式の変更'
-  Use Dash Formats: 'DASH 形式の使用'
-  Use Legacy Formats: '旧形式の使用'
-  Use Audio Formats: '音声形式の使用'
+  Change Media Formats: "動画形式の変更"
+  Use Dash Formats: "DASH 形式の使用"
+  Use Legacy Formats: "旧形式の使用"
+  Use Audio Formats: "音声形式の使用"
   Audio formats are not available for this video: この動画には音声形式はありません
   Dash formats are not available for this video: この動画には DASH 形式はありません
   Legacy formats are not available for this video: この動画には旧形式を使用できません
 Share:
-  Share Video: '動画の共有'
-  Share Playlist: '再生リストの共有'
-  Copy Link: 'リンクのコピー'
-  Open Link: 'リンクの表示'
-  Copy Embed: '埋め込みのコピー'
-  Open Embed: '埋め込みの表示'
+  Share Video: "動画の共有"
+  Share Playlist: "再生リストの共有"
+  Copy Link: "リンクのコピー"
+  Open Link: "リンクの表示"
+  Copy Embed: "埋め込みのコピー"
+  Open Embed: "埋め込みの表示"
   # On Click
-  Invidious URL copied to clipboard: 'Invidious URL をコピーしました'
-  Invidious Embed URL copied to clipboard: 'Invidious の埋め込み URL をコピーしました'
-  YouTube URL copied to clipboard: 'YouTube URL をコピーしました'
-  YouTube Embed URL copied to clipboard: 'YouTube の埋め込み URL をコピーしました'
+  Invidious URL copied to clipboard: "Invidious URL をコピーしました"
+  Invidious Embed URL copied to clipboard: "Invidious の埋め込み URL をコピーしました"
+  YouTube URL copied to clipboard: "YouTube URL をコピーしました"
+  YouTube Embed URL copied to clipboard: "YouTube の埋め込み URL をコピーしました"
   Include Timestamp: 視聴中の位置から再生
   YouTube Channel URL copied to clipboard: クリップボードにコピーした YouTube チャンネルの URL
   Invidious Channel URL copied to clipboard: クリップボードにコピーした Invidious チャンネルの URL
   Share Channel: チャンネルを共有
-Mini Player: 'ミニプレーヤー'
+Mini Player: "ミニプレーヤー"
 Comments:
-  Comments: 'コメント'
-  Click to View Comments: 'コメント表示'
-  Getting comment replies, please wait: 'コメント返信を取得中。お待ちください'
-  Hide Comments: 'コメント非表示'
+  Comments: "コメント"
+  Click to View Comments: "コメント表示"
+  Getting comment replies, please wait: "コメント返信を取得中。お待ちください"
+  Hide Comments: "コメント非表示"
   # Context: View 10 Replies, View 1 Reply
-  View: '表示'
-  Hide: '非表示'
-  Replies: '返信'
-  Reply: '返信'
-  There are no comments available for this video: 'この動画にはコメントがありません'
-  Load More Comments: 'もっと見る'
+  View: "表示"
+  Hide: "非表示"
+  Replies: "返信"
+  Reply: "返信"
+  There are no comments available for this video: "この動画にはコメントがありません"
+  Load More Comments: "もっと見る"
   There are no more comments for this video: この動画へのコメントはまだありません
   Top comments: 評価順
   Newest first: 新しい順
   Show More Replies: 返信をもっと見る
   And others: その他
   Pinned by: 固定
-  From {channelName}: '{channelName} から'
+  From {channelName}: "{channelName} から"
   Member: メンバー
   Hearted: ハート
-  View {replyCount} replies: '{replyCount} 件の返信を表示'
+  View {replyCount} replies: "{replyCount} 件の返信を表示"
   Subscribed: チャンネル登録済み
   There are no comments available for this post: この記事にコメントはありません
-Up Next: '次の動画'
+Up Next: "次の動画"
 
 # Toast Messages
-Local API Error (Click to copy): '内部 API エラー（クリックしてコピー）'
-Invidious API Error (Click to copy): 'Invidious API エラー（クリックしてコピー）'
-Falling back to Invidious API: '代替の Invidious API に切替'
-Falling back to Local API: '代替の内部 API に切替'
-Loop is now disabled: 'ループ再生を無効にしました'
-Loop is now enabled: 'ループ再生を有効にしました'
-Shuffle is now disabled: 'シャッフル再生を無効にしました'
-Shuffle is now enabled: 'シャッフル再生を有効にしました'
-Playing Next Video: '次の動画を再生'
-Playing Previous Video: '前の動画を再生'
-Canceled next video autoplay: '次の動画の自動再生をキャンセルしました'
-'The playlist has ended. Enable loop to continue playing': '再生リストが終了しました。再生を続けるにはループを有効にしてください'
+Local API Error (Click to copy): "内部 API エラー（クリックしてコピー）"
+Invidious API Error (Click to copy): "Invidious API エラー（クリックしてコピー）"
+Falling back to Invidious API: "代替の Invidious API に切替"
+Falling back to Local API: "代替の内部 API に切替"
+Loop is now disabled: "ループ再生を無効にしました"
+Loop is now enabled: "ループ再生を有効にしました"
+Shuffle is now disabled: "シャッフル再生を無効にしました"
+Shuffle is now enabled: "シャッフル再生を有効にしました"
+Playing Next Video: "次の動画を再生"
+Playing Previous Video: "前の動画を再生"
+Canceled next video autoplay: "次の動画の自動再生をキャンセルしました"
+"The playlist has ended. Enable loop to continue playing": "再生リストが終了しました。再生を続けるにはループを有効にしてください"
 
-Yes: 'はい'
-No: 'いいえ'
-Locale Name: '日本語'
+Yes: "はい"
+No: "いいえ"
+Locale Name: "日本語"
 Profile:
-  '{profile} is now the active profile': '{profile} プロファイルに変更しました'
+  "{profile} is now the active profile": "{profile} プロファイルに変更しました"
   Your default profile has been changed to your primary profile: 起動時のプロファイルを、上位のプロファイルに変更しました
   Removed {profile} from your profiles: プロファイルから {profile} を削除しました
   Your default profile has been set to {profile}: 標準プロファイルが{profile}に設定されました
@@ -930,10 +934,9 @@ Profile:
   Select All: すべて選択
   Other Channels: ほかのチャンネル
   Subscription List: 登録チャンネル一覧
-  '{number} selected': '{number} 件選択済み'
+  "{number} selected": "{number} 件選択済み"
   Add Selected To Profile: 選択項目をプロファイルに追加
-  ? This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.
-  : これはあなたのメインのプロファイルです。選択したチャンネルを本当に削除しますか？同じチャンネルがほかのプロファイルにも登録されていれば削除されます。
+  This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.: これはあなたのメインのプロファイルです。選択したチャンネルを本当に削除しますか？同じチャンネルがほかのプロファイルにも登録されていれば削除されます。
   Profile Filter: プロファイルのフィルター
   Profile Settings: プロファイル
   Toggle Profile List: プロファイル一覧の切替
@@ -943,7 +946,7 @@ Profile:
   Close Profile Dropdown: プロフィールドロップダウンを閉じる
   Open Profile Dropdown: プロフィールドロップダウンを開く
 The playlist has been reversed: 再生リストを逆順にしました
-A new blog is now available, {blogTitle}. Click to view more: '新着ブログ公開、{blogTitle}。クリックしてブログを読む'
+A new blog is now available, {blogTitle}. Click to view more: "新着ブログ公開、{blogTitle}。クリックしてブログを読む"
 Download From Site: サイトからダウンロード
 Version {versionNumber} is now available!  Click for more details: 最新バージョン {versionNumber} が利用可能！　詳細はこちらをクリック
 This video is unavailable because of missing formats. This can happen due to country unavailability.: この動画は、動画形式の情報が利用できないため再生できません。再生が許可されていない国で発生します。
@@ -965,7 +968,7 @@ Tooltips:
     External Link Handling: "FreeTube で開けないリンクをクリックしたときのデフォルトの動作を選択します。\nデフォルトでは、FreeTube はクリックしたリンクをデフォルトのブラウザで開きます。\n"
     Open Deep Links In New Window: FreeTube に渡された URL は、ブラウザの拡張機能やコマンドライン引数などによって、新しいウィンドウで開かれます。
   External Player Settings:
-    Custom External Player Arguments: '外部プレーヤーに渡したいカスタムコマンドライン引数。'
+    Custom External Player Arguments: "外部プレーヤーに渡したいカスタムコマンドライン引数。"
     Ignore Warnings: 現在の外部プレーヤーが、現在のアクションに未対応の場合（再生リストを逆順にするなど）に警告を抑制します。
     Custom External Player Executable: デフォルトでは、FreeTube は選択した外部プレーヤーが PATH 環境変数を介して見つかると想定します。必要に応じて、カスタム パスをここで設定できます。
     External Player: 外部プレーヤーを選択すると、動画（対応している場合は再生リスト）を開くためのアイコンがサムネイルに表示されます。警告：Invidious の設定は、外部プレーヤーには影響しません。
@@ -1000,7 +1003,7 @@ Channels:
   Title: チャンネル一覧
   Search bar placeholder: チャンネル検索
   Unsubscribe Prompt: 「{channelName}」のチャンネル登録を解除しますか？
-  Count: '{number} 件のチャンネルが見つかりました。'
+  Count: "{number} 件のチャンネルが見つかりました。"
   Empty: 現在、チャンネル一覧は空です。
 Screenshot Success: スクリーンショットを保存しました
 Screenshot Error: スクリーンショットに失敗しました。{error}
@@ -1010,8 +1013,8 @@ Clipboard:
   Cannot access clipboard without a secure connection: 安全な接続でなければクリップボードにはアクセスできません
 Chapters:
   Chapters: チャプター
-  'Chapters list visible, current chapter: {chapterName}': 'チャプター リストを表示、現在のチャプター： {chapterName}'
-  'Chapters list hidden, current chapter: {chapterName}': 'チャプター リストを非表示、現在のチャプター： {chapterName}'
+  "Chapters list visible, current chapter: {chapterName}": "チャプター リストを表示、現在のチャプター： {chapterName}"
+  "Chapters list hidden, current chapter: {chapterName}": "チャプター リストを非表示、現在のチャプター： {chapterName}"
   Key Moments: ハイライト
 Preferences: 環境設定
 Ok: オーケー
@@ -1019,13 +1022,13 @@ Hashtag:
   Hashtag: ハッシュタグ
   This hashtag does not currently have any videos: このハッシュタグには現在動画がありません
 Close Banner: バナーを閉じる
-Go to page: '{page} を表示'
+Go to page: "{page} を表示"
 Search character limit: 検索クエリが {searchCharacterLimit} 文字の制限を超えています
 Feed:
-  Feed Last Updated: '{feedName} フィードの最終更新日時： {date}'
-  Refresh Feed: '{subscriptionName} の更新'
-Channel Hidden: '{channel} をチャンネルフィルターに追加しました'
-Channel Unhidden: '{channel} をチャンネルフィルターから削除しました'
+  Feed Last Updated: "{feedName} フィードの最終更新日時： {date}"
+  Refresh Feed: "{subscriptionName} の更新"
+Channel Hidden: "{channel} をチャンネルフィルターに追加しました"
+Channel Unhidden: "{channel} をチャンネルフィルターから削除しました"
 Tag already exists: '"{tagName}" のタグはすでに存在します'
 Search Listing:
   Label:
@@ -1047,8 +1050,8 @@ Age Restricted:
   This video is age restricted: この動画には年齢制限があります
   This channel is age restricted: このチャンネルには年齢制限があります
 Trimmed input must be at least N characters long: トリミングされた入力は少なくとも1文字以上でなければなりません | トリミングされた入力は少なくとも {length} 文字以上でなければなりません
-Display Label: '{label}：{value}'
-KeyboardShortcutTemplate: '{label} （{shortcut}）'
+Display Label: "{label}：{value}"
+KeyboardShortcutTemplate: "{label} （{shortcut}）"
 shortcutJoinOperator: +
 Keys:
   alt: Alt
@@ -1061,9 +1064,9 @@ Keys:
   plus: +
   enter: Enter
 Right-click or hold to see history: 右クリックまたは長押しで 履歴 を表示
-Autoplay Interruption Timer: '{autoplayInterruptionIntervalHours} 時間の無操作状態が続いたため、自動再生をキャンセルしました'
+Autoplay Interruption Timer: "{autoplayInterruptionIntervalHours} 時間の無操作状態が続いたため、自動再生をキャンセルしました"
 Description:
-  Expand Description: '...もっと見る'
+  Expand Description: "...もっと見る"
   Collapse Description: 表示を減らす
 KeyboardShortcutPrompt:
   Navigate to Settings: 設定ページに移動する
@@ -1095,11 +1098,11 @@ KeyboardShortcutPrompt:
   Keyboard Shortcuts: キーボード ショートカット
   Sections:
     Video:
-      Playback: '動画: 再生'
-      General: '動画: 一般'
+      Playback: "動画: 再生"
+      General: "動画: 一般"
     App:
-      Situational: 'アプリ: 状況対応'
-      General: 'アプリ: 一般'
+      Situational: "アプリ: 状況対応"
+      General: "アプリ: 一般"
   Show Keyboard Shortcuts: キーボード ショートカットを表示する
   Picture in Picture: 子画面モードの切り替え
   Large Rewind: 10秒巻き戻し / 現在の動画再生速度に基づいて動画を巻き戻す

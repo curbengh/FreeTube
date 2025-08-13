@@ -1,40 +1,40 @@
 # Put the name of your locale in the same language
-Locale Name: 'Norsk bokmål'
+Locale Name: "Norsk bokmål"
 
 # Webkit Menu Bar
-File: 'Fil'
-Quit: 'Avslutt'
-Edit: 'Rediger'
-Undo: 'Angre'
-Redo: 'Gjenta'
-Cut: 'Klipp ut'
-Copy: 'Kopier'
-Paste: 'Lim inn'
-Delete: 'Slett'
-Select all: 'Velg alt'
-Reload: 'Last inn på nytt'
-Force Reload: 'Tving gjeninnlasting'
-Toggle Developer Tools: 'Utviklerverktøy'
-Actual size: 'Faktisk størrelse'
-Zoom in: 'Zoom inn'
-Zoom out: 'Zoom ut'
-Toggle fullscreen: 'Fullskjermsvisning'
-Window: 'Vindu'
-Minimize: 'Minimer'
-Close: 'Lukk'
-Back: 'Tilbake'
-Forward: 'Framover'
+File: "Fil"
+Quit: "Avslutt"
+Edit: "Rediger"
+Undo: "Angre"
+Redo: "Gjenta"
+Cut: "Klipp ut"
+Copy: "Kopier"
+Paste: "Lim inn"
+Delete: "Slett"
+Select all: "Velg alt"
+Reload: "Last inn på nytt"
+Force Reload: "Tving gjeninnlasting"
+Toggle Developer Tools: "Utviklerverktøy"
+Actual size: "Faktisk størrelse"
+Zoom in: "Zoom inn"
+Zoom out: "Zoom ut"
+Toggle fullscreen: "Fullskjermsvisning"
+Window: "Vindu"
+Minimize: "Minimer"
+Close: "Lukk"
+Back: "Tilbake"
+Forward: "Framover"
 
 # Global
 # Anything shared among components / views should be put here
 Global:
-  Videos: 'Videoer'
+  Videos: "Videoer"
   Shorts: Shorts-videoer
   Live: Direktesendinger
   Posts: Innlegg
   Sort By: Sorter etter
 
-# Search Bar
+  # Search Bar
   Counts:
     Subscriber Count: 1 abonnent | {count} abonnenter
     Watching Count: 1 seer | {count} seere
@@ -43,41 +43,42 @@ Global:
     Video Count: 1 video | {count} videoer
     View Count: 1 visning | {count} visninger
     Like Count: 1 liker | {count} liker
-Search / Go to URL: 'Søk / gå til nettadresse'
+Search / Go to URL:
+  "Søk / gå til nettadresse"
   # In Filter Button
 Search Filters:
-  Search Filters: 'Søkefiltre'
+  Search Filters: "Søkefiltre"
   Sort By:
-    Most Relevant: 'Mest relevant'
-    Rating: 'Vurdering'
-    Upload Date: 'Opplastingsdato'
-    View Count: 'Visninger'
+    Most Relevant: "Mest relevant"
+    Rating: "Vurdering"
+    Upload Date: "Opplastingsdato"
+    View Count: "Visninger"
   Time:
-    Time: 'Tid'
-    Any Time: 'Når som helst'
-    Last Hour: 'Den siste timen'
-    Today: 'I dag'
-    This Week: 'Denne uken'
-    This Month: 'Denne måneden'
-    This Year: 'Dette året'
+    Time: "Tid"
+    Any Time: "Når som helst"
+    Last Hour: "Den siste timen"
+    Today: "I dag"
+    This Week: "Denne uken"
+    This Month: "Denne måneden"
+    This Year: "Dette året"
   Type:
-    Type: 'Type'
-    All Types: 'Alle typer'
-    Videos: 'Videoer'
-    Channels: 'Kanaler'
+    Type: "Type"
+    All Types: "Alle typer"
+    Videos: "Videoer"
+    Channels: "Kanaler"
     #& Playlists
     Movies: Filmer
   Duration:
-    Duration: 'Varighet'
-    All Durations: 'Alle varigheter'
-    Short (< 4 minutes): 'Kort (< 4 minutter)'
-    Long (> 20 minutes): 'Lang (> 20 minutter)'
-  # On Search Page
+    Duration: "Varighet"
+    All Durations: "Alle varigheter"
+    Short (< 4 minutes): "Kort (< 4 minutter)"
+    Long (> 20 minutes): "Lang (> 20 minutter)"
+    # On Search Page
     Medium (4 - 20 minutes): Middels (4–20 minutter)
-  Search Results: 'Søkeresultater'
-  Fetching results. Please wait: 'Henter resultater. Vennligst vent'
-  Fetch more results: 'Hent flere resultater'
-# Sidebar
+  Search Results: "Søkeresultater"
+  Fetching results. Please wait: "Henter resultater. Vennligst vent"
+  Fetch more results: "Hent flere resultater"
+  # Sidebar
   There are no more results for this search: Søket ga ingen flere resultater
   Features:
     HD: HD
@@ -93,9 +94,9 @@ Search Filters:
     360 Video: 360 Video
   Clear Filters: Tilbakestill filtere
 Subscriptions:
-    # On Subscriptions Page
-  Subscriptions: 'Abonnementer'
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': 'Du har ikke lagt til noen abonnementer i listen din. Hvis du vil importere abonnementene dine, kan du gå til «Datainnstillinger» og velge «Importer abonnementer», eller så kan du søke etter en kanal og abonnere på dem.'
+  # On Subscriptions Page
+  Subscriptions: "Abonnementer"
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.": "Du har ikke lagt til noen abonnementer i listen din. Hvis du vil importere abonnementene dine, kan du gå til «Datainnstillinger» og velge «Importer abonnementer», eller så kan du søke etter en kanal og abonnere på dem."
   Load More Videos: Last inn flere videoer
   This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: Denne profilen har mange abonnementer. Tvinger bruk av RSS for å unngå adgangsbegrensning
   Error Channels: Kanaler med feil
@@ -106,16 +107,16 @@ Subscriptions:
   Empty Posts: Kanalene du abonnerer på, har ikke noen innlegg for øyeblikket.
   Load More Posts: Last inn flere poster
 Trending:
-  Trending: 'På vei opp'
+  Trending: "På vei opp"
   Trending Tabs: På vei opp-faner
   Movies: Filmer
   Gaming: Videospill
   Music: Musikk
   Default: Standard
-Most Popular: 'Mest populære'
-Playlists: 'Spillelister'
+Most Popular: "Mest populære"
+Playlists: "Spillelister"
 User Playlists:
-  Your Playlists: 'Dine spillelister'
+  Your Playlists: "Dine spillelister"
   Empty Search Message: Ingen videoer i denne spillelisten samsvarer med søket ditt
   Search bar placeholder: Søk etter spillelister
   SinglePlaylistView:
@@ -144,13 +145,13 @@ User Playlists:
     Allow Adding Duplicate Video(s): Tillat å legge til dupliserte videoer
     Search in Playlists: Søk i spillelister
     Save: Lagre
-    N playlists selected: '{playlistCount} valgt'
-    "{videoCount}/{totalVideoCount} Videos Will Be Added": '{videoCount}/{totalVideoCount} videoer vil bli lagt til'
+    N playlists selected: "{playlistCount} valgt"
+    "{videoCount}/{totalVideoCount} Videos Will Be Added": "{videoCount}/{totalVideoCount} videoer vil bli lagt til"
     Toast:
       You haven't selected any playlist yet.: Du har ikke valgt noen spillelister enda.
       "{videoCount} video(s) added to 1 playlist": 1 video lagt til 1 spilleliste | {videoCount} videoer lagt til 1 spilleliste
       "{videoCount} video(s) added to {playlistCount} playlists": 1 video lagt til {playlistCount} spillelister | {videoCount} videoer lagt til  {playlistCount} spillelister
-    "{videoCount}/{totalVideoCount} Videos Already Added": '{videoCount}/{totalVideoCount} videoer allerede lagt til'
+    "{videoCount}/{totalVideoCount} Videos Already Added": "{videoCount}/{totalVideoCount} videoer allerede lagt til"
     Added {count} Times: Allerede lagt til | Lagt til {count} ganger
     Select a playlist to add your N videos to: Velg en spilleliste å legge videoen til | Velg en spilleliste å legge dine {videoCount} videoer til
   Cancel: Avbryt
@@ -196,12 +197,12 @@ User Playlists:
   Cannot delete the quick bookmark target playlist.: Kan ikke slette spillelisten til hurtigbokmerket.
   Enable Quick Bookmark With This Playlist: Slå på hurtigbokmerket med denne spillelisten
   Quick Bookmark Enabled: Hurtigbokmerket aktivert
-  TotalTimePlaylist: 'Total tid: {duration}'
+  TotalTimePlaylist: "Total tid: {duration}"
 History:
   # On History Page
-  History: 'Historikk'
-  Watch History: 'Visningshistorikk'
-  Your history list is currently empty.: 'Din historikk er for øyeblikket tom.'
+  History: "Historikk"
+  Watch History: "Visningshistorikk"
+  Your history list is currently empty.: "Din historikk er for øyeblikket tom."
   Empty Search Message: Ingen videoer i historikken din samsvarer med søket ditt
   Search bar placeholder: Søk i historikken
   Case Sensitive Search: Søket skiller mellom store og små bokstaver
@@ -209,31 +210,32 @@ History:
   DateNewestHistory: Seneste sett først
 Settings:
   # On Settings Page
-  Settings: 'Innstillinger'
+  Settings: "Innstillinger"
   General Settings:
-    General Settings: 'Generelle'
-    Fallback to Non-Preferred Backend on Failure: 'Tilbakefall til alternativ bakende ved feil'
-    Enable Search Suggestions: 'Slå på søkeforslag'
-    Default Landing Page: 'Standard landingsside'
-    Locale Preference: 'Språkinnstillinger'
+    General Settings: "Generelle"
+    Fallback to Non-Preferred Backend on Failure: "Tilbakefall til alternativ bakende ved feil"
+    Enable Search Suggestions: "Slå på søkeforslag"
+    Default Landing Page: "Standard landingsside"
+    Locale Preference: "Språkinnstillinger"
     Preferred API Backend:
-      Preferred API Backend: 'Foretrukket API-bakende'
-      Local API: 'Lokalt API'
-      Invidious API: 'Invidious-API'
+      Preferred API Backend: "Foretrukket API-bakende"
+      Local API: "Lokalt API"
+      Invidious API: "Invidious-API"
     Video View Type:
-      Video View Type: 'Videovisningstype'
-      Grid: 'Rutenett'
-      List: 'Liste'
+      Video View Type: "Videovisningstype"
+      Grid: "Rutenett"
+      List: "Liste"
     Thumbnail Preference:
-      Thumbnail Preference: 'Innstillinger for miniatyrbilder'
-      Default: 'Standard'
-      Beginning: 'Begynnelsen'
-      Middle: 'Midten'
-      End: 'Slutten'
+      Thumbnail Preference: "Innstillinger for miniatyrbilder"
+      Default: "Standard"
+      Beginning: "Begynnelsen"
+      Middle: "Midten"
+      End: "Slutten"
       Hidden: Skjult
       Blur: Uskarpt
-    Region for Trending: 'Region for «På vei opp»'
-        #! List countries
+    Region for Trending:
+      "Region for «På vei opp»"
+      #! List countries
     Check for Updates: Se etter oppdateringer
     View all Invidious instance information: Vis informasjon om alle Invidious-instanser
     Check for Latest Blog Posts: Se etter nye blogginnlegg
@@ -254,14 +256,14 @@ Settings:
       Tooltip: Last inn flere sider og kommentarer automatisk.
     Open Deep Links In New Window: Åpne linker gitt til FreeTube i et nytt vindu
   Theme Settings:
-    Theme Settings: 'Tema'
-    Match Top Bar with Main Color: 'Tilpass topplinjen slik at den har samme farge som hovedfargen'
+    Theme Settings: "Tema"
+    Match Top Bar with Main Color: "Tilpass topplinjen slik at den har samme farge som hovedfargen"
     Base Theme:
-      Base Theme: 'Hovedtema'
-      Black: 'Svart'
-      Dark: 'Mørk'
-      Light: 'Lys'
-      Dracula: 'Dracula'
+      Base Theme: "Hovedtema"
+      Black: "Svart"
+      Dark: "Mørk"
+      Light: "Lys"
+      Dracula: "Dracula"
       System Default: Systemstandard
       Catppuccin Mocha: Catppuccin-mokka
       Pastel Pink: Pastellrosa
@@ -279,30 +281,30 @@ Settings:
       Everforest Light Medium: Everforest medium og lys
       Everforest Light Low: Everforest lav og lys
     Main Color Theme:
-      Main Color Theme: 'Hovedfarge'
-      Red: 'Rød'
-      Pink: 'Rosa'
-      Purple: 'Lilla'
-      Deep Purple: 'Mørkelilla'
-      Indigo: 'Indigo'
-      Blue: 'Blå'
-      Light Blue: 'Lyseblå'
-      Cyan: 'Cyanblå'
-      Teal: 'Blågrønn'
-      Green: 'Grønn'
-      Light Green: 'Lysegrønn'
-      Lime: 'Lime'
-      Yellow: 'Gul'
-      Amber: 'Ravgul'
-      Orange: 'Oransje'
-      Deep Orange: 'Dyp oransje'
-      Dracula Cyan: 'Dracula Cyanblå'
-      Dracula Green: 'Dracula Grønn'
-      Dracula Orange: 'Dracula Oransje'
-      Dracula Pink: 'Dracula Rosa'
-      Dracula Purple: 'Dracula Lilla'
-      Dracula Red: 'Dracula Rød'
-      Dracula Yellow: 'Dracula Gul'
+      Main Color Theme: "Hovedfarge"
+      Red: "Rød"
+      Pink: "Rosa"
+      Purple: "Lilla"
+      Deep Purple: "Mørkelilla"
+      Indigo: "Indigo"
+      Blue: "Blå"
+      Light Blue: "Lyseblå"
+      Cyan: "Cyanblå"
+      Teal: "Blågrønn"
+      Green: "Grønn"
+      Light Green: "Lysegrønn"
+      Lime: "Lime"
+      Yellow: "Gul"
+      Amber: "Ravgul"
+      Orange: "Oransje"
+      Deep Orange: "Dyp oransje"
+      Dracula Cyan: "Dracula Cyanblå"
+      Dracula Green: "Dracula Grønn"
+      Dracula Orange: "Dracula Oransje"
+      Dracula Pink: "Dracula Rosa"
+      Dracula Purple: "Dracula Lilla"
+      Dracula Red: "Dracula Rød"
+      Dracula Yellow: "Dracula Gul"
       Catppuccin Mocha Flamingo: Catppuccin-mokka-flamingo
       Catppuccin Mocha Pink: Catppuccin-mokka-rosa
       Catppuccin Mocha Mauve: Catppuccin-mokka-blålilla
@@ -363,40 +365,41 @@ Settings:
       Everforest Light Aqua: Everforest-lysaqua
       Everforest Light Blue: Everforest-lyseblå
       Everforest Light Purple: Everforest-lyselilla
-    Secondary Color Theme: 'Sekundærfarge'
-        #* Main Color Theme
+    Secondary Color Theme:
+      "Sekundærfarge"
+      #* Main Color Theme
     UI Scale: Grensesnittskalering
     Disable Smooth Scrolling: Slå av jevn skrolling
     Expand Side Bar by Default: Utvidet sidefelt som standard
     Hide Side Bar Labels: Skjul etiketter i sidefeiltet
     Hide FreeTube Header Logo: Skjul FreeTubes tittel og logo
   Player Settings:
-    Player Settings: 'Videoavspiller'
-    Play Next Video: 'Spill av neste anbefalte video automatisk'
-    Turn on Subtitles by Default: 'Skru på undertekster som standard'
-    Autoplay Videos: 'Start videoer automatisk'
-    Proxy Videos Through Invidious: 'Hent videoer gjennom Invidious-proxy'
-    Autoplay Playlists: 'Spill av videoer i spillelister automatisk'
-    Enable Theatre Mode by Default: 'Kinomodus som forvalg'
-    Default Volume: 'Standardvolum'
-    Default Playback Rate: 'Standard avspillingshastighet'
+    Player Settings: "Videoavspiller"
+    Play Next Video: "Spill av neste anbefalte video automatisk"
+    Turn on Subtitles by Default: "Skru på undertekster som standard"
+    Autoplay Videos: "Start videoer automatisk"
+    Proxy Videos Through Invidious: "Hent videoer gjennom Invidious-proxy"
+    Autoplay Playlists: "Spill av videoer i spillelister automatisk"
+    Enable Theatre Mode by Default: "Kinomodus som forvalg"
+    Default Volume: "Standardvolum"
+    Default Playback Rate: "Standard avspillingshastighet"
     Default Video Format:
-      Default Video Format: 'Standard videoformat'
-      Dash Formats: 'DASH-formater'
-      Legacy Formats: 'Gamle formater'
-      Audio Formats: 'Lydformater'
+      Default Video Format: "Standard videoformat"
+      Dash Formats: "DASH-formater"
+      Legacy Formats: "Gamle formater"
+      Audio Formats: "Lydformater"
     Default Quality:
-      Default Quality: 'Standardkvalitet'
-      Auto: 'Automatisk'
-      144p: '144p'
-      240p: '240p'
-      360p: '360p'
-      480p: '480p'
-      720p: '720p'
-      1080p: '1080p'
-      1440p: '1440p'
-      4k: '4k'
-      8k: '8k'
+      Default Quality: "Standardkvalitet"
+      Auto: "Automatisk"
+      144p: "144p"
+      240p: "240p"
+      360p: "360p"
+      480p: "480p"
+      720p: "720p"
+      1080p: "1080p"
+      1440p: "1440p"
+      4k: "4k"
+      8k: "8k"
     Next Video Interval: Nedtelling mellom videoer
     Scroll Volume Over Video Player: Rullelydstyrkejustering i videospilleren
     Display Play Button In Video Player: Vis avspillingsknappen i videoavspilleren
@@ -426,15 +429,15 @@ Settings:
       External Player: Ekstern avspiller ({externalPlayerName})
     Autoplay Interruption Timer: Automatisk avspilling avbruddstidtaker
   Privacy Settings:
-    Privacy Settings: 'Personvern'
-    Remember History: 'Husk visningshistorikk'
-    Save Watched Progress: 'Husk avspillingsposisjon'
-    Clear Search Cache: 'Tøm hurtiglager for søk'
-    Are you sure you want to clear out your search cache?: 'Er du sikker på at du vil tømme hurtiglageret for søk?'
-    Search cache has been cleared: 'Hurtiglageret for søk har blitt tømt'
-    Remove Watch History: 'Fjern visningshistorikk'
-    Are you sure you want to remove your entire watch history?: 'Er du sikker på at du vil tømme hele visningshistorikken din?'
-    Watch history has been cleared: 'VIsningshistorikk har blitt tømt'
+    Privacy Settings: "Personvern"
+    Remember History: "Husk visningshistorikk"
+    Save Watched Progress: "Husk avspillingsposisjon"
+    Clear Search Cache: "Tøm hurtiglager for søk"
+    Are you sure you want to clear out your search cache?: "Er du sikker på at du vil tømme hurtiglageret for søk?"
+    Search cache has been cleared: "Hurtiglageret for søk har blitt tømt"
+    Remove Watch History: "Fjern visningshistorikk"
+    Are you sure you want to remove your entire watch history?: "Er du sikker på at du vil tømme hele visningshistorikken din?"
+    Watch history has been cleared: "VIsningshistorikk har blitt tømt"
     Remove All Subscriptions / Profiles: Fjern alle abonnementer/profiler
     Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.: Er du sikker på at du vil fjerne alle abonnementer og profiler? Dette kan ikke bli omgjort.
     Save Watched Videos With Last Viewed Playlist: Lagre sette videoer med sist sette spilleliste
@@ -452,12 +455,12 @@ Settings:
     Are you sure you want to clear out your search history and cache?: Er du sikker på at du vil tømme søkshistorikken og mellomlageret?
     Search history and cache have been cleared: Søkshistorikken og mellomlageret har blitt tømt
   Subscription Settings:
-    Subscription Settings: 'Abonnementer'
+    Subscription Settings: "Abonnementer"
     Fetch Feeds from RSS: Hent informasjonskanaler via RSS
     Fetch Automatically: Hent informasjonskanaler automatisk
 
     Confirm Before Unsubscribing: Bekreft avslutning av abonnement
-    'Limit the number of videos displayed for each channel': Begrens antallet videoer vist for hver kanal
+    "Limit the number of videos displayed for each channel": Begrens antallet videoer vist for hver kanal
     To: Til
   Data Settings:
     How do I import my subscriptions?: Hvordan importerer jeg abonnementene mine?
@@ -528,7 +531,7 @@ Settings:
     Hide Channels Placeholder: Kanal-ID
     Hide Channels: Skjul videoer fra kanaler
     Hide Sharing Actions: Skjul delingshandlinger
-    Hide Videos on Watch: 'Skjul sette videoer'
+    Hide Videos on Watch: "Skjul sette videoer"
     Hide Upcoming Premieres: Skjul kommende premièrer
     Hide Video Description: Skjul videobeskrivelse
     Display Titles Without Excessive Capitalisation: Vis titler uten overdreven bruk av store bokstaver
@@ -561,7 +564,7 @@ Settings:
   The app needs to restart for changes to take effect. Restart and apply change?: Start programmet på nytt for å ta i bruk endringene?
   SponsorBlock Settings:
     Notify when sponsor segment is skipped: Gi beskjed når sponsordelen blir hoppet over
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': SponsorBlock-API-nettadresse (standard er https://sponsor.ajay.app)
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)": SponsorBlock-API-nettadresse (standard er https://sponsor.ajay.app)
     Enable SponsorBlock: Skru på SponsorBlock
     SponsorBlock Settings: SponsorBlock
     Skip Options:
@@ -573,7 +576,7 @@ Settings:
     Category Color: Kategorifarge
     UseDeArrowTitles: Bruk DeArrow-videotitler
     UseDeArrowThumbnails: Bruk DeArrow for miniatyrbilder
-    'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': DeArrow miniatyrbildegenerator API-adresse (standard er https://dearrow-thumb.ajay.app)
+    "DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)": DeArrow miniatyrbildegenerator API-adresse (standard er https://dearrow-thumb.ajay.app)
   External Player Settings:
     Custom External Player Arguments: Egendefinerte argumenter for ekstern avspiller
     Custom External Player Executable: Egendefinert kjørbar fil for ekstern avspiller
@@ -613,7 +616,7 @@ Settings:
   Sort Settings Sections (A-Z): Sorter innstillingsseksjonene (A-Å)
 About:
   #On About page
-  About: 'Om'
+  About: "Om"
   #& About
 
   FAQ: OSS
@@ -642,28 +645,28 @@ About:
   Licensed under the: Lisensiert under
   AGPLv3: AGPLv3
 Channel:
-  Subscribe: 'Abonner'
-  Unsubscribe: 'Opphev abonnement'
-  Search Channel: 'Søk i kanal'
-  Your search results have returned 0 results: 'Søktet ditt ga 0 resultater'
+  Subscribe: "Abonner"
+  Unsubscribe: "Opphev abonnement"
+  Search Channel: "Søk i kanal"
+  Your search results have returned 0 results: "Søktet ditt ga 0 resultater"
   Videos:
-    Videos: 'Videoer'
-    This channel does not currently have any videos: 'Kanalen har ingen videoer enda'
+    Videos: "Videoer"
+    This channel does not currently have any videos: "Kanalen har ingen videoer enda"
     Sort Types:
-      Newest: 'Nyeste'
-      Oldest: 'Eldste'
-      Most Popular: 'Mest populære'
+      Newest: "Nyeste"
+      Oldest: "Eldste"
+      Most Popular: "Mest populære"
   Playlists:
-    Playlists: 'Spillelister'
-    This channel does not currently have any playlists: 'Kanalen har ingen spillelister'
+    Playlists: "Spillelister"
+    This channel does not currently have any playlists: "Kanalen har ingen spillelister"
     Sort Types:
-      Last Video Added: 'Siste video lagt til'
-      Newest: 'Nyeste'
-      Oldest: 'Eldste'
+      Last Video Added: "Siste video lagt til"
+      Newest: "Nyeste"
+      Oldest: "Eldste"
   About:
-    About: 'Om'
-    Channel Description: 'Kanalbeskrivelse'
-    Featured Channels: 'Framhevede kanaler'
+    About: "Om"
+    Channel Description: "Kanalbeskrivelse"
+    Featured Channels: "Framhevede kanaler"
     Tags:
       Tags: Etiketter
       Search for: Søk etter «{tag}»
@@ -680,7 +683,7 @@ Channel:
   Posts:
     This channel currently does not have any posts: Denne kanalen har ingen oppføringer
     Hide Answers: Skjul svar
-    votes: '{votes} stemmer'
+    votes: "{votes} stemmer"
     View Full Post: Se hele innlegget
     Video hidden by FreeTube: Video skjult av FreeTube
     Viewing Posts Only Supported By Invidious: Innlegg kan bare vises gjennom Invidious. Gå til kanalens fellesskapside for å se innholdet der uten Invidious.
@@ -703,30 +706,30 @@ Channel:
     Courses: Kurs
     This channel does not currently have any courses: Denne kanalen har ingen kurs
 Video:
-  Mark As Watched: 'Marker som sett'
-  Remove From History: 'Fjern fra historikk'
-  Video has been marked as watched: 'Videoen har blitt markert som sett'
-  Video has been removed from your history: 'Videoen har blitt fjernet fra historikken din'
-  Open in YouTube: 'Åpne i YouTube'
-  Copy YouTube Link: 'Kopier YouTube-lenke'
-  Open YouTube Embedded Player: 'Åpne innebygd YouTube-avspiller'
-  Copy YouTube Embedded Player Link: 'Kopier lenke til innebygd YouTube-avspiller'
-  Open in Invidious: 'Åpne i Invidious'
-  Copy Invidious Link: 'Kopier Invidious-lenke'
-  Views: 'Visninger'
-  Watched: 'Sett'
+  Mark As Watched: "Marker som sett"
+  Remove From History: "Fjern fra historikk"
+  Video has been marked as watched: "Videoen har blitt markert som sett"
+  Video has been removed from your history: "Videoen har blitt fjernet fra historikken din"
+  Open in YouTube: "Åpne i YouTube"
+  Copy YouTube Link: "Kopier YouTube-lenke"
+  Open YouTube Embedded Player: "Åpne innebygd YouTube-avspiller"
+  Copy YouTube Embedded Player Link: "Kopier lenke til innebygd YouTube-avspiller"
+  Open in Invidious: "Åpne i Invidious"
+  Copy Invidious Link: "Kopier Invidious-lenke"
+  Views: "Visninger"
+  Watched: "Sett"
   # As in a Live Video
-  Live: 'Direkte'
-  Live Now: 'Direkte'
-  Live Chat: 'Direktechat'
-  Enable Live Chat: 'Slå på direktechat'
-  Live Chat is currently not supported in this build.: 'Direktechat støttes ikke i denne versjonen.'
-  Live chat is enabled. Chat messages will appear here once sent.: 'Direktechat er påslått.  Meldinger vil vises her når de er sendt.'
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': 'Direktechat støttes for tiden ikke med Invidious-API-et. Direkte tilkobling til YouTube kreves.'
+  Live: "Direkte"
+  Live Now: "Direkte"
+  Live Chat: "Direktechat"
+  Enable Live Chat: "Slå på direktechat"
+  Live Chat is currently not supported in this build.: "Direktechat støttes ikke i denne versjonen."
+  Live chat is enabled. Chat messages will appear here once sent.: "Direktechat er påslått.  Meldinger vil vises her når de er sendt."
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.": "Direktechat støttes for tiden ikke med Invidious-API-et. Direkte tilkobling til YouTube kreves."
   Published:
     In less than a minute: Om mindre enn ett minutt
-  Published on: 'Publisert'
-#& Videos
+  Published on: "Publisert"
+  #& Videos
   audio only: bare lyd
   video only: bare video
   Download Video: Last ned video
@@ -755,6 +758,7 @@ Video:
     self-promotion: Egenpromotering
     recap: Oppsummering
     filler: Fyllstoff
+    hook: Hook
   External Player:
     Unsupported Actions:
       shuffling playlists: spiller av spillelister i tilfeldig rekkefølge
@@ -764,7 +768,7 @@ Video:
       starting video at offset: starter video ved forskyvning
       looping playlists: gjentakelse av spillelister
       reversing playlists: spiller av spilleliste baklengs
-    UnsupportedActionTemplate: '{externalPlayer} støtter ikke: {action}'
+    UnsupportedActionTemplate: "{externalPlayer} støtter ikke: {action}"
     OpeningTemplate: Åpner {videoOrPlaylist} i {externalPlayer} …
     playlist: spilleliste
     video: video
@@ -773,24 +777,24 @@ Video:
   Scroll to Bottom: Rull til bunnen
   Premieres: Première
   Upcoming: Kommende
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': Direktechat er ikke tilgjengelig for denne strømmen. Opplasteren kan ha skrudd det av.
-#& Playlists
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.": Direktechat er ikke tilgjengelig for denne strømmen. Opplasteren kan ha skrudd det av.
+  #& Playlists
   Player:
     Take Screenshot: Ta et skjermbilde
     Stats:
-      Video ID: 'Video-ID: {videoId}'
-      Media Formats: 'Medieformater: {formats}'
-      Buffered: 'Bufret: {bufferedPercentage}%'
-      Volume: 'Lydstyrke: {volumePercentage}%'
-      Resolution: 'Oppløsning: {width}x{height}@{frameRate}'
+      Video ID: "Video-ID: {videoId}"
+      Media Formats: "Medieformater: {formats}"
+      Buffered: "Bufret: {bufferedPercentage}%"
+      Volume: "Lydstyrke: {volumePercentage}%"
+      Resolution: "Oppløsning: {width}x{height}@{frameRate}"
       Stats: Statistikk
-      CodecAudio: 'Kodek: {audioCodec} ({audioItag})'
-      CodecsVideoAudio: 'Kodeker: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})'
-      Player Dimensions: 'Avspillerdimensjoner: {width}x{height}'
-      CodecsVideoAudioNoItags: 'Kodeker: {videoCodec} / {audioCodec}'
-      Bandwidth: 'Båndbredde: {bandwidth} kbps'
-      Dropped Frames / Total Frames: 'Tapte bilder: {droppedFrames} / Totale antall bilder: {totalFrames}'
-      Bitrate: 'Bitrate: {bitrate} kbps'
+      CodecAudio: "Kodek: {audioCodec} ({audioItag})"
+      CodecsVideoAudio: "Kodeker: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})"
+      Player Dimensions: "Avspillerdimensjoner: {width}x{height}"
+      CodecsVideoAudioNoItags: "Kodeker: {videoCodec} / {audioCodec}"
+      Bandwidth: "Båndbredde: {bandwidth} kbps"
+      Dropped Frames / Total Frames: "Tapte bilder: {droppedFrames} / Totale antall bilder: {totalFrames}"
+      Bitrate: "Bitrate: {bitrate} kbps"
     Audio Tracks: Lydspor
     Show Stats: Vis statistikk
     Theatre Mode: Teatermodus
@@ -819,12 +823,12 @@ Video:
     Show Original Details: Vis originaldetaljer
 Playlist:
   #& About
-  View Full Playlist: 'Vis full spilleliste'
-  Last Updated On: 'Sist oppdatert'
+  View Full Playlist: "Vis full spilleliste"
+  Last Updated On: "Sist oppdatert"
 
-# On Video Watch Page
-#* Published
-#& Views
+  # On Video Watch Page
+  #* Published
+  #& Views
   Playlist: Spilleliste
   Sort By:
     PublishedNewest: Siste publisert først
@@ -839,42 +843,42 @@ Playlist:
     Custom: Tilpasset
     VideoDurationAscending: Varighet (Korteste først)
 Change Format:
-  Change Media Formats: 'Endre videoformater'
-  Use Dash Formats: 'Bruk DASH-formater'
-  Use Legacy Formats: 'Bruk foreldede formater'
-  Use Audio Formats: 'Bruk lydformater'
+  Change Media Formats: "Endre videoformater"
+  Use Dash Formats: "Bruk DASH-formater"
+  Use Legacy Formats: "Bruk foreldede formater"
+  Use Audio Formats: "Bruk lydformater"
   Audio formats are not available for this video: Lydformater er ikke tilgjengelig for denne videoen
   Dash formats are not available for this video: DASH-formater er ikke tilgjengelig for denne videoen
   Legacy formats are not available for this video: Eldre formater er ikke tilgjengelig for denne videoen
 Share:
-  Share Video: 'Del video'
-  Share Playlist: 'Del spilleliste'
-  Copy Link: 'Kopier lenke'
-  Open Link: 'Åpne lenke'
-  Copy Embed: 'Kopier innebyggingslenke'
-  Open Embed: 'Åpne innebyggingslenke'
+  Share Video: "Del video"
+  Share Playlist: "Del spilleliste"
+  Copy Link: "Kopier lenke"
+  Open Link: "Åpne lenke"
+  Copy Embed: "Kopier innebyggingslenke"
+  Open Embed: "Åpne innebyggingslenke"
   # On Click
-  Invidious URL copied to clipboard: 'Invidious-nettadresse kopiert til utklippstavle'
-  Invidious Embed URL copied to clipboard: 'Innebyggingslenke til Invidious kopiert til utklippstavle'
-  YouTube URL copied to clipboard: 'YouTube-nettadresse kopiert til utklippstavle'
-  YouTube Embed URL copied to clipboard: 'Innebygd YouTube-nettadresse kopiert til utklippstavle'
+  Invidious URL copied to clipboard: "Invidious-nettadresse kopiert til utklippstavle"
+  Invidious Embed URL copied to clipboard: "Innebyggingslenke til Invidious kopiert til utklippstavle"
+  YouTube URL copied to clipboard: "YouTube-nettadresse kopiert til utklippstavle"
+  YouTube Embed URL copied to clipboard: "Innebygd YouTube-nettadresse kopiert til utklippstavle"
   YouTube Channel URL copied to clipboard: YouTube-kanalnettadresse kopiert til utklippstavle
   Include Timestamp: Inkluder tidsstempel
   Invidious Channel URL copied to clipboard: Invidious-kanalnettadresse kopiert til utklippstavle
   Share Channel: Del kanal
-Mini Player: 'Miniavspiller'
+Mini Player: "Miniavspiller"
 Comments:
-  Comments: 'Kommentarer'
-  Click to View Comments: 'Klikk her for å vise kommentarer'
-  Getting comment replies, please wait: 'Henter kommentarsvar...'
-  Hide Comments: 'Skjul kommentarer'
+  Comments: "Kommentarer"
+  Click to View Comments: "Klikk her for å vise kommentarer"
+  Getting comment replies, please wait: "Henter kommentarsvar..."
+  Hide Comments: "Skjul kommentarer"
   # Context: View 10 Replies, View 1 Reply
-  View: 'Vis'
-  Hide: 'Skjul'
-  Replies: 'Svar'
-  Reply: 'Svar'
-  There are no comments available for this video: 'Det er ingen kommentarer tilgjengelig på denne videoen'
-  Load More Comments: 'Last inn flere kommentarer'
+  View: "Vis"
+  Hide: "Skjul"
+  Replies: "Svar"
+  Reply: "Svar"
+  There are no comments available for this video: "Det er ingen kommentarer tilgjengelig på denne videoen"
+  Load More Comments: "Last inn flere kommentarer"
   Newest first: Nyeste først
   There are no more comments for this video: Ingen flere kommentarer på denne videoen
   Top comments: Toppkommentarer
@@ -887,29 +891,29 @@ Comments:
   Hearted: Hjertemerket
   Subscribed: Abonnert
   There are no comments available for this post: Det er ingen kommentarer tilgjengelig på denne posten
-Up Next: 'Neste'
+Up Next: "Neste"
 
 # Toast Messages
-Local API Error (Click to copy): 'Lokal API-feil (Klikk her for å kopiere)'
-Invidious API Error (Click to copy): 'Invidious-API-feil (Klikk her for å kopiere)'
-Falling back to Invidious API: 'Faller tilbake til Invidious-API-et'
-Falling back to Local API: 'Faller tilbake til det lokale API-et'
-Loop is now disabled: 'Gjenta er nå deaktivert'
-Loop is now enabled: 'Gjenta er nå aktivert'
-Shuffle is now disabled: 'Tilfeldig avspilling er nå deaktivert'
-Shuffle is now enabled: 'Tilfeldig avspilling er nå aktivert'
-Playing Next Video: 'Spiller av neste video'
-Playing Previous Video: 'Spiller av forrige video'
-Canceled next video autoplay: 'Avbryter automatisk avspilling av neste video'
-'The playlist has ended. Enable loop to continue playing': 'Spillelisten har nådd slutten. Klikk på «Gjenta» for å fortsette avspillingen'
+Local API Error (Click to copy): "Lokal API-feil (Klikk her for å kopiere)"
+Invidious API Error (Click to copy): "Invidious-API-feil (Klikk her for å kopiere)"
+Falling back to Invidious API: "Faller tilbake til Invidious-API-et"
+Falling back to Local API: "Faller tilbake til det lokale API-et"
+Loop is now disabled: "Gjenta er nå deaktivert"
+Loop is now enabled: "Gjenta er nå aktivert"
+Shuffle is now disabled: "Tilfeldig avspilling er nå deaktivert"
+Shuffle is now enabled: "Tilfeldig avspilling er nå aktivert"
+Playing Next Video: "Spiller av neste video"
+Playing Previous Video: "Spiller av forrige video"
+Canceled next video autoplay: "Avbryter automatisk avspilling av neste video"
+"The playlist has ended. Enable loop to continue playing": "Spillelisten har nådd slutten. Klikk på «Gjenta» for å fortsette avspillingen"
 
-Yes: 'Ja'
-No: 'Nei'
+Yes: "Ja"
+No: "Nei"
 Profile:
-  '{profile} is now the active profile': '{profile} er nå den aktive profilen'
+  "{profile} is now the active profile": "{profile} er nå den aktive profilen"
   Your default profile has been changed to your primary profile: Standardprofilen din har blitt endret til din hovedprofil
   Removed {profile} from your profiles: Fjernet {profile} fra dine profiler
-  Your default profile has been set to {profile}: 'Standardprofilen din har blitt satt som {profile}'
+  Your default profile has been set to {profile}: "Standardprofilen din har blitt satt som {profile}"
   Profile has been updated: Profilen har blitt oppdatert
   Profile has been created: Profilen har blitt opprettet
   Your profile name cannot be empty: Profilnavnet ditt kan ikke være tomt
@@ -921,7 +925,7 @@ Profile:
   Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: Er du sikker på at du vil fjerne de valgte kanalene?  Disse vil ikke bli slettet fra noen andre profiler.
   No channel(s) have been selected: Ingen kanal(er) har blitt valgt
   Select All: Velg alle
-  '{number} selected': '{number} valgt'
+  "{number} selected": "{number} valgt"
   Other Channels: Andre kanaler
   Color Picker: Fargevelger
   Profile Select: Velg profil
@@ -930,8 +934,7 @@ Profile:
   Create New Profile: Lag ny profil
   Profile Manager: Profilbehandler
   All Channels: Alle kanaler
-  ? This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.
-  : Dette er din hovedprofil.  Er du sikker på at du vil slette de valgte kanalene?  De samme kanalene vil bli slettet i enhver profil de finnes i.
+  This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.: Dette er din hovedprofil.  Er du sikker på at du vil slette de valgte kanalene?  De samme kanalene vil bli slettet i enhver profil de finnes i.
   Select None: Velg ingen
   Delete Selected: Slett valgte
   Add Selected To Profile: Legg de valgte kanalene til profilen
@@ -1006,8 +1009,8 @@ Channels:
   Unsubscribe Prompt: Er du sikker på at du ikke lenger vil abonnere på «{channelName}»?
 Chapters:
   Chapters: Kapitler
-  'Chapters list visible, current chapter: {chapterName}': 'Kapittelliste synlig. Nåværende kapittel: {chapterName}'
-  'Chapters list hidden, current chapter: {chapterName}': 'Kapittelliste skjult. Nåværende kapittel: {chapterName}'
+  "Chapters list visible, current chapter: {chapterName}": "Kapittelliste synlig. Nåværende kapittel: {chapterName}"
+  "Chapters list hidden, current chapter: {chapterName}": "Kapittelliste skjult. Nåværende kapittel: {chapterName}"
   Key Moments: Høydepunkter
 Screenshot Success: Lagret skjermbilde
 Screenshot Error: Skjermavbildning mislyktes. {error}
@@ -1037,7 +1040,7 @@ Search Listing:
     3D: 3D
 Feed:
   Refresh Feed: Oppdater {subscriptionName}
-  Feed Last Updated: '{feedName} sist oppdatert: {date}'
+  Feed Last Updated: "{feedName} sist oppdatert: {date}"
 Yes, Delete: Ja, slett
 Keys:
   alt: Alt
@@ -1051,10 +1054,10 @@ Keys:
   shift: Skift
 Right-click or hold to see history: Høyreklikk eller hold musepekeren over for å se historikk
 Close Banner: Lukk banner
-KeyboardShortcutTemplate: '{label} ({shortcut})'
+KeyboardShortcutTemplate: "{label} ({shortcut})"
 shortcutJoinOperator: +
 Yes, Open Link: Ja, åpne lenke
-Display Label: '{label}: {value}'
+Display Label: "{label}: {value}"
 Go to page: Gå til {page}
 Search character limit: Søket ditt har for mange tegn. Grensen er på {searchCharacterLimit} tegn
 KeyboardShortcutPrompt:
@@ -1067,7 +1070,7 @@ KeyboardShortcutPrompt:
       General: Video: Generelt
       Playback: Video: Avspilling
     App:
-      Situational: 'App: Situasjonsmessig'
+      Situational: "App: Situasjonsmessig"
       General: App: Generelt
   Show Keyboard Shortcuts: Vis tastatursnarveier
   Large Rewind: Spol tilbake 10 sekunder / Spol tilbake video basert på gjeldende videoavspillingshastighet
@@ -1113,13 +1116,13 @@ KeyboardShortcutPrompt:
 Moments Ago: for et øyeblikk siden
 shortcutLabelSeparator: ｜
 Description:
-  Expand Description: '...mer'
+  Expand Description: "...mer"
   Collapse Description: Vis mindre
 Autoplay Interruption Timer: Automatisk avspilling stoppet på grunn av {autoplayInterruptionIntervalHours} timer med inaktivitet
 Age Restricted:
   This video is age restricted: Denne videoen er aldersbegrenset
   This channel is age restricted: Denne kanalen er aldersbegrenset
-Channel Hidden: '{channel} lagt til i kanalfilteret'
-Channel Unhidden: '{channel} fjernet fra kanalfilteret'
+Channel Hidden: "{channel} lagt til i kanalfilteret"
+Channel Unhidden: "{channel} fjernet fra kanalfilteret"
 Tag already exists: «{tagName}»-taggen eksisterer allerede
 Trimmed input must be at least N characters long: Trimmet input må være minst ett tegn langt | Trimmet input må være minst {length} tegn langt

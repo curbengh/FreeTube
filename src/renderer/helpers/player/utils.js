@@ -113,6 +113,8 @@ export function translateSponsorBlockCategory(category) {
       return i18n.t('Video.Sponsor Block category.music offtopic')
     case 'filler':
       return i18n.t('Video.Sponsor Block category.filler')
+    case 'filler':
+      return i18n.t('Video.Sponsor Block category.hook')
     default:
       console.error(`Unknown translation for SponsorBlock category ${category}`)
       return category

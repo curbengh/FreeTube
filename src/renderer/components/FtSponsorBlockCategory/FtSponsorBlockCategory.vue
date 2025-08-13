@@ -90,6 +90,8 @@ const sponsorBlockValues = computed(() => {
       return store.getters.getSponsorBlockMusicOffTopic
     case 'filler':
       return store.getters.getSponsorBlockFiller
+    case 'hook':
+      return store.getters.getSponsorBlockHook
     default:
       return ''
   }
@@ -113,6 +115,8 @@ const translatedCategoryName = computed(() => {
       return t('Video.Sponsor Block category.music offtopic')
     case 'filler':
       return t('Video.Sponsor Block category.filler')
+    case 'hook':
+      return t('Video.Sponsor Block category.hook')
     default:
       return ''
   }
@@ -166,6 +170,8 @@ function updateSponsorCategory(payload) {
       break
     case 'filler':
       store.dispatch('updateSponsorBlockFiller', payload)
+    case 'hook':
+      store.dispatch('updateSponsorBlockHook', payload)
       break
   }
 }

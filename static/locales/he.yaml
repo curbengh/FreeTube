@@ -1,34 +1,34 @@
 # Put the name of your locale in the same language
-Locale Name: 'עברית'
+Locale Name: "עברית"
 
 # Webkit Menu Bar
-File: 'קובץ'
-Quit: 'יציאה'
-Edit: 'עריכה'
-Undo: 'הסגה'
-Redo: 'לבצע שוב'
-Cut: 'גזירה'
-Copy: 'העתקה'
-Paste: 'הדבקה'
-Delete: 'מחיקה'
-Select all: 'בחירה בהכול'
-Reload: 'רענון'
-Force Reload: 'רענון בכוח'
-Toggle Developer Tools: 'הפעלת / השבתת כלים למפתחים'
-Actual size: 'גודל מקורי'
-Zoom in: 'הגדלה'
-Zoom out: 'הקטנה'
-Toggle fullscreen: 'כניסה / יציאה ממסך מלא'
-Window: 'חלון'
-Minimize: 'מזעור'
-Close: 'סגירה'
-Back: 'אחורה'
-Forward: 'קדימה'
+File: "קובץ"
+Quit: "יציאה"
+Edit: "עריכה"
+Undo: "הסגה"
+Redo: "לבצע שוב"
+Cut: "גזירה"
+Copy: "העתקה"
+Paste: "הדבקה"
+Delete: "מחיקה"
+Select all: "בחירה בהכול"
+Reload: "רענון"
+Force Reload: "רענון בכוח"
+Toggle Developer Tools: "הפעלת / השבתת כלים למפתחים"
+Actual size: "גודל מקורי"
+Zoom in: "הגדלה"
+Zoom out: "הקטנה"
+Toggle fullscreen: "כניסה / יציאה ממסך מלא"
+Window: "חלון"
+Minimize: "מזעור"
+Close: "סגירה"
+Back: "אחורה"
+Forward: "קדימה"
 
 # Global
 # Anything shared among components / views should be put here
 Global:
-  Videos: 'סרטונים'
+  Videos: "סרטונים"
   Shorts: Shorts
   Live: בשידור חי
   Posts: פוסטים
@@ -42,48 +42,51 @@ Global:
     Watching Count: עוקב/ת | {count} עוקבים
     Like Count: לייק | {count} לייקים
     Comment Count: תגובה | {count} תגובות
-Version {versionNumber} is now available!  Click for more details: 'גרסה {versionNumber}
-  זמינה מעתה!  לחיצה תציג פרטים נוספים'
-Download From Site: 'הורדה מהאתר'
-A new blog is now available, {blogTitle}. Click to view more: 'בלוג חדש זמין, {blogTitle}.
-  לחיצה תציג פרטים נוספים'
+Version {versionNumber} is now available!  Click for more details:
+  "גרסה {versionNumber}
+  זמינה מעתה!  לחיצה תציג פרטים נוספים"
+Download From Site: "הורדה מהאתר"
+A new blog is now available, {blogTitle}. Click to view more:
+  "בלוג חדש זמין, {blogTitle}.
+  לחיצה תציג פרטים נוספים"
 
 # Search Bar
-Search / Go to URL: 'חיפוש / מעבר לכתובת'
+Search / Go to URL:
+  "חיפוש / מעבר לכתובת"
   # In Filter Button
 Search Filters:
-  Search Filters: 'מסנני חיפוש'
+  Search Filters: "מסנני חיפוש"
   Sort By:
-    Most Relevant: 'הכי רלוונטי'
-    Rating: 'דירוג'
-    Upload Date: 'תאריך העלאה'
-    View Count: 'מס׳ צפיות'
+    Most Relevant: "הכי רלוונטי"
+    Rating: "דירוג"
+    Upload Date: "תאריך העלאה"
+    View Count: "מס׳ צפיות"
   Time:
-    Time: 'זמן'
-    Any Time: 'כל זמן'
-    Last Hour: 'מהשעה האחרונה'
-    Today: 'היום'
-    This Week: 'השבוע'
-    This Month: 'החודש'
-    This Year: 'השנה'
+    Time: "זמן"
+    Any Time: "כל זמן"
+    Last Hour: "מהשעה האחרונה"
+    Today: "היום"
+    This Week: "השבוע"
+    This Month: "החודש"
+    This Year: "השנה"
   Type:
-    Type: 'סוג'
-    All Types: 'כל הסוגים'
-    Videos: 'סרטונים'
-    Channels: 'ערוצים'
+    Type: "סוג"
+    All Types: "כל הסוגים"
+    Videos: "סרטונים"
+    Channels: "ערוצים"
     #& Playlists
     Movies: סרטים
   Duration:
-    Duration: 'משך זמן'
-    All Durations: 'הכול'
-    Short (< 4 minutes): 'קצר (מתחת ל־4 דקות)'
-    Long (> 20 minutes): 'ארוך (מעל 20 דקות)'
-  # On Search Page
+    Duration: "משך זמן"
+    All Durations: "הכול"
+    Short (< 4 minutes): "קצר (מתחת ל־4 דקות)"
+    Long (> 20 minutes): "ארוך (מעל 20 דקות)"
+    # On Search Page
     Medium (4 - 20 minutes): בינוני (4 - 20‏ דקות)
-  Search Results: 'תוצאות חיפוש'
-  Fetching results. Please wait: 'נאספות תוצאות. נא להמתין'
-  Fetch more results: 'חיפוש תוצאות נוספות'
-# Sidebar
+  Search Results: "תוצאות חיפוש"
+  Fetching results. Please wait: "נאספות תוצאות. נא להמתין"
+  Fetch more results: "חיפוש תוצאות נוספות"
+  # Sidebar
   There are no more results for this search: אין תוצאות נוספות לחיפוש הזה
   Features:
     Features: יכולות
@@ -98,51 +101,59 @@ Search Filters:
     Location: מקום
     Creative Commons: קריאייטיב קומונז
 Subscriptions:
-    # On Subscriptions Page
-  Subscriptions: 'מינויים'
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': 'רשימת
+  # On Subscriptions Page
+  Subscriptions: "מינויים"
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.":
+    "רשימת
     המינויים שלך ריקה כרגע. כדי לייבא את המינויים שלך ניתן לגשת להגדרות הנתונים ולבחור
-    בייבוא מנויים או לחפש ערוצים ולהירשם אליהם.'
-  This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: לפרופיל
+    בייבוא מנויים או לחפש ערוצים ולהירשם אליהם."
+  This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting:
+    לפרופיל
     זה יש מספר רב של מינויים. עוברים לעדכוני RSS כדי להימנע מהגבלות קצב
   Load More Videos: לטעון סרטונים נוספים
   Error Channels: ערוצים עם שגיאות
-  Disabled Automatic Fetching: השבתת משיכת מינויים אוטומטית. יש לרענן את המינויים
+  Disabled Automatic Fetching:
+    השבתת משיכת מינויים אוטומטית. יש לרענן את המינויים
     כדי לצפות בהם כאן.
   Empty Channels: בערוצים אליהם נרשמת אין כלל סרטונים.
-  All Subscription Tabs Hidden: כל לשוניות המינויים מוסתרות. כדי לראות את התוכן כאן,
+  All Subscription Tabs Hidden:
+    כל לשוניות המינויים מוסתרות. כדי לראות את התוכן כאן,
     נא לבטל את הסתרתן של כמה מהלשוניות תחת הסעיף „{subsection}” שב„{settingsSection}”.
   Subscriptions Tabs: לשוניות מינויים
   Load More Posts: טעינת רשומות נוספות
   Empty Posts: בערוצים אליהם נרשמת אין כרגע רשומות.
 Trending:
-  Trending: 'הסרטונים החמים'
+  Trending: "הסרטונים החמים"
   Trending Tabs: לשוניות מובילים
   Movies: סרטים
   Gaming: משחקים
   Music: מוזיקה
   Default: ברירת מחדל
-Most Popular: 'הכי פופולרי'
-Playlists: 'רשימות נגינה'
+Most Popular: "הכי פופולרי"
+Playlists: "רשימות נגינה"
 User Playlists:
-  Your Playlists: 'רשימות הנגינה שלך'
+  Your Playlists: "רשימות הנגינה שלך"
   Search bar placeholder: חיפוש רשימות נגינה
   Empty Search Message: אין סרטונים ברשימת הנגינה הזו שעונים לחיפוש שלך
-  You have no playlists. Click on the create new playlist button to create a new one.: אין
+  You have no playlists. Click on the create new playlist button to create a new one.:
+    אין
     לך רשימות נגינה. נא ללחוץ על כפתור יצירת רשימת נגינה חדשה כדי ליצור רשימת נגינה
     חדשה.
   Edit Playlist Info: עריכת פרטי רשימת נגינה
-  Are you sure you want to remove {playlistItemCount} duplicate videos from this playlist? This cannot be undone: להסיר
+  Are you sure you want to remove {playlistItemCount} duplicate videos from this playlist? This cannot be undone:
+    להסיר
     סרטון משוכפל מרשימת הנגינה הזאת? זאת פעולה בלתי הפיכה. | להסיר {playlistItemCount}
     סרטונים כפולים מרשימת הנגינה הזאת? זאת פעולה בלתי הפיכה.
-  Are you sure you want to remove {playlistItemCount} watched videos from this playlist? This cannot be undone: להסיר
+  Are you sure you want to remove {playlistItemCount} watched videos from this playlist? This cannot be undone:
+    להסיר
     סרטון שנצפה מרשימת הנגינה הזאת? זאת פעולה בלתי הפיכה. | להסיר {playlistItemCount}
     סרטונים שנצפו מרשימת הנגינה הזאת? זאת פעולה בלתי הפיכה.
   Delete Playlist: מחיקת רשימת נגינה
   Copy Playlist: העתקת רשימת נגינה
   Remove Watched Videos: הסרת סרטונים שנצפו
   Remove Duplicate Videos: הסרת סרטונים כפולים
-  Are you sure you want to delete this playlist? This cannot be undone: למחוק את רשימת
+  Are you sure you want to delete this playlist? This cannot be undone:
+    למחוק את רשימת
     הנגינה הזו? זאת פעולה בלתי הפיכה.
   Sort By:
     EarliestUpdatedFirst: הראשונים שעודכנו
@@ -155,38 +166,49 @@ User Playlists:
     LatestUpdatedFirst: האחרונים שעודכנו
   SinglePlaylistView:
     Toast:
-      This playlist is already being used for quick bookmark.: רשימת הנגינה הזאת כבר
+      This playlist is already being used for quick bookmark.:
+        רשימת הנגינה הזאת כבר
         משמשת למועדפים זריזים.
-      This playlist is now used for quick bookmark: רשימת הנגינה הזאת משמשת כעת לסימניות
+      This playlist is now used for quick bookmark:
+        רשימת הנגינה הזאת משמשת כעת לסימניות
         זריזות
       This video cannot be moved up.: אי אפשר להעלות את הסרטון הזה למעלה.
       This video cannot be moved down.: אי אפשר להוריד את הסרטון הזה למטה.
       Video has been removed: הסרטון הוסר
       There was a problem with removing this video: אירעה בעיה עם הסרת הסרטון הזה
-      This playlist is now used for quick bookmark instead of {oldPlaylistName}. Click here to undo: רשימת
+      This playlist is now used for quick bookmark instead of {oldPlaylistName}. Click here to undo:
+        רשימת
         הנגינה הזאת משמשת לסימניות מהירות במקום {oldPlaylistName}. לחיצה כאן תבטל
         את זה
       This playlist does not exist: רשימת השידורים הזו לא קיימת
-      Some videos in the playlist are not loaded yet. Click here to copy anyway.: חלק
+      Some videos in the playlist are not loaded yet. Click here to copy anyway.:
+        חלק
         מהסרטונים ברשימת השידורים עדיין לא הועלו. לחץ כאן כדי להעתיק בכל זאת.
-      Playlist name cannot be empty. Please input a name.: שם רשימת השידורים לא יכול
+      Playlist name cannot be empty. Please input a name.:
+        שם רשימת השידורים לא יכול
         להיות ריק. נא להזין שם.
-      "{videoCount} video(s) have been removed": 1 סרטון הוסר | {videoCount} סרטונים
+      "{videoCount} video(s) have been removed":
+        1 סרטון הוסר | {videoCount} סרטונים
         הוסרו
-      This playlist is protected and cannot be removed.: רשימת השידורים הזו מוגנת
+      This playlist is protected and cannot be removed.:
+        רשימת השידורים הזו מוגנת
         ולא ניתן למחוק אותה.
       Playlist {playlistName} has been deleted.: רשימת השידורים {playlistName} נמחקה.
       There were no videos to remove.: א היו סרטונים להסרה.
-      Reverted to use {oldPlaylistName} for quick bookmark: חזר להשתמש ב {oldPlaylistName}
+      Reverted to use {oldPlaylistName} for quick bookmark:
+        חזר להשתמש ב {oldPlaylistName}
         לסימנייה מהירה
       Playlist has been updated.: רשימת השידורים עודכנה.
-      There was an issue with updating this playlist.: הייתה בעיה בעדכון רשימת השידורים
+      There was an issue with updating this playlist.:
+        הייתה בעיה בעדכון רשימת השידורים
         הזו.
-      This playlist has a video with a duration error: רשימת הנגינה הזאת מכילה סרטון
+      This playlist has a video with a duration error:
+        רשימת הנגינה הזאת מכילה סרטון
         אחד לפחות שאין לו אורך, הם ימוינו כאילו המשך שלהם הוא אפס.
       Video has been removed. Click here to undo.: הסרטון הוסר. לחיצה תחזיר אותו.
     Search for Videos: חיפוש סרטונים
-  Cannot delete the quick bookmark target playlist.: לא ניתן למחוק את רשימת הנגינה
+  Cannot delete the quick bookmark target playlist.:
+    לא ניתן למחוק את רשימת הנגינה
     ביעד הסימניות הזריזות.
   This playlist currently has no videos.: ברשימת הנגינה אין כרגע סרטונים.
   Create New Playlist: יצירת רשימת נגינה חדשה
@@ -194,28 +216,35 @@ User Playlists:
   AddVideoPrompt:
     Save: שמירה
     Search in Playlists: חיפוש ברשימות הנגינה
-    "{videoCount}/{totalVideoCount} Videos Will Be Added": '{videoCount}/{totalVideoCount}
-      סרטונים יתווספו'
+    "{videoCount}/{totalVideoCount} Videos Will Be Added":
+      "{videoCount}/{totalVideoCount}
+      סרטונים יתווספו"
     Allow Adding Duplicate Video(s): לאפשר להוסיף סרטונים כפולים
     Added {count} Times: כבר נוסף | נוסף {count} פעמים
-    "{videoCount}/{totalVideoCount} Videos Already Added": '{videoCount}/{totalVideoCount}
-      סרטונים כבר נוספו'
-    N playlists selected: '{playlistCount} נבחרו'
-    Select a playlist to add your N videos to: בחר רשימת שידורים להוספת הסרטון שלך
+    "{videoCount}/{totalVideoCount} Videos Already Added":
+      "{videoCount}/{totalVideoCount}
+      סרטונים כבר נוספו"
+    N playlists selected: "{playlistCount} נבחרו"
+    Select a playlist to add your N videos to:
+      בחר רשימת שידורים להוספת הסרטון שלך
       | בחר רשימת שידורים להוספת {videoCount} הסרטונים שלך
     Toast:
       You haven't selected any playlist yet.: עדיין לא נבחרה רשימת שידורים.
-      "{videoCount} video(s) added to 1 playlist": סרטון נוסף לרשימת השמעה | {videoCount}
+      "{videoCount} video(s) added to 1 playlist":
+        סרטון נוסף לרשימת השמעה | {videoCount}
         סרטונים נוספו לרשימת השמעה
-      "{videoCount} video(s) added to {playlistCount} playlists": 1 סרטון הוסף ל{playlistCount}
+      "{videoCount} video(s) added to {playlistCount} playlists":
+        1 סרטון הוסף ל{playlistCount}
         רשימות שידורים | {videoCount} סרטונים הוספו ל{playlistCount} רשימות שידורים
   CreatePlaylistPrompt:
     Create: יצירה
     New Playlist Name: שם חדש לרשימת נגינה
     Toast:
-      There is already a playlist with this name. Please pick a different name.: קיימת
+      There is already a playlist with this name. Please pick a different name.:
+        קיימת
         רשימת שידורים עם שם זה. נא לבחור שם אחר.
-      Playlist {playlistName} has been successfully created.: רשימת השידורים {playlistName}
+      Playlist {playlistName} has been successfully created.:
+        רשימת השידורים {playlistName}
         נוצרה בהצלחה.
       There was an issue with creating the playlist.: הייתה בעיה ביצירת רשימת השידורים.
   Playlists with Matching Videos: רשימות נגינה עם סרטונים תואמים
@@ -232,48 +261,50 @@ User Playlists:
   Enable Quick Bookmark With This Playlist: אפשר סימנייה מהירה עם רשימת השידורים הזו
   Export Playlist: ייצוא רשימת הנגינה הזאת
   The playlist has been successfully exported: רשימת הנגינה יוצאה בהצלחה
-  TotalTimePlaylist: 'זמן כולל: {duration}'
+  TotalTimePlaylist: "זמן כולל: {duration}"
 History:
   # On History Page
-  History: 'היסטוריה'
-  Watch History: 'היסטוריית צפייה'
-  Your history list is currently empty.: 'ההיסטוריה שלך ריקה כרגע.'
+  History: "היסטוריה"
+  Watch History: "היסטוריית צפייה"
+  Your history list is currently empty.: "ההיסטוריה שלך ריקה כרגע."
   Search bar placeholder: חיפוש בהיסטוריה
   Empty Search Message: אין סרטונים בהיסטוריה שלך שעונים לחיפוש שלך
   Case Sensitive Search: חיפוש תלוי רישיות
 Settings:
   # On Settings Page
-  Settings: 'הגדרות'
+  Settings: "הגדרות"
   General Settings:
-    General Settings: 'כללי'
-    Check for Updates: 'לבדוק אם קיימים עדכונים'
-    Check for Latest Blog Posts: 'לבדוק אם קיימים פוסטים חדשים בבלוג'
-    Fallback to Non-Preferred Backend on Failure: 'נסיגה למנגנון שאינו מועדף בעת כשל'
-    Enable Search Suggestions: 'לאפשר הצעות לחיפוש'
-    Default Landing Page: 'דף נחיתה כברירת מחדל'
-    Locale Preference: 'שפה מועדפת'
+    General Settings: "כללי"
+    Check for Updates: "לבדוק אם קיימים עדכונים"
+    Check for Latest Blog Posts: "לבדוק אם קיימים פוסטים חדשים בבלוג"
+    Fallback to Non-Preferred Backend on Failure: "נסיגה למנגנון שאינו מועדף בעת כשל"
+    Enable Search Suggestions: "לאפשר הצעות לחיפוש"
+    Default Landing Page: "דף נחיתה כברירת מחדל"
+    Locale Preference: "שפה מועדפת"
     Preferred API Backend:
-      Preferred API Backend: 'מנגנון API מועדף'
-      Local API: 'API מקומי'
-      Invidious API: 'API של Invidious'
+      Preferred API Backend: "מנגנון API מועדף"
+      Local API: "API מקומי"
+      Invidious API: "API של Invidious"
     Video View Type:
-      Video View Type: 'סוג תצוגת הסרטונים'
-      Grid: 'טבלה'
-      List: 'רשימה'
+      Video View Type: "סוג תצוגת הסרטונים"
+      Grid: "טבלה"
+      List: "רשימה"
     Thumbnail Preference:
-      Thumbnail Preference: 'העדפת תמונות ממוזערות'
-      Default: 'ברירת מחדל'
-      Beginning: 'התחלה'
-      Middle: 'אמצע'
-      End: 'סוף'
+      Thumbnail Preference: "העדפת תמונות ממוזערות"
+      Default: "ברירת מחדל"
+      Beginning: "התחלה"
+      Middle: "אמצע"
+      End: "סוף"
       Hidden: מוסתר
       Blur: טשטוש
-    Region for Trending: 'אזור לסרטונים חמים'
-        #! List countries
+    Region for Trending:
+      "אזור לסרטונים חמים"
+      #! List countries
     View all Invidious instance information: הצגת כל פרטי העותק של Invidious
     Current Invidious Instance: עותק נוכחי של Invidious
     System Default: ברירת המחדל של המערכת
-    The currently set default instance is {instance}: עותק ברירת המחדל שהוגדר הוא
+    The currently set default instance is {instance}:
+      עותק ברירת המחדל שהוגדר הוא
       {instance}
     Set Current Instance as Default: הגדרת העותק הנוכחי כברירת מחדל
     External Link Handling:
@@ -283,21 +314,22 @@ Settings:
       External Link Handling: טיפול בקישורים חיצוניים
     Clear Default Instance: ניקוי עותק ברירת המחדל
     No default instance has been set: לא הוגדר עותק ברירת מחדל
-    Current instance will be randomized on startup: העותק הנוכחי יעבור ערבוב אקראי
+    Current instance will be randomized on startup:
+      העותק הנוכחי יעבור ערבוב אקראי
       עם ההפעלה
     Auto Load Next Page:
       Label: טעינת העמוד הבא אוטומטית
       Tooltip: טען דפים ותגובות נוספים באופן אוטומטי.
     Open Deep Links In New Window: פתיחת כתובות שהועברו ל־FreeTube בחלון חדש
   Theme Settings:
-    Theme Settings: 'ערכת עיצוב'
-    Match Top Bar with Main Color: 'התאמת האזור העליון לצבע הראשי'
+    Theme Settings: "ערכת עיצוב"
+    Match Top Bar with Main Color: "התאמת האזור העליון לצבע הראשי"
     Base Theme:
-      Base Theme: 'ערכת עיצוב בסיסית'
-      Black: 'שחור'
-      Dark: 'חשוך'
-      Light: 'בהיר'
-      Dracula: 'דרקולה'
+      Base Theme: "ערכת עיצוב בסיסית"
+      Black: "שחור"
+      Dark: "חשוך"
+      Light: "בהיר"
+      Dracula: "דרקולה"
       System Default: ברירת המחדל של המערכת
       Catppuccin Mocha: מוקה קפוצ׳ינו
       Pastel Pink: ורוד פסטל
@@ -315,30 +347,30 @@ Settings:
       Everforest Dark Low: אברפורסט דארק לואו
       Everforest Light Low: אברפורסט לייט לואו
     Main Color Theme:
-      Main Color Theme: 'צבע ראשי'
-      Red: 'אדום'
-      Pink: 'ורוד'
-      Purple: 'סגול'
-      Deep Purple: 'סגול כהה'
-      Indigo: 'כחול כהה'
-      Blue: 'כחול'
-      Light Blue: 'כחול בהיר'
-      Cyan: 'טורקיז'
-      Teal: 'טורקיז כהה'
-      Green: 'ירוק כהה'
-      Light Green: 'ירוק'
-      Lime: 'ירוק בהיר'
-      Yellow: 'צהוב'
-      Amber: 'צהוב כהה'
-      Orange: 'כתום'
-      Deep Orange: 'כתום כהה'
-      Dracula Cyan: 'דרקולה טורקיז'
-      Dracula Green: 'דרקולה ירוק כהה'
-      Dracula Orange: 'דרקולה כתום'
-      Dracula Pink: 'דרקולה ורוד'
-      Dracula Purple: 'דרקולה סגול'
-      Dracula Red: 'דרקולה אדום'
-      Dracula Yellow: 'דרקולה צהוב'
+      Main Color Theme: "צבע ראשי"
+      Red: "אדום"
+      Pink: "ורוד"
+      Purple: "סגול"
+      Deep Purple: "סגול כהה"
+      Indigo: "כחול כהה"
+      Blue: "כחול"
+      Light Blue: "כחול בהיר"
+      Cyan: "טורקיז"
+      Teal: "טורקיז כהה"
+      Green: "ירוק כהה"
+      Light Green: "ירוק"
+      Lime: "ירוק בהיר"
+      Yellow: "צהוב"
+      Amber: "צהוב כהה"
+      Orange: "כתום"
+      Deep Orange: "כתום כהה"
+      Dracula Cyan: "דרקולה טורקיז"
+      Dracula Green: "דרקולה ירוק כהה"
+      Dracula Orange: "דרקולה כתום"
+      Dracula Pink: "דרקולה ורוד"
+      Dracula Purple: "דרקולה סגול"
+      Dracula Red: "דרקולה אדום"
+      Dracula Yellow: "דרקולה צהוב"
       Catppuccin Mocha Rosewater: מוקה קפוצ׳ינו מי ורדים
       Catppuccin Mocha Red: מוקה קפוצ׳ינו אדום
       Catppuccin Mocha Maroon: מוקה קפוצ׳ינו ערמון
@@ -399,40 +431,41 @@ Settings:
       Everforest Light Aqua: אברפול לייט אקווה
       Everforest Light Blue: אברפורסט כחול בהיר
       Everforest Light Purple: אברפורסט סגול בהיר
-    Secondary Color Theme: 'ערכת צבע משנית'
-        #* Main Color Theme
+    Secondary Color Theme:
+      "ערכת צבע משנית"
+      #* Main Color Theme
     UI Scale: יחס גודל הממשק
     Expand Side Bar by Default: הרחבת סרגל צד כברירת מחדל
     Disable Smooth Scrolling: השבתת גלילה חלקה
     Hide Side Bar Labels: הסתרת התוויות בסרגל הצד
     Hide FreeTube Header Logo: הסתרת הלוגו התחתון של FreeTube
   Player Settings:
-    Player Settings: 'נגן'
-    Play Next Video: 'הפעלה אוטומטית של סרטונים מומלצים'
-    Turn on Subtitles by Default: 'הפעלת כתוביות כברירת מחדל'
-    Autoplay Videos: 'הפעלת סרטונים אוטומטית'
-    Proxy Videos Through Invidious: 'שימוש במתווך (פרוקסי) לניגון סרטונים דרך Invidious'
-    Autoplay Playlists: 'הפעלה אוטומטית של סרטוני פלייליסט'
-    Enable Theatre Mode by Default: 'הפעלת מצב קולנוע כברירת מחדל'
-    Default Volume: 'ברירת המחדל לעוצמת השמע'
-    Default Playback Rate: 'ברירת המחדל למהירות הצפייה'
+    Player Settings: "נגן"
+    Play Next Video: "הפעלה אוטומטית של סרטונים מומלצים"
+    Turn on Subtitles by Default: "הפעלת כתוביות כברירת מחדל"
+    Autoplay Videos: "הפעלת סרטונים אוטומטית"
+    Proxy Videos Through Invidious: "שימוש במתווך (פרוקסי) לניגון סרטונים דרך Invidious"
+    Autoplay Playlists: "הפעלה אוטומטית של סרטוני פלייליסט"
+    Enable Theatre Mode by Default: "הפעלת מצב קולנוע כברירת מחדל"
+    Default Volume: "ברירת המחדל לעוצמת השמע"
+    Default Playback Rate: "ברירת המחדל למהירות הצפייה"
     Default Video Format:
-      Default Video Format: 'תצורת הסרטונים כברירת המחדל'
-      Dash Formats: 'תצורות DASH'
-      Legacy Formats: 'תצורות מיושנות'
-      Audio Formats: 'תצורות שמע'
+      Default Video Format: "תצורת הסרטונים כברירת המחדל"
+      Dash Formats: "תצורות DASH"
+      Legacy Formats: "תצורות מיושנות"
+      Audio Formats: "תצורות שמע"
     Default Quality:
-      Default Quality: 'איכות ברירת המחדל'
-      Auto: 'אוטומטית'
-      144p: '144p'
-      240p: '240p'
-      360p: '360p'
-      480p: '480p'
-      720p: '720p'
-      1080p: '1080p'
-      1440p: '1440p'
-      4k: '4k'
-      8k: '8k'
+      Default Quality: "איכות ברירת המחדל"
+      Auto: "אוטומטית"
+      144p: "144p"
+      240p: "240p"
+      360p: "360p"
+      480p: "480p"
+      720p: "720p"
+      1080p: "1080p"
+      1440p: "1440p"
+      4k: "4k"
+      8k: "8k"
     Next Video Interval: מתזמן ספירה לאחור של נגינה אוטומטית
     Display Play Button In Video Player: הצגת כפתור הניגון בתוך נגן הווידאו
     Scroll Volume Over Video Player: גלילה על הסרטון לשינוי עוצמת השמע
@@ -451,7 +484,8 @@ Settings:
       Folder Label: תיקיית צילומי מסך
       Quality Label: איכות צילום מסך
       Folder Button: בחירת תיקייה
-      File Name Tooltip: אפשר להשתמש במשתנים להלן. ‎%Y שנה ב־4 ספרות. ‎%M חודש ב־2
+      File Name Tooltip:
+        אפשר להשתמש במשתנים להלן. ‎%Y שנה ב־4 ספרות. ‎%M חודש ב־2
         ספרות. ‎%D יום ב־2 ספרות. ‎%H שעה ב־2 ספרות. ‎%N דקה ב־2 ספרות. ‎%S שניות
         ב־2 ספרות. ‎%T מילישניות ב־3 ספרות. ‎%s השנייה בסרטון. ‎%t מילישניות בסרטון
         ב־3 ספרות. ‎%i מזהה הסרטון.
@@ -465,27 +499,32 @@ Settings:
       Picture in Picture: תמונה בתוך תמונה
       External Player: נגן חיצוני ({externalPlayerName})
   Privacy Settings:
-    Privacy Settings: 'פרטיות'
-    Remember History: 'לזכור את היסטוריית הצפייה'
-    Save Watched Progress: 'שמירת משך הצפייה'
-    Clear Search Cache: 'ניקוי מטמון החיפוש'
-    Are you sure you want to clear out your search cache?: 'לנקות את מטמון החיפוש?'
-    Search cache has been cleared: 'מטמון החיפוש נוקה'
-    Remove Watch History: 'מחיקת הסטוריית הצפייה'
-    Are you sure you want to remove your entire watch history?: 'למחוק את היסטורית
-      הצפייה?'
-    Watch history has been cleared: 'הסטוריית הצפייה נמחקה'
-    Remove All Subscriptions / Profiles: 'למחק את כל המינויים / פרופילים'
-    Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.: 'למחוק
-      כל את המינויים והפרופילים? זופעולה בלתי הפיכה.'
-    Save Watched Videos With Last Viewed Playlist: לשמור את הסרטונים שנצפו עם רשימת
+    Privacy Settings: "פרטיות"
+    Remember History: "לזכור את היסטוריית הצפייה"
+    Save Watched Progress: "שמירת משך הצפייה"
+    Clear Search Cache: "ניקוי מטמון החיפוש"
+    Are you sure you want to clear out your search cache?: "לנקות את מטמון החיפוש?"
+    Search cache has been cleared: "מטמון החיפוש נוקה"
+    Remove Watch History: "מחיקת הסטוריית הצפייה"
+    Are you sure you want to remove your entire watch history?:
+      "למחוק את היסטורית
+      הצפייה?"
+    Watch history has been cleared: "הסטוריית הצפייה נמחקה"
+    Remove All Subscriptions / Profiles: "למחק את כל המינויים / פרופילים"
+    Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.:
+      "למחוק
+      כל את המינויים והפרופילים? זופעולה בלתי הפיכה."
+    Save Watched Videos With Last Viewed Playlist:
+      לשמור את הסרטונים שנצפו עם רשימת
       הנגינה לאחרונים שנצפו
     Remove All Playlists: הסרת כל רשימות הנגינה
     All playlists have been removed: כל רשימות הנגינה הוסרו
-    Are you sure you want to remove all your playlists?: האם אתה בטוח שברצונך למחוק
+    Are you sure you want to remove all your playlists?:
+      האם אתה בטוח שברצונך למחוק
       את כל רשימות השידורים שלך?
     Clear Search History and Cache: פינוי היסטוריית החיפוש והמטמון
-    Are you sure you want to clear out your search history and cache?: לפנות את היסטוריית
+    Are you sure you want to clear out your search history and cache?:
+      לפנות את היסטוריית
       החיפוש ואת המטמון שלך?
     Search history and cache have been cleared: היסטוריית החיפוש והמטמון נמחקו
     Remember Search History: לזכור את היסטוריית החיפוש
@@ -494,59 +533,68 @@ Settings:
         Auto: אוטומטי
         Never: לעולם לא
         Semi-auto: חצי אוטומטי
-      Tooltip: אוטומטי = שמירה בכל יציאה מעמוד הווידאו, כאשר הווידאו מסתיים ונמצאת
+      Tooltip:
+        אוטומטי = שמירה בכל יציאה מעמוד הווידאו, כאשר הווידאו מסתיים ונמצאת
         שגיאה (למשל, הגבלת קצב והפסקת מושב הצפייה). חצי-אוטומטי = כמו אוטומטי, למעט
         יציאה מעמוד הווידאו וניתן לשמור את ההתקדמות ידנית באמצעות כפתור שנקרא שמור
         התקדמות נצפתה, הממוקם מתחת לנגן הווידאו.
   Subscription Settings:
-    Subscription Settings: 'מינוי'
-    Fetch Feeds from RSS: 'ייבוא עדכונים בעזרת RSS'
+    Subscription Settings: "מינוי"
+    Fetch Feeds from RSS: "ייבוא עדכונים בעזרת RSS"
     Fetch Automatically: משיכת ערוץ העדכונים אוטומטית
     Confirm Before Unsubscribing: אישור לפני ביטול מינוי
-    'Limit the number of videos displayed for each channel': הגבלת מספר הסרטונים שמופיעים
+    "Limit the number of videos displayed for each channel":
+      הגבלת מספר הסרטונים שמופיעים
       בכל ערוץ
     To: עד
   Data Settings:
-    Data Settings: 'נתונים'
-    Select Export Type: 'נא לבחור את תסדיר הייצוא'
-    Import Subscriptions: 'ייבוא מינויים'
-    Export Subscriptions: 'ייצוא מינויים'
-    Export FreeTube: 'ייצוא בתסדיר של FreeTube'
-    Export YouTube: 'ייצוא בתסדיר של YouTube'
-    Export NewPipe: 'ייצוא בתסדיר של NewPipe'
-    Import History: 'ייבוא היסטוריה'
-    Export History: 'ייצוא היסטוריה'
-    Profile object has insufficient data, skipping item: 'לאובייקט הפרופיל אין מספיק
-      נתונים, מדלג על פריט זה'
-    All subscriptions and profiles have been successfully imported: 'כל המינויים והפרופילים
-      יובאו בהצלחה'
-    All subscriptions have been successfully imported: 'כל המינויים יובאו בהצלחה'
-    Invalid subscriptions file: 'קובץ מינויים בלתי קריא'
-    This might take a while, please wait: 'זה עלול לקחת זמן מה, נא להמתין'
-    Invalid history file: 'קובץ היסטוריה בלתי קריא'
-    Subscriptions have been successfully exported: 'המינויים יוצאו בהצלחה'
-    History object has insufficient data, skipping item: 'לאובייקט ההיסטוריה אין מספיק
-      מידע, נדלג על פריט זה'
-    All watched history has been successfully imported: 'כל היסטוריית הצפייה יובאה
-      בהצלחה'
-    All watched history has been successfully exported: 'כל היסטוריית הצפייה יוצאה
-      בהצלחה'
-    Unable to read file: 'לא ניתן לקרוא את הקובץ'
-    Unable to write file: 'לא ניתן ליצור את הקובץ'
-    Unknown data key: 'מפתח נתון לא ידוע'
-    How do I import my subscriptions?: 'איך לייבא את המינויים שלי?'
+    Data Settings: "נתונים"
+    Select Export Type: "נא לבחור את תסדיר הייצוא"
+    Import Subscriptions: "ייבוא מינויים"
+    Export Subscriptions: "ייצוא מינויים"
+    Export FreeTube: "ייצוא בתסדיר של FreeTube"
+    Export YouTube: "ייצוא בתסדיר של YouTube"
+    Export NewPipe: "ייצוא בתסדיר של NewPipe"
+    Import History: "ייבוא היסטוריה"
+    Export History: "ייצוא היסטוריה"
+    Profile object has insufficient data, skipping item:
+      "לאובייקט הפרופיל אין מספיק
+      נתונים, מדלג על פריט זה"
+    All subscriptions and profiles have been successfully imported:
+      "כל המינויים והפרופילים
+      יובאו בהצלחה"
+    All subscriptions have been successfully imported: "כל המינויים יובאו בהצלחה"
+    Invalid subscriptions file: "קובץ מינויים בלתי קריא"
+    This might take a while, please wait: "זה עלול לקחת זמן מה, נא להמתין"
+    Invalid history file: "קובץ היסטוריה בלתי קריא"
+    Subscriptions have been successfully exported: "המינויים יוצאו בהצלחה"
+    History object has insufficient data, skipping item:
+      "לאובייקט ההיסטוריה אין מספיק
+      מידע, נדלג על פריט זה"
+    All watched history has been successfully imported:
+      "כל היסטוריית הצפייה יובאה
+      בהצלחה"
+    All watched history has been successfully exported:
+      "כל היסטוריית הצפייה יוצאה
+      בהצלחה"
+    Unable to read file: "לא ניתן לקרוא את הקובץ"
+    Unable to write file: "לא ניתן ליצור את הקובץ"
+    Unknown data key: "מפתח נתון לא ידוע"
+    How do I import my subscriptions?: "איך לייבא את המינויים שלי?"
     Manage Subscriptions: ניהול מינויים
     All playlists has been successfully exported: כל רשימות הנגינה יוצאו בהצלחה
     All playlists has been successfully imported: כל רשימות הנגינה יובאו בהצלחה
     Export Playlists: ייצוא רשימות נגינה
     Import Playlists: ייבוא רשימות נגינה
-    Playlist insufficient data: 'אין מספיק נתונים לרשימת הנגינה „{playlist}”, הפריט
-      ידולג'
+    Playlist insufficient data:
+      "אין מספיק נתונים לרשימת הנגינה „{playlist}”, הפריט
+      ידולג"
     Playlist File: קובץ רשימות נגינה
     Subscription File: קובץ מינויים
     History File: קובץ היסטוריה
     Export Playlists For Older FreeTube Versions:
-      Tooltip: "אפשרות זו מייצאת סרטונים מכל הרשימות לרשימת שידורים אחת בשם 'מועדפים'.\n
+      Tooltip:
+        "אפשרות זו מייצאת סרטונים מכל הרשימות לרשימת שידורים אחת בשם 'מועדפים'.\n
         איך לייצא ולייבא סרטונים ברשימות לגרסה ישנה של FreeTube:\n1. יצא את הרשימות
         שלך עם אפשרות זו מופעלת.\n2. מחק את כל הרשימות הקיימות שלך באמצעות אפשרות
         הסרת כל הרשימות בהגדרות הפרטיות.\n3. הפעל את הגרסה הישנה של FreeTube וייבא
@@ -567,14 +615,15 @@ Settings:
     Hide Playlists: הסתרת רשימות נגינה
     Hide Live Streams: הסתרת תזרימים חיים
     Hide Sharing Actions: הסתרת פעולות שיתוף
-    Hide Videos on Watch: 'הסתרת סרטונים לאחר הצפייה'
+    Hide Videos on Watch: "הסתרת סרטונים לאחר הצפייה"
     Hide Comments: הסתרת הערות
     Hide Video Description: הסתרת תיאור וידאו
     Hide Chapters: הסתרת פרקים
     Hide Upcoming Premieres: הסתרת בכורות קרובות
     Hide Channels: הסתרת סרטונים מהערוצים
     Hide Channels Placeholder: ID של הערוץ
-    Display Titles Without Excessive Capitalisation: הצג כותרות ללא אותיות גדולות
+    Display Titles Without Excessive Capitalisation:
+      הצג כותרות ללא אותיות גדולות
       וסימני פיסוק מיותרים
     Hide Featured Channels: הסתרת ערוצים מומלצים
     Hide Channel Playlists: הסתרת לשונית „רשימות נגינה” של ערוץ
@@ -593,22 +642,27 @@ Settings:
     Hide Profile Pictures in Comments: הסתרת תמונות הפרופיל בהערות
     Hide Videos and Playlists Containing Text Placeholder: מילה, חלק מילה או ביטוי
     Hide Channels Invalid: ID הערוץ שסופק לא תקין
-    Hide Channels Disabled Message: חלק מהערוצים נחסמו באמצעות ID ולא טופלו. התכונה
+    Hide Channels Disabled Message:
+      חלק מהערוצים נחסמו באמצעות ID ולא טופלו. התכונה
       נחסמת עד שה-ID האלו מתעדכנים
     Hide Channels Already Exists: ID הערוץ כבר קיים
-    Hide Channels API Error: אירעה שגיאה באיחזור משתמש עם ה-ID שסופק. נא לבדוק שוב
+    Hide Channels API Error:
+      אירעה שגיאה באיחזור משתמש עם ה-ID שסופק. נא לבדוק שוב
       אם ה-ID נכון.
-    Hide Videos and Playlists Containing Text: הסתרת סרטונים ורשימות שידורים המכילים
+    Hide Videos and Playlists Containing Text:
+      הסתרת סרטונים ורשימות שידורים המכילים
       טקסט
     Hide Channel Home: הסתרת לשונית ה„בית” של הערוץ
     Show Added Items: הצגת פריטים שנוספו
     Hide Channel Posts: הסתר את לשונית "פוסטים" של הערוץ
     Hide Subscriptions Posts: הסתר פוסטים של מנויים
     Hide Channel Courses: הסתר את לשונית "קורסים" של הערוץ
-  The app needs to restart for changes to take effect. Restart and apply change?: צריך
+  The app needs to restart for changes to take effect. Restart and apply change?:
+    צריך
     להפעיל את היישומון מחדש כדי שהשינויים ייכנסו לתוקף. להפעיל מחדש ולהחיל את השינוי?
   Proxy Settings:
-    Error getting network information. Is your proxy configured properly?: קבלת פרטי
+    Error getting network information. Is your proxy configured properly?:
+      קבלת פרטי
       הרשת נכשלה. המתווך שלך מוגדר כראוי?
     City: עיר
     Region: אזור
@@ -616,14 +670,16 @@ Settings:
     Ip: IP
     Your Info: הפרטים שלך
     Test Proxy: בדיקת המתווך
-    Clicking on Test Proxy will send a request to: לחיצה על בדיקת המתווך תשלח בקשה
+    Clicking on Test Proxy will send a request to:
+      לחיצה על בדיקת המתווך תשלח בקשה
       אל
     Proxy Port Number: מספר פתחת מתווך
     Proxy Host: מארח מתווך
     Proxy Protocol: פרוטוקול מתווך
     Enable Tor / Proxy: הפעלת Tor / מתווך
     Proxy Settings: מתווך (פרוקסי)
-    Proxy Warning: ל־FreeTube אין מתווך מובנה אבל הוא יכול להתחבר למתווך חיצוני, כמו
+    Proxy Warning:
+      ל־FreeTube אין מתווך מובנה אבל הוא יכול להתחבר למתווך חיצוני, כמו
       למשל כזה שרץ על המחשב שלך כמו Tor או מתווך חיצוני כגון מתווך SOCKS5 שמסופק על
       ידי איזשהו ספק VPN. אם האפשרות פעילה, נא לוודא שהמתווך/Tor שלך מוגדרים כראוי,
       או ש־FreeTube לא יוכל למשוך נתונים כלל.
@@ -641,7 +697,8 @@ Settings:
     Notify when sponsor segment is skipped: להודיע לגבי דילוג על קטע החסוּת
     SponsorBlock Settings: חוסם מממנים
     Enable SponsorBlock: הפעלת חוסם מממנים
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': כתובת ה־API של חוסם
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)":
+      כתובת ה־API של חוסם
       המממנים (ברירת המחדל היא https://sponsor.ajay.app)
     Skip Options:
       Skip Option: אפשרות דילוג
@@ -652,7 +709,8 @@ Settings:
     Category Color: צבע קטגוריה
     UseDeArrowTitles: להשתמש בכותרות סרטונים דרך DeArrow
     UseDeArrowThumbnails: השתמש ב-DeArrow לתמונות מיניאטורה
-    'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': כתובת
+    "DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)":
+      כתובת
       API של DeArrow Thumbnail Generator (ברירת מחדל היא https://dearrow-thumb.ajay.app)
   Download Settings:
     Download Settings: הורדה
@@ -669,7 +727,8 @@ Settings:
   Experimental Settings:
     Experimental Settings: ניסיוני
     Replace HTTP Cache: החלפת מטמון HTTP
-    Warning: הגדרות אלו הן ניסיוניות, הן גורמות לקריסות כשהן מופעלות. מומלץ מאוד לבצע
+    Warning:
+      הגדרות אלו הן ניסיוניות, הן גורמות לקריסות כשהן מופעלות. מומלץ מאוד לבצע
       גיבויים. השימוש על אחריותך בלבד!
   Password Dialog:
     Password: סיסמה
@@ -683,7 +742,7 @@ Settings:
   Return to Settings Menu: חזרה לתפריט ההגדרות
 About:
   #On About page
-  About: 'על אודות'
+  About: "על אודות"
   #& About
   Website: אתר
   Blog: בלוג
@@ -711,44 +770,47 @@ About:
   AGPLv3: AGPLv3
   Licensed under the: מורשה תחת
 Profile:
-  Profile Select: 'בחירת פרופיל'
-  All Channels: 'כל הערוצים'
-  Profile Manager: 'מנהל הפרופילים'
-  Create New Profile: 'יצירת פרופיל חדש'
-  Edit Profile: 'עריכת פרופיל'
-  Color Picker: 'בורר הצבעים'
-  Custom Color: 'צבע אחר'
-  Profile Preview: '‮לוגו הפרופיל'
-  Create Profile: 'יצירת פרופיל'
-  Update Profile: 'עדכון פרופיל'
-  Make Default Profile: 'להפוך לפרופיל ברירת המחדל'
-  Delete Profile: 'מחיקת פרופיל'
-  Are you sure you want to delete this profile?: 'רוצים למחוק את הפרופיל?'
-  All subscriptions will also be deleted.: 'גם כל המינויים יימחקו.'
-  Your profile name cannot be empty: 'לא ניתן לרוקן את הפרופיל שלך'
-  Profile has been created: 'הפרופיל נוצר'
-  Profile has been updated: 'הפרופיל עודכן'
-  Your default profile has been set to {profile}: 'פרופיל ברירת המחדל שלך הוגדר לפרופיל
-    {profile}'
-  Removed {profile} from your profiles: '{profile} נמחק מהפרופילים שלך'
-  Your default profile has been changed to your primary profile: 'פרופיל ברירת המחדל
-    שלך השתנה לפרופיל הראשי שלך'
-  '{profile} is now the active profile': '{profile} הוא הפרופיל הפעיל מעתה'
-  Subscription List: 'רשימת מינויים'
-  Other Channels: 'ערוצים אחרים'
-  '{number} selected': '{number} נבחר'
-  Select All: 'לבחור הכול'
-  Select None: 'לבטל בחירה'
-  Delete Selected: 'למחוק את הנבחרים'
-  Add Selected To Profile: 'הוספת הנבחרים לפרופיל'
-  No channel(s) have been selected: 'לא נבחרו ערוצים'
+  Profile Select: "בחירת פרופיל"
+  All Channels: "כל הערוצים"
+  Profile Manager: "מנהל הפרופילים"
+  Create New Profile: "יצירת פרופיל חדש"
+  Edit Profile: "עריכת פרופיל"
+  Color Picker: "בורר הצבעים"
+  Custom Color: "צבע אחר"
+  Profile Preview: "‮לוגו הפרופיל"
+  Create Profile: "יצירת פרופיל"
+  Update Profile: "עדכון פרופיל"
+  Make Default Profile: "להפוך לפרופיל ברירת המחדל"
+  Delete Profile: "מחיקת פרופיל"
+  Are you sure you want to delete this profile?: "רוצים למחוק את הפרופיל?"
+  All subscriptions will also be deleted.: "גם כל המינויים יימחקו."
+  Your profile name cannot be empty: "לא ניתן לרוקן את הפרופיל שלך"
+  Profile has been created: "הפרופיל נוצר"
+  Profile has been updated: "הפרופיל עודכן"
+  Your default profile has been set to {profile}:
+    "פרופיל ברירת המחדל שלך הוגדר לפרופיל
+    {profile}"
+  Removed {profile} from your profiles: "{profile} נמחק מהפרופילים שלך"
+  Your default profile has been changed to your primary profile:
+    "פרופיל ברירת המחדל
+    שלך השתנה לפרופיל הראשי שלך"
+  "{profile} is now the active profile": "{profile} הוא הפרופיל הפעיל מעתה"
+  Subscription List: "רשימת מינויים"
+  Other Channels: "ערוצים אחרים"
+  "{number} selected": "{number} נבחר"
+  Select All: "לבחור הכול"
+  Select None: "לבטל בחירה"
+  Delete Selected: "למחוק את הנבחרים"
+  Add Selected To Profile: "הוספת הנבחרים לפרופיל"
+  No channel(s) have been selected: "לא נבחרו ערוצים"
   ? This is your primary profile.  Are you sure you want to delete the selected channels?  The
     same channels will be deleted in any profile they are found in.
-  : 'זה הפרופיל הראשי שלך. למחוק את הערוצים שבחרת?  הערוצים האלו ימחקו מכל הפרופילים
-    בהם הם נמצאים.'
-  Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: 'למחוק
-    את הערוצים שבחרת? הערוצים לא יימחקו משאר הפרופילים.'
-#On Channel Page
+  : "זה הפרופיל הראשי שלך. למחוק את הערוצים שבחרת?  הערוצים האלו ימחקו מכל הפרופילים
+    בהם הם נמצאים."
+  Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.:
+    "למחוק
+    את הערוצים שבחרת? הערוצים לא יימחקו משאר הפרופילים."
+  #On Channel Page
   Profile Filter: מסנן פרופילים
   Profile Settings: הפרופיל
   Toggle Profile List: החלפת תצוגת רשימת פרופילים
@@ -758,33 +820,35 @@ Profile:
   Profile Name: שם הפרופיל
   Open Profile Dropdown: פתח תפריט הפרופיל
 Channel:
-  Subscribe: 'הרשמה למינוי'
-  Unsubscribe: 'ביטול המינוי'
-  Channel has been removed from your subscriptions: 'הערוץ נמחק מרשימת המינויים שלך'
-  Removed subscription from {count} other channel(s): 'הוסר מינוי מ־{count} ערוצים
-    נוספים'
-  Added channel to your subscriptions: 'הערוץ נוסף לרשימת המנויים שלך'
-  Search Channel: 'חיפוש בערוץ'
-  Your search results have returned 0 results: 'לא נמצאו תוצאות'
+  Subscribe: "הרשמה למינוי"
+  Unsubscribe: "ביטול המינוי"
+  Channel has been removed from your subscriptions: "הערוץ נמחק מרשימת המינויים שלך"
+  Removed subscription from {count} other channel(s):
+    "הוסר מינוי מ־{count} ערוצים
+    נוספים"
+  Added channel to your subscriptions: "הערוץ נוסף לרשימת המנויים שלך"
+  Search Channel: "חיפוש בערוץ"
+  Your search results have returned 0 results: "לא נמצאו תוצאות"
   Videos:
-    Videos: 'סרטונים'
-    This channel does not currently have any videos: 'לערוץ זה אין סרטונים כרגע'
+    Videos: "סרטונים"
+    This channel does not currently have any videos: "לערוץ זה אין סרטונים כרגע"
     Sort Types:
-      Newest: 'הכי חדשים'
-      Oldest: 'הכי ישנים'
-      Most Popular: 'הכי פופולריים'
+      Newest: "הכי חדשים"
+      Oldest: "הכי ישנים"
+      Most Popular: "הכי פופולריים"
   Playlists:
-    Playlists: 'רשימות נגינה'
-    This channel does not currently have any playlists: 'לערוץ זה אין רשימות נגינה
-      כרגע'
+    Playlists: "רשימות נגינה"
+    This channel does not currently have any playlists:
+      "לערוץ זה אין רשימות נגינה
+      כרגע"
     Sort Types:
-      Last Video Added: 'הסרטון האחרון שנוסף'
-      Newest: 'הכי חדשות'
-      Oldest: 'הכי ישנות'
+      Last Video Added: "הסרטון האחרון שנוסף"
+      Newest: "הכי חדשות"
+      Oldest: "הכי ישנות"
   About:
-    About: 'על אודות'
-    Channel Description: 'תיאור הערוץ'
-    Featured Channels: 'ערוצים מומלצים'
+    About: "על אודות"
+    Channel Description: "תיאור הערוץ"
+    Featured Channels: "ערוצים מומלצים"
     Tags:
       Tags: תגיות
       Search for: חיפוש אחר „{tag}”
@@ -794,20 +858,23 @@ Channel:
   This channel does not allow searching: הערוץ הזה לא מאפשר חיפוש
   Channel Tabs: לשוניות ערוצים
   This channel does not exist: הערוץ הזה לא קיים
-  This channel is age-restricted and currently cannot be viewed in FreeTube.: הערוץ
+  This channel is age-restricted and currently cannot be viewed in FreeTube.:
+    הערוץ
     מוגבל לפי גיל וכרגע אי אפשר לצפות בו ב־FreeTube.
   Posts:
     This channel currently does not have any posts: אין רשומות בערוץ הזה כרגע
-    votes: '{votes} הצבעות'
+    votes: "{votes} הצבעות"
     Reveal Answers: חשיפת התשובות
     Hide Answers: הסתרת התשובות
     View Full Post: צפה בפוסט המלא
-    Viewing Posts Only Supported By Invidious: צפייה בפוסטים מתאפשרת רק באמצעות Invidious.
+    Viewing Posts Only Supported By Invidious:
+      צפייה בפוסטים מתאפשרת רק באמצעות Invidious.
       עבור ללשונית הקהילה של הערוץ כדי לצפות בתוכן שם ללא Invidious.
     Video hidden by FreeTube: סרטון מוסתר על ידי FreeTube
   Live:
     Live: חי
-    This channel does not currently have any live streams: לערוץ הזה אין שידורים חיים
+    This channel does not currently have any live streams:
+      לערוץ הזה אין שידורים חיים
       כרגע
   Shorts:
     This channel does not currently have any shorts: אין כרגע Shorts בערוץ הזה
@@ -824,41 +891,44 @@ Channel:
     Courses: קורסים
     This channel does not currently have any courses: ערוץ זה אינו כולל כרגע קורסים.
 Video:
-  Mark As Watched: 'סימון כנצפה'
-  Remove From History: 'הסרה מהיסטוריית הצפייה'
-  Video has been marked as watched: 'הסרטון סומן כנצפה'
-  Video has been removed from your history: 'הסרטון נמחק מהיסטוריית הצפייה שלך'
-  Open in YouTube: 'פתיחה ב־YouTube'
-  Copy YouTube Link: 'העתקת קישור ל־YouTube'
-  Open YouTube Embedded Player: 'פתיחה בנגן המוטמע של YouTube'
-  Copy YouTube Embedded Player Link: 'העתקת קישור לנגן המוטמע של YouTube'
-  Open in Invidious: 'פתיחה ב־Invidious'
-  Copy Invidious Link: 'העתקת קישור ל־Invidious'
-  Views: 'צפיות'
-  Loop Playlist: 'ניגון רשימת נגינה במחזוריות'
-  Shuffle Playlist: 'ערבוב רשימת הנגינה'
-  Reverse Playlist: 'נגינת רשימת הנגינה בסדר הפוך'
-  Play Next Video: 'נגינת הסרטון הבא'
-  Play Previous Video: 'נגינת הסרטון הקודם'
+  Mark As Watched: "סימון כנצפה"
+  Remove From History: "הסרה מהיסטוריית הצפייה"
+  Video has been marked as watched: "הסרטון סומן כנצפה"
+  Video has been removed from your history: "הסרטון נמחק מהיסטוריית הצפייה שלך"
+  Open in YouTube: "פתיחה ב־YouTube"
+  Copy YouTube Link: "העתקת קישור ל־YouTube"
+  Open YouTube Embedded Player: "פתיחה בנגן המוטמע של YouTube"
+  Copy YouTube Embedded Player Link: "העתקת קישור לנגן המוטמע של YouTube"
+  Open in Invidious: "פתיחה ב־Invidious"
+  Copy Invidious Link: "העתקת קישור ל־Invidious"
+  Views: "צפיות"
+  Loop Playlist: "ניגון רשימת נגינה במחזוריות"
+  Shuffle Playlist: "ערבוב רשימת הנגינה"
+  Reverse Playlist: "נגינת רשימת הנגינה בסדר הפוך"
+  Play Next Video: "נגינת הסרטון הבא"
+  Play Previous Video: "נגינת הסרטון הקודם"
   # Context is "X People Watching"
-  Watched: 'נצפה'
-  Autoplay: 'ניגון אוטומטי'
-  Starting soon, please refresh the page to check again: 'מתחילים בקרוב, נא לרענן
-    את העמוד בשביל לבדוק שוב'
+  Watched: "נצפה"
+  Autoplay: "ניגון אוטומטי"
+  Starting soon, please refresh the page to check again:
+    "מתחילים בקרוב, נא לרענן
+    את העמוד בשביל לבדוק שוב"
   # As in a Live Video
-  Live: 'שידור חי'
-  Live Now: 'בשידור חי'
-  Live Chat: 'צ׳אט'
-  Enable Live Chat: 'הפעלת צ׳אט'
-  Live Chat is currently not supported in this build.: 'הצ׳אט כרגע לא נתמך בגרסה זו.'
-  Live chat is enabled. Chat messages will appear here once sent.: 'הצ׳אט מופעל. ההודעות
-    תופענה פה כאשר תישלחנה.'
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': 'מנגנון
-    הצ׳אט כרגע לא נתמך ע״י ה־API של Invidious. דרוש חיבור ישיר ל־YouTube.'
+  Live: "שידור חי"
+  Live Now: "בשידור חי"
+  Live Chat: "צ׳אט"
+  Enable Live Chat: "הפעלת צ׳אט"
+  Live Chat is currently not supported in this build.: "הצ׳אט כרגע לא נתמך בגרסה זו."
+  Live chat is enabled. Chat messages will appear here once sent.:
+    "הצ׳אט מופעל. ההודעות
+    תופענה פה כאשר תישלחנה."
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.":
+    "מנגנון
+    הצ׳אט כרגע לא נתמך ע״י ה־API של Invidious. דרוש חיבור ישיר ל־YouTube."
   Published:
     In less than a minute: עוד פחות מדקה
-  Published on: 'פורסם'
-#& Videos
+  Published on: "פורסם"
+  #& Videos
   audio only: שמע בלבד
   video only: סרטון בלבד
   Download Video: להוריד סרטון
@@ -879,13 +949,14 @@ Video:
     intro: פתיח
     music offtopic: מוזיקה - לא בהקשר
     filler: ממלא מקום
+    hook: Hook
     recap: סיכום
   External Player:
     video: סרטון
     playlist: רשימת נגינה
     OpenInTemplate: פתיחה בתוך {externalPlayer}
-    OpeningTemplate: '{videoOrPlaylist} נפתח ב־{externalPlayer}…'
-    UnsupportedActionTemplate: 'ב־{externalPlayer} אין תמיכה בפעולה: {action}'
+    OpeningTemplate: "{videoOrPlaylist} נפתח ב־{externalPlayer}…"
+    UnsupportedActionTemplate: "ב־{externalPlayer} אין תמיכה בפעולה: {action}"
     Unsupported Actions:
       opening playlists: פתיחת רשימות נגינה
       setting a playback rate: הגדרת מהירות נגינה
@@ -893,13 +964,15 @@ Video:
       reversing playlists: היפוך סדר רשימות נגינה
       shuffling playlists: ערבוב רשימות נגינה
       looping playlists: לולאה על רשימות נגינה
-      opening specific video in a playlist (falling back to opening the video): פתיחת
+      opening specific video in a playlist (falling back to opening the video):
+        פתיחת
         סרטון מסוים ברשימת נגינה (ייסוג לפתיחת הסרטון)
   Premieres: בכורות
   Scroll to Bottom: גלילה לתחתית
   Show Super Chat Comment: הצגת הערת סופר צ׳אט
   Upcoming: בקרוב
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': הצ׳אט
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.":
+    הצ׳אט
     לא זמין לשידור הזה. יכול להיות שהוא הושבת על ידי המעלה.
   Player:
     Theatre Mode: מצב תיאטרון
@@ -911,23 +984,25 @@ Video:
     Take Screenshot: לעשות צילום מסך
     Show Stats: הצג נתונים
     Stats:
-      Video ID: 'ID סרטון: {videoId}'
-      Resolution: 'רזולוציה: {height}‎‏x‏{width}@{frameRate}'
+      Video ID: "ID סרטון: {videoId}"
+      Resolution: "רזולוציה: {height}‎‏x‏{width}@{frameRate}"
       Stats: נתונים
-      Media Formats: 'פורמטים מדיה: {formats}'
-      Player Dimensions: 'ממדי הנגן: {height}x‏{width}'
-      Bitrate: 'קצב סיביות: {bitrate} קסל״ש'
-      Buffered: 'מטופל: %{bufferedPercentage}‏‏‎‏‏‏‏‏'
-      Volume: 'עוצמת קול: %{volumePercentage}'
-      Bandwidth: 'רוחב פס: kbps ‏‏‏‏‎‎‎{bandwidth}‏‎'
-      Dropped Frames / Total Frames: 'פריימים שנפלו: {droppedFrames} / פריימים כולל:
-        {totalFrames}'
-      CodecAudio: 'קודק: {audioCodec} ({audioItag})'
-      CodecsVideoAudio: 'קודקים: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})'
-      CodecsVideoAudioNoItags: 'קודקים: {videoCodec} / {audioCodec}'
+      Media Formats: "פורמטים מדיה: {formats}"
+      Player Dimensions: "ממדי הנגן: {height}x‏{width}"
+      Bitrate: "קצב סיביות: {bitrate} קסל״ש"
+      Buffered: "מטופל: %{bufferedPercentage}‏‏‎‏‏‏‏‏"
+      Volume: "עוצמת קול: %{volumePercentage}"
+      Bandwidth: "רוחב פס: kbps ‏‏‏‏‎‎‎{bandwidth}‏‎"
+      Dropped Frames / Total Frames:
+        "פריימים שנפלו: {droppedFrames} / פריימים כולל:
+        {totalFrames}"
+      CodecAudio: "קודק: {audioCodec} ({audioItag})"
+      CodecsVideoAudio: "קודקים: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})"
+      CodecsVideoAudioNoItags: "קודקים: {videoCodec} / {audioCodec}"
     Hide Stats: הסתר נתונים
     You appear to be offline: נראה שהחיבור שלך נקטע.
-    Playback will resume automatically when your connection comes back: הפלייבק יחודש
+    Playback will resume automatically when your connection comes back:
+      הפלייבק יחודש
       אוטומטית כאשר החיבור שלך יחזור.
     Skipped segment: דילגתי על {segmentCategory}
     Autoplay is off: הפעלה אוטומטית כבויה
@@ -935,30 +1010,34 @@ Video:
   Hide Channel: הסתר ערוץ
   Unhide Channel: הצג ערוץ
   More Options: אפשרויות נוספות
-  IP block: YouTube חסמו את כתובת ה־IP לצפייה בסרטונים. נא לנסות לעבור ל־VPN או למתווך
+  IP block:
+    YouTube חסמו את כתובת ה־IP לצפייה בסרטונים. נא לנסות לעבור ל־VPN או למתווך
     אחרים.
-  MembersOnly: אי אפשר לצפות בסרטונים לחברים בלבד עם FreeTube כיוון שהם דורשים כניסה
+  MembersOnly:
+    אי אפשר לצפות בסרטונים לחברים בלבד עם FreeTube כיוון שהם דורשים כניסה
     ל־Google וחברות בתשלום לערוץ של מי שהעלה.
-  AgeRestricted: אי אפשר לצפות בסרטונים שמוגבלים בגיל עם FreeTube כיוון שהם דורשים
+  AgeRestricted:
+    אי אפשר לצפות בסרטונים שמוגבלים בגיל עם FreeTube כיוון שהם דורשים
     כניסה עם Google ושימוש בחשבון YouTube עם גיל מאומת.
   Unlisted: לא מופיע
   DeArrow:
     Show Modified Details: הצגת פרטים לאחר שינוי
     Show Original Details: הצגת פרטים מקוריים
-#& Playlists
+  #& Playlists
   Save Watched Progress: שמור התקדמות נצפית
-  DRMProtected: סרטונים המוגנים ב-DRM אינם יכולים להתנגן ב-FreeTube, מכיוון שהם דורשים
+  DRMProtected:
+    סרטונים המוגנים ב-DRM אינם יכולים להתנגן ב-FreeTube, מכיוון שהם דורשים
     רכיבים סגורים ובעלים. אם אתה רוצה לצפות בסרטון הזה, אנא צפה בו באתר הרשמי של YouTube
     בדפדפן אינטרנט עם תמיכה ב-DRM.
   Watched Progress Saved: התקדמות שנשמרה נצפתה
 Playlist:
   #& About
-  View Full Playlist: 'צפייה ברשימת הנגינה המלאה'
-  Last Updated On: 'עודכן לאחרונה ב־'
+  View Full Playlist: "צפייה ברשימת הנגינה המלאה"
+  Last Updated On: "עודכן לאחרונה ב־"
 
-# On Video Watch Page
-#* Published
-#& Views
+  # On Video Watch Page
+  #* Published
+  #& Views
   Playlist: רשימת נגינה
   Sort By:
     AuthorDescending: יוצר (ת-א)
@@ -973,44 +1052,45 @@ Playlist:
     PublishedNewest: המאמרים החדשים ביותר קודם
     PublishedOldest: הראשון שפורסם ראשון
 Change Format:
-  Change Media Formats: 'שינוי תסדירי המדיה'
-  Use Dash Formats: 'שימוש בתסדירי DASH'
-  Use Legacy Formats: 'שימוש בתסדירים המיושנים'
-  Use Audio Formats: 'שימוש בתסדירי שמע'
-  Dash formats are not available for this video: 'לא קיימים תסדירי DASH לסרטון הזה'
-  Audio formats are not available for this video: 'לא קיימים תסדירי שמע לסרטון הזה'
-  Legacy formats are not available for this video: פורמטים ישנים אינם זמינים לסרטון
+  Change Media Formats: "שינוי תסדירי המדיה"
+  Use Dash Formats: "שימוש בתסדירי DASH"
+  Use Legacy Formats: "שימוש בתסדירים המיושנים"
+  Use Audio Formats: "שימוש בתסדירי שמע"
+  Dash formats are not available for this video: "לא קיימים תסדירי DASH לסרטון הזה"
+  Audio formats are not available for this video: "לא קיימים תסדירי שמע לסרטון הזה"
+  Legacy formats are not available for this video:
+    פורמטים ישנים אינם זמינים לסרטון
     זה
 Share:
-  Share Video: 'שיתוף הסרטון'
-  Share Playlist: 'שיתוף רשימת נגינה'
-  Include Timestamp: 'לשמור נקודת זמן'
-  Copy Link: 'העתקת קישור'
-  Open Link: 'פתיחת קישור'
-  Copy Embed: 'העתקת הטמעה'
-  Open Embed: 'פתיחת הטמעה'
+  Share Video: "שיתוף הסרטון"
+  Share Playlist: "שיתוף רשימת נגינה"
+  Include Timestamp: "לשמור נקודת זמן"
+  Copy Link: "העתקת קישור"
+  Open Link: "פתיחת קישור"
+  Copy Embed: "העתקת הטמעה"
+  Open Embed: "פתיחת הטמעה"
   # On Click
-  Invidious URL copied to clipboard: 'קישור ל־Invidious הועתק'
-  Invidious Embed URL copied to clipboard: 'קישור הטמעה של Invidious הועתק'
-  YouTube URL copied to clipboard: 'קישור ל־YouTube הועתק'
-  YouTube Embed URL copied to clipboard: 'קישור הטמעה של YouTube הועתק'
+  Invidious URL copied to clipboard: "קישור ל־Invidious הועתק"
+  Invidious Embed URL copied to clipboard: "קישור הטמעה של Invidious הועתק"
+  YouTube URL copied to clipboard: "קישור ל־YouTube הועתק"
+  YouTube Embed URL copied to clipboard: "קישור הטמעה של YouTube הועתק"
   YouTube Channel URL copied to clipboard: כתובת ערוץ ה־YouTube הועתקה ללוח הגזירים
   Invidious Channel URL copied to clipboard: כתובת ערוץ ה־Invidious הועתק ללוח הגזירים
   Share Channel: שיתוף ערוץ
-Mini Player: 'נגן מזערי'
+Mini Player: "נגן מזערי"
 Comments:
-  Comments: 'תגובות'
-  Click to View Comments: 'לחיצה לצפייה בתגובות'
-  Getting comment replies, please wait: 'תשובות לתגובה נטענות, נא להמתין'
-  There are no more comments for this video: 'לסרטון הזה אין תגובות'
-  Hide Comments: 'הסתרת תגובות'
+  Comments: "תגובות"
+  Click to View Comments: "לחיצה לצפייה בתגובות"
+  Getting comment replies, please wait: "תשובות לתגובה נטענות, נא להמתין"
+  There are no more comments for this video: "לסרטון הזה אין תגובות"
+  Hide Comments: "הסתרת תגובות"
   # Context: View 10 Replies, View 1 Reply
-  View: 'צפייה'
-  Hide: 'הסתרה'
-  Replies: 'תשובות'
-  Reply: 'תשובה'
-  There are no comments available for this video: 'לסרטון זה אין תגובות'
-  Load More Comments: 'טעינת תגובות נוספות'
+  View: "צפייה"
+  Hide: "הסתרה"
+  Replies: "תשובות"
+  Reply: "תשובה"
+  There are no comments available for this video: "לסרטון זה אין תגובות"
+  Load More Comments: "טעינת תגובות נוספות"
   Newest first: החדשות ביותר תחילה
   Top comments: תגובות מובילות
   Show More Replies: הצגת תגובות נוספות
@@ -1022,88 +1102,111 @@ Comments:
   Hearted: סומן בלב
   Subscribed: נרשמת
   There are no comments available for this post: אין תגובות זמינות לפוסט זה
-Up Next: 'הסרטון הבא'
+Up Next: "הסרטון הבא"
 
 # Toast Messages
-Local API Error (Click to copy): 'בעיה ב־API המקומי (יש ללחוץ להעתקה)'
-Invidious API Error (Click to copy): 'בעיה ב־API של Invidious (יש ללחוץ להעתקה)'
-Falling back to Invidious API: 'מתבצעת נסיגה ל־API של Invidious'
-Falling back to Local API: 'מתבצעת נסיגה ל־API המקומי'
-This video is unavailable because of missing formats. This can happen due to country unavailability.: 'חסרות
-  תצורות לסרטון הזה. הדבר יכול להיגרם בגלל חוסר זמינות למדינה.'
-Loop is now disabled: 'ניגון בלולאה מושבת'
-Loop is now enabled: 'ניגון בלולאה הופעל'
-Shuffle is now disabled: 'ערבוב מושבת'
-Shuffle is now enabled: 'ערבוב מופעל'
-The playlist has been reversed: 'רשימת נגינה זו התהפכה'
-Playing Next Video: 'הסרטון הבא מתנגן'
-Playing Previous Video: 'הסרטון הקודם מתנגן'
-Canceled next video autoplay: 'ניגון הסרטון הבא אוטומטית בוטל'
-'The playlist has ended. Enable loop to continue playing': 'רשימת הנגינה הסתיימה.  יש
-  להפעיל לולאה כדי להמשיך לנגן'
+Local API Error (Click to copy): "בעיה ב־API המקומי (יש ללחוץ להעתקה)"
+Invidious API Error (Click to copy): "בעיה ב־API של Invidious (יש ללחוץ להעתקה)"
+Falling back to Invidious API: "מתבצעת נסיגה ל־API של Invidious"
+Falling back to Local API: "מתבצעת נסיגה ל־API המקומי"
+This video is unavailable because of missing formats. This can happen due to country unavailability.:
+  "חסרות
+  תצורות לסרטון הזה. הדבר יכול להיגרם בגלל חוסר זמינות למדינה."
+Loop is now disabled: "ניגון בלולאה מושבת"
+Loop is now enabled: "ניגון בלולאה הופעל"
+Shuffle is now disabled: "ערבוב מושבת"
+Shuffle is now enabled: "ערבוב מופעל"
+The playlist has been reversed: "רשימת נגינה זו התהפכה"
+Playing Next Video: "הסרטון הבא מתנגן"
+Playing Previous Video: "הסרטון הקודם מתנגן"
+Canceled next video autoplay: "ניגון הסרטון הבא אוטומטית בוטל"
+"The playlist has ended. Enable loop to continue playing":
+  "רשימת הנגינה הסתיימה.  יש
+  להפעיל לולאה כדי להמשיך לנגן"
 
-Yes: 'כן'
-No: 'לא'
+Yes: "כן"
+No: "לא"
 Tooltips:
   General Settings:
-    Fallback to Non-Preferred Backend on Failure: כאשר ל־API המועדף עליך יש בעיה,
+    Fallback to Non-Preferred Backend on Failure:
+      כאשר ל־API המועדף עליך יש בעיה,
       FreeTube ינסה להשתמש ב־API בעדיפות הנמוכה יותר באופן אוטומטי כשיטת נסיגה כאשר
       האפשרות פעילה.
-    Preferred API Backend: נא לבחור את המנגנון לשימוש FreeTube כדי לקבל נתונים. ה־API
+    Preferred API Backend:
+      נא לבחור את המנגנון לשימוש FreeTube כדי לקבל נתונים. ה־API
       המקומי הוא מחלץ מובנה. ה־API של Invidious דורש התחברות לשרת Invidious.
     Invidious Instance: העותק של Invidious שאליו FreeTube יתחבר לקבלת פניות API.
-    Thumbnail Preference: כל התמונות הממוזערות ברחבי FreeTube יוחלפו בתמונית מתוך
+    Thumbnail Preference:
+      כל התמונות הממוזערות ברחבי FreeTube יוחלפו בתמונית מתוך
       הסרטון, בצורה מטושטשת או מוסתרת במקום התמונה הממוזערת כברירת המחדל.
-    External Link Handling: "נא לבחור את התנהגות ברירת המחדל כשנלחץ קישור שלא ניתן
+    External Link Handling:
+      "נא לבחור את התנהגות ברירת המחדל כשנלחץ קישור שלא ניתן
       לפתוח ב־FreeTube.\nכברירת מחדל FreeTube יפתח את הקישור שנלחץ בדפדפן ברירת המחדל
       שלך.\n"
-    Region for Trending: מגמות אזוריות מאפשרות לך לבחור סרטונים חמים של איזו מדינה
+    Region for Trending:
+      מגמות אזוריות מאפשרות לך לבחור סרטונים חמים של איזו מדינה
       שמעניין אותך לראות.
-    Open Deep Links In New Window: כתובות שמועברות ל־FreeTube, כגון העברת הרחבות דפדפן
+    Open Deep Links In New Window:
+      כתובות שמועברות ל־FreeTube, כגון העברת הרחבות דפדפן
       או ארגומנטים בשורת הפקודה, תיפתחנה בחלון חדש.
   Player Settings:
-    Proxy Videos Through Invidious: יתבצע חיבור ל־Invidious כדי להגיש סרטונים במקום
+    Proxy Videos Through Invidious:
+      יתבצע חיבור ל־Invidious כדי להגיש סרטונים במקום
       להתחבר ישירות ל־YouTube.
-    Default Video Format: קביעת התסדירים בעת ניגון סרטונים. תסדירי DASH יכולים להתנגן
+    Default Video Format:
+      קביעת התסדירים בעת ניגון סרטונים. תסדירי DASH יכולים להתנגן
       באיכויות גבוהות יותר. התסדירים המיושנים מוגבלים ל־360 פיקסלים לכל היותר אך משתמשים
       בפחות רוחב פס. תסדירי שמע הם הזרמות של שמע בלבד.
-    Scroll Playback Rate Over Video Player: כאשר הסמן מעל הסרטון, יש ללחוץ ולהחזיק
+    Scroll Playback Rate Over Video Player:
+      כאשר הסמן מעל הסרטון, יש ללחוץ ולהחזיק
       את מקש ה־Control (או Command ב־Mac) ולגלול עם גלגלת העכבר קדימה או אחורה כדי
       לשלוט בקצב הנגינה. לחיצה והחזקה של מקש Control (או Command ב־Mac) ולחיצה על
       הכפתור השמאלי בעכבר מחזירה במהירות לקצב הנגינה כברירת מחדל (1x אלמלא בוצע שינוי
       בהגדרות).
-    Skip by Scrolling Over Video Player: ניתן להשתמש בגלגלת כדי לדלג בתוך הסרטון,
+    Skip by Scrolling Over Video Player:
+      ניתן להשתמש בגלגלת כדי לדלג בתוך הסרטון,
       כמו ב־MPV.
   Subscription Settings:
-    Fetch Feeds from RSS: כאשר זה מופעל, FreeTube ישתמש ב-RSS במקום בשיטה המוגדרת
+    Fetch Feeds from RSS:
+      כאשר זה מופעל, FreeTube ישתמש ב-RSS במקום בשיטה המוגדרת
       כברירת מחדל כדי לתפוס את זרם המנויים שלך. RSS מהיר יותר ומונע חסימת IP, אך אינו
       מספק מידע מסוים כמו משך הווידאו, מצב חי או פוסטים
-    Fetch Automatically: כאשר האפשרות מופעלת, FreeTube ימשוך אוטומטית את רשימת המנויים
+    Fetch Automatically:
+      כאשר האפשרות מופעלת, FreeTube ימשוך אוטומטית את רשימת המנויים
       שלך בעת הפעלת התוכנה ובפתיחת חלון חדש.
   External Player Settings:
-    DefaultCustomArgumentsTemplate: '(ברירת מחדל: ‚{defaultCustomArguments}’)'
-    Ignore Warnings: 'להשבית אזהרות כאשר הנגן החיצוני הנוכחי לא תומך בפעולה הנוכחית
-      (למשל: היפוך רשימת נגינה וכו׳).'
-    External Player: בחירה בנגן חיצוני תציג סמל, לפתיחת הווידאו (רשימת הנגינה אם יש
+    DefaultCustomArgumentsTemplate: "(ברירת מחדל: ‚{defaultCustomArguments}’)"
+    Ignore Warnings:
+      "להשבית אזהרות כאשר הנגן החיצוני הנוכחי לא תומך בפעולה הנוכחית
+      (למשל: היפוך רשימת נגינה וכו׳)."
+    External Player:
+      בחירה בנגן חיצוני תציג סמל, לפתיחת הווידאו (רשימת הנגינה אם יש
       תמיכה) בנגן חיצוני, על גבי התמונה הממוזערת. אזהרה, הגדרות Invidious לא משפיעות
       על נגנים חיצוניים.
-    Custom External Player Executable: כברירת מחדל FreeTube יניח שהנגן החיצוני הנבחר
+    Custom External Player Executable:
+      כברירת מחדל FreeTube יניח שהנגן החיצוני הנבחר
       נגיש דרך משתנה הסביבה PATH. במקרה הצורך, ניתן להגדיר כאן נתיב משלך.
-    Custom External Player Arguments: ארגומנטים כלשהם משלך לשורת הפקודה להעברה הלאה
+    Custom External Player Arguments:
+      ארגומנטים כלשהם משלך לשורת הפקודה להעברה הלאה
       לנגן החיצוני.
-    Ignore Default Arguments: אל תשלח אף ארגומנט סטנדרטי לנגן החיצוני, מלבד כתובת
+    Ignore Default Arguments:
+      אל תשלח אף ארגומנט סטנדרטי לנגן החיצוני, מלבד כתובת
       הסרטון (למשל, קצב הפלייבק, כתובת הרשימה, וכו'). ארגומנטים מותאמים ימשיכו להיות
       מועברים.
   Experimental Settings:
-    Replace HTTP Cache: משבית את מטמון ה־HTTP מבוסס הכונן ומפעיל מטמון תמונות מותאם
+    Replace HTTP Cache:
+      משבית את מטמון ה־HTTP מבוסס הכונן ומפעיל מטמון תמונות מותאם
       אישית בזיכרון. יגדיל את צריכת הזיכרון (RAM).
   Distraction Free Settings:
-    Hide Channels: יש למלא את שם או מזהה הערוץ כדי להסתיר את כל הסרטונים, רשימות הנגינה
+    Hide Channels:
+      יש למלא את שם או מזהה הערוץ כדי להסתיר את כל הסרטונים, רשימות הנגינה
       ואת הערוץ עצמו כך שלא יופיע בחיפוש, במובילים, בנפוצים ביותר או במומלצים. שם
       הערוץ שמילאת צריך להיות תואם במלואו ותואם מבחינת רישיות (אותיות גדולות/קטנות).
-    Hide Subscriptions Live: הגדרה זו נדרסת על ידי ההגדרה הכללית „{appWideSetting}”,
+    Hide Subscriptions Live:
+      הגדרה זו נדרסת על ידי ההגדרה הכללית „{appWideSetting}”,
       בסעיף „{subsection}” שב„{settingsSection}”
-    Hide Videos and Playlists Containing Text: הכנס מילה, חלק ממילה או ביטוי (ללא
+    Hide Videos and Playlists Containing Text:
+      הכנס מילה, חלק ממילה או ביטוי (ללא
       הבחנה בין אותיות גדולות וקטנות) כדי להסתיר את כל הסרטונים והרשימות שבשמם המקורי
       מופיע הביטוי, בכל FreeTube, למעט ההיסטוריה, הרשימות שלך וסרטונים בתוך רשימות.
   SponsorBlock Settings:
@@ -1115,17 +1218,21 @@ Search Bar:
   Clear Input: פינוי הקלט
   Remove: הסרה
 Are you sure you want to open this link?: לפתוח את הקישור הזה?
-Unknown YouTube url type, cannot be opened in app: סוג כתובת לא ידוע ל־YouTube, לא
+Unknown YouTube url type, cannot be opened in app:
+  סוג כתובת לא ידוע ל־YouTube, לא
   ניתן לפתיחה ביישום
-Default Invidious instance has been set to {instance}: עותק Invidious שהוגדר כברירת
+Default Invidious instance has been set to {instance}:
+  עותק Invidious שהוגדר כברירת
   מחדל הוא {instance}
 Default Invidious instance has been cleared: נוקתה העדפת עותק ברירת המחדל של Invidious
-External link opening has been disabled in the general settings: פתיחת הקישורים החיצוניים
+External link opening has been disabled in the general settings:
+  פתיחת הקישורים החיצוניים
   מושבתת בהגדרות הכלליות
 Downloading failed: אירעה שגיאה בהורדת "{videoTitle}"
-Starting download: 'ההורדה של „{videoTitle}” החלה'
-Downloading has completed: 'ההורדה של „{videoTitle}” הסתיימה'
-Playing Next Video Interval: הסרטון הבא יתחיל מייד. לחיצה לביטול. | הסרטון הבא יתנגן
+Starting download: "ההורדה של „{videoTitle}” החלה"
+Downloading has completed: "ההורדה של „{videoTitle}” הסתיימה"
+Playing Next Video Interval:
+  הסרטון הבא יתחיל מייד. לחיצה לביטול. | הסרטון הבא יתנגן
   בעוד שנייה. לחיצה לביטול. | הסרטון הבא יתנגן בעוד {nextVideoInterval} שניות. לחיצה
   לביטול.
 Screenshot Success: צילום המסך נשמר
@@ -1134,20 +1241,23 @@ New Window: חלון חדש
 Channels:
   Search bar placeholder: חיפוש ערוצים
   Empty: רשימת הערוצים שלך ריקה כרגע.
-  Count: '{number} ערוצים נמצאו.'
+  Count: "{number} ערוצים נמצאו."
   Channels: ערוצים
   Title: רשימת ערוצים
   Unsubscribe Prompt: לבטל את המינוי על „{channelName}”?
 Chapters:
-  'Chapters list hidden, current chapter: {chapterName}': 'רשימת הפרקים מוסתרת, הפרק
-    הנוכחי: {chapterName}'
+  "Chapters list hidden, current chapter: {chapterName}":
+    "רשימת הפרקים מוסתרת, הפרק
+    הנוכחי: {chapterName}"
   Chapters: פרקים
-  'Chapters list visible, current chapter: {chapterName}': 'רשימת הפרקים גלויה, הפרק
-    הנוכחי: {chapterName}'
+  "Chapters list visible, current chapter: {chapterName}":
+    "רשימת הפרקים גלויה, הפרק
+    הנוכחי: {chapterName}"
   Key Moments: רגעי שיא
 Clipboard:
   Copy failed: ההעתקה ללוח הגזירים נכשלה
-  Cannot access clipboard without a secure connection: לא ניתן לגשת ללוח הגזירים ללא
+  Cannot access clipboard without a secure connection:
+    לא ניתן לגשת ללוח הגזירים ללא
     חיבור מאובטח
 Preferences: העדפות
 Ok: אישור
@@ -1168,7 +1278,7 @@ Search Listing:
     3D: תלת־ממד
 Search character limit: שאילתת החיפוש חורגת ממגבלת התווים {searchCharacterLimit}
 Feed:
-  Feed Last Updated: 'הערוץ {feedName} התעדכן לאחרונה: {date}'
+  Feed Last Updated: "הערוץ {feedName} התעדכן לאחרונה: {date}"
   Refresh Feed: רענון {subscriptionName}
 Age Restricted:
   This video is age restricted: הסרטון הזה מוגבל
@@ -1180,10 +1290,11 @@ Cancel: ביטול
 checkmark: ✓
 Tag already exists: התגית „{tagName}” כבר קיימת
 Moments Ago: לפני מס׳ רגעים
-Display Label: '{label}:‏ {value}'
-Channel Unhidden: '{channel} הוסר ממסנן ערוצים'
-Channel Hidden: '{channel} נוסף למסנן ערוצים'
-Trimmed input must be at least N characters long: הקלט המקוצץ חייב להיות באורך של
+Display Label: "{label}:‏ {value}"
+Channel Unhidden: "{channel} הוסר ממסנן ערוצים"
+Channel Hidden: "{channel} נוסף למסנן ערוצים"
+Trimmed input must be at least N characters long:
+  הקלט המקוצץ חייב להיות באורך של
   לפחות תו אחד | הקלט המקוצץ חייב להיות באורך של לפחות {length} תווים
 Keys:
   arrowright: חץ ימינה
@@ -1197,11 +1308,12 @@ Keys:
   shift: משמרת
 Right-click or hold to see history: לחיצה ימנית או החזקה כדי לראות היסטוריה
 shortcutJoinOperator: +
-KeyboardShortcutTemplate: '{label} ({shortcut})'
+KeyboardShortcutTemplate: "{label} ({shortcut})"
 Description:
   Collapse Description: להציג פחות
   Expand Description: …עוד
-Autoplay Interruption Timer: ניגון אוטומטי בוטל עקב {autoplayInterruptionIntervalHours}
+Autoplay Interruption Timer:
+  ניגון אוטומטי בוטל עקב {autoplayInterruptionIntervalHours}
   שעות של חוסר פעילות
 KeyboardShortcutPrompt:
   Focus Search: התמקדות על סרגל החיפוש
@@ -1229,13 +1341,14 @@ KeyboardShortcutPrompt:
   Small Fast Forward: קדימה X שניות בהתבסס על מרווח ההקדמה וקצב ההפעלה הנוכחי של הווידאו
   Sections:
     Video:
-      Playback: 'וידאו: השמעה'
-      General: 'וידאו: כללי'
+      Playback: "וידאו: השמעה"
+      General: "וידאו: כללי"
     App:
-      General: 'אפליקציה: כללי'
-      Situational: 'אפליקציה: מצבית'
+      General: "אפליקציה: כללי"
+      Situational: "אפליקציה: מצבית"
   Navigate to Settings: נווטו לדף ההגדרות
-  Small Rewind: חזרה אחורה ב־X שניות בהתבסס על מרווח החזרה ואחוז הנגינה הנוכחי של
+  Small Rewind:
+    חזרה אחורה ב־X שניות בהתבסס על מרווח החזרה ואחוז הנגינה הנוכחי של
     הסרטון
   Play: הפעל/השהה
   Decrease Video Speed: הפחתת מהירות הווידאו בהתאם לטווח קצב ההפעלה של הווידאו

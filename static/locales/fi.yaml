@@ -1,31 +1,31 @@
 # Webkit Menu Bar
-File: 'Tiedosto'
-Quit: 'Lopeta'
-Edit: 'Muokkaa'
-Undo: 'Kumoa'
-Redo: 'Tee uudelleen'
-Cut: 'Leikkaa'
-Copy: 'Kopioi'
-Paste: 'Liitä'
-Delete: 'Poista'
-Select all: 'Valitse kaikki'
-Reload: 'Lataa uudelleen'
-Force Reload: 'Pakota uudelleenlataus'
-Toggle Developer Tools: 'Kehittäjän työkalut päällä/pois'
-Actual size: 'Todellinen koko'
-Zoom in: 'Lähennä'
-Zoom out: 'Loitonna'
-Toggle fullscreen: 'Vaihda koko näyttön tilaan'
-Window: 'Ikkuna'
-Minimize: 'Pienennä'
-Close: 'Sulje'
-Back: 'Takaisin'
-Forward: 'Eteenpäin'
+File: "Tiedosto"
+Quit: "Lopeta"
+Edit: "Muokkaa"
+Undo: "Kumoa"
+Redo: "Tee uudelleen"
+Cut: "Leikkaa"
+Copy: "Kopioi"
+Paste: "Liitä"
+Delete: "Poista"
+Select all: "Valitse kaikki"
+Reload: "Lataa uudelleen"
+Force Reload: "Pakota uudelleenlataus"
+Toggle Developer Tools: "Kehittäjän työkalut päällä/pois"
+Actual size: "Todellinen koko"
+Zoom in: "Lähennä"
+Zoom out: "Loitonna"
+Toggle fullscreen: "Vaihda koko näyttön tilaan"
+Window: "Ikkuna"
+Minimize: "Pienennä"
+Close: "Sulje"
+Back: "Takaisin"
+Forward: "Eteenpäin"
 
 # Global
 # Anything shared among components / views should be put here
 Global:
-  Videos: 'Videot'
+  Videos: "Videot"
   Shorts: Shortit
   Live: Livenä
   Posts: Postaukset
@@ -36,44 +36,45 @@ Global:
     View Count: 1 katselukerta | {count} katselukertaa
     Watching Count: 1 katsoja | {count} katsojaa
     Channel Count: 1 kanava | {count} kanavaa
-# Search Bar
+    # Search Bar
     Like Count: 1 tykkäys | {count} tykkäystä
     Comment Count: 1 kommentti | {count} kommenttia
-Search / Go to URL: 'Etsi / Mene osoitteeseen'
+Search / Go to URL:
+  "Etsi / Mene osoitteeseen"
   # In Filter Button
 Search Filters:
-  Search Filters: 'Hakusuodattimet'
+  Search Filters: "Hakusuodattimet"
   Sort By:
-    Most Relevant: 'Osuvin'
-    Rating: 'Arvio'
-    Upload Date: 'Latauspäivämäärä'
-    View Count: 'Näyttökerrat'
+    Most Relevant: "Osuvin"
+    Rating: "Arvio"
+    Upload Date: "Latauspäivämäärä"
+    View Count: "Näyttökerrat"
   Time:
-    Time: 'Aika'
-    Any Time: 'Milloin tahansa'
-    Last Hour: 'Viime tunti'
-    Today: 'Tänään'
-    This Week: 'Tällä viikolla'
-    This Month: 'Tässä kuussa'
-    This Year: 'Tänä vuonna'
+    Time: "Aika"
+    Any Time: "Milloin tahansa"
+    Last Hour: "Viime tunti"
+    Today: "Tänään"
+    This Week: "Tällä viikolla"
+    This Month: "Tässä kuussa"
+    This Year: "Tänä vuonna"
   Type:
-    Type: 'Luokka'
-    All Types: 'Kaikki luokat'
-    Videos: 'Videot'
-    Channels: 'Kanavat'
+    Type: "Luokka"
+    All Types: "Kaikki luokat"
+    Videos: "Videot"
+    Channels: "Kanavat"
     #& Playlists
     Movies: Elokuvat
   Duration:
-    Duration: 'Kesto'
-    All Durations: 'Kaikki kestot'
-    Short (< 4 minutes): 'Lyhyt (alle 4 minuuttia)'
-    Long (> 20 minutes): 'Pitkä (yli 20 minuuttia)'
-  # On Search Page
+    Duration: "Kesto"
+    All Durations: "Kaikki kestot"
+    Short (< 4 minutes): "Lyhyt (alle 4 minuuttia)"
+    Long (> 20 minutes): "Pitkä (yli 20 minuuttia)"
+    # On Search Page
     Medium (4 - 20 minutes): Keskikokoinen (4 - 20 minuuttia)
-  Search Results: 'Hakutulokset'
-  Fetching results. Please wait: 'Haetaan tuloksia. Odota hetki'
-  Fetch more results: 'Hae lisää tuloksia'
-# Sidebar
+  Search Results: "Hakutulokset"
+  Fetching results. Please wait: "Haetaan tuloksia. Odota hetki"
+  Fetch more results: "Hae lisää tuloksia"
+  # Sidebar
   There are no more results for this search: Ei lisää tuloksia tällä haulla
   Features:
     Subtitles: Teksitykset
@@ -89,9 +90,9 @@ Search Filters:
     360 Video: 360 Video
   Clear Filters: Tyhjennä suodattimet
 Subscriptions:
-    # On Subscriptions Page
-  Subscriptions: 'Tilaukset'
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': 'Sinulla ei juuri nyt ole tilauksia. Tilaa kanavia nähdäksesi ne täällä.'
+  # On Subscriptions Page
+  Subscriptions: "Tilaukset"
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.": "Sinulla ei juuri nyt ole tilauksia. Tilaa kanavia nähdäksesi ne täällä."
   This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: Tällä profiililla on paljon tilauksia.  Pakotetaan RSS nopeuden rajoittamisen välttämiseksi
   Load More Videos: Lataa lisää videoita
   Error Channels: Kanavat, joissa on virheitä
@@ -102,16 +103,16 @@ Subscriptions:
   Load More Posts: Lataa lisää julkaisuja
   Empty Posts: Tilaamillasi kanavilla ei tällä hetkellä ole julkaisuja.
 Trending:
-  Trending: 'Nousussa'
+  Trending: "Nousussa"
   Trending Tabs: Nousussa olevat välilehdet
   Movies: Elokuvat
   Gaming: Pelaaminen
   Music: Musiikki
   Default: Oletus
-Most Popular: 'Suosituimmat'
-Playlists: 'Soittolistat'
+Most Popular: "Suosituimmat"
+Playlists: "Soittolistat"
 User Playlists:
-  Your Playlists: 'Omat soittolistat'
+  Your Playlists: "Omat soittolistat"
   Search bar placeholder: Etsi soittolistoja
   Empty Search Message: Tällä soittolistalla ei ole hakuasi vastaavia videoita
   Sort By:
@@ -161,7 +162,7 @@ User Playlists:
   Save Changes: Tallenna muutokset
   Cancel: Peruuta
   AddVideoPrompt:
-    N playlists selected: '{playlistCount} valittu'
+    N playlists selected: "{playlistCount} valittu"
     Save: Tallenna
     Toast:
       You haven't selected any playlist yet.: Et ole valinnut yhtäkään soittolistaa.
@@ -171,8 +172,8 @@ User Playlists:
     Search in Playlists: Haku soittolistoista
     Select a playlist to add your N videos to: Valitse soittoluettelo, johon haluat lisätä videosi | Valitse soittoluettelo, johon haluat lisätä {videoCount}-videot
     Allow Adding Duplicate Video(s): Salli päällekkäisten videoid(en) lisääminen
-    "{videoCount}/{totalVideoCount} Videos Will Be Added": '{videoCount}/{totalVideoCount} Videoita lisätään'
-    "{videoCount}/{totalVideoCount} Videos Already Added": '{videoCount}/{totalVideoCount} Jo lisätyt videot'
+    "{videoCount}/{totalVideoCount} Videos Will Be Added": "{videoCount}/{totalVideoCount} Videoita lisätään"
+    "{videoCount}/{totalVideoCount} Videos Already Added": "{videoCount}/{totalVideoCount} Jo lisätyt videot"
   CreatePlaylistPrompt:
     New Playlist Name: Uuden soittolistan nimi
     Create: Luo
@@ -189,14 +190,14 @@ User Playlists:
   Playlists with Matching Videos: Soittolistat, joissa on vastaavia videoita
   Enable Quick Bookmark With This Playlist: Ota nopea kirjanmerkki käyttöön tällä soittolistalla
   Remove Duplicate Videos: Poista päällekkäiset videot
-  TotalTimePlaylist: 'Kokonaisaika: {duration}'
+  TotalTimePlaylist: "Kokonaisaika: {duration}"
   Are you sure you want to remove {playlistItemCount} duplicate videos from this playlist? This cannot be undone: Haluatko varmasti poistaa 1 päällekkäisen videon tästä soittolistasta? Tätä ei voi peruuttaa. | Haluatko varmasti poistaa {playlistItemCount} päällekkäiset videot tästä soittolistasta? Tätä ei voi peruuttaa.
   Are you sure you want to remove {playlistItemCount} watched videos from this playlist? This cannot be undone: Haluatko varmasti poistaa 1 katsotun videon tästä soittolistasta? Tätä ei voi peruuttaa. | Haluatko varmasti poistaa {playlistItemCount} katsotut videot tästä soittolistasta? Tätä ei voi peruuttaa.
   Cannot delete the quick bookmark target playlist.: Pikakirjanmerkin kohdesoittolistaa ei voi poistaa.
 History:
   # On History Page
-  History: 'Historia'
-  Watch History: 'Katseluhistoria'
+  History: "Historia"
+  Watch History: "Katseluhistoria"
   Your history list is currently empty.: Historiasi on tällä hetkellä tyhjä.
   Search bar placeholder: Etsi historiasta
   Empty Search Message: Historiassasi ei ole videoita, jotka vastaavat hakuasi
@@ -205,31 +206,32 @@ History:
   DateNewestHistory: Viimeisimpänä katsottu ensin
 Settings:
   # On Settings Page
-  Settings: 'Asetukset'
+  Settings: "Asetukset"
   General Settings:
-    General Settings: 'Yleistä'
-    Fallback to Non-Preferred Backend on Failure: 'Vikatilanteessa palaa toissijaiseen taustaohjelmaan'
-    Enable Search Suggestions: 'Salli hakuehdotukset'
-    Default Landing Page: 'Oletusaloitussivu'
-    Locale Preference: 'Maa-asetus'
+    General Settings: "Yleistä"
+    Fallback to Non-Preferred Backend on Failure: "Vikatilanteessa palaa toissijaiseen taustaohjelmaan"
+    Enable Search Suggestions: "Salli hakuehdotukset"
+    Default Landing Page: "Oletusaloitussivu"
+    Locale Preference: "Maa-asetus"
     Preferred API Backend:
-      Preferred API Backend: 'Ensisijainen API-taustaohjelma'
-      Local API: 'Paikallinen API'
-      Invidious API: 'Invidious-käyttöliittymä'
+      Preferred API Backend: "Ensisijainen API-taustaohjelma"
+      Local API: "Paikallinen API"
+      Invidious API: "Invidious-käyttöliittymä"
     Video View Type:
-      Video View Type: 'Videonäkymän asettelu'
-      Grid: 'Ruudukko'
-      List: 'Lista'
+      Video View Type: "Videonäkymän asettelu"
+      Grid: "Ruudukko"
+      List: "Lista"
     Thumbnail Preference:
-      Thumbnail Preference: 'Pikkukuvan valinta'
-      Default: 'Oletus'
-      Beginning: 'Alku'
-      Middle: 'Puoliväli'
-      End: 'Loppu'
+      Thumbnail Preference: "Pikkukuvan valinta"
+      Default: "Oletus"
+      Beginning: "Alku"
+      Middle: "Puoliväli"
+      End: "Loppu"
       Hidden: Piilotettu
       Blur: Sumennettu
-    Region for Trending: 'Nousussa-sivun alue'
-        #! List countries
+    Region for Trending:
+      "Nousussa-sivun alue"
+      #! List countries
     Check for Latest Blog Posts: Tarkista tuoreimmat blogimerkinnät
     Check for Updates: Tarkista päivitykset
     View all Invidious instance information: Invidious instancen tiedot
@@ -250,14 +252,14 @@ Settings:
       Tooltip: Lataa lisäsivut ja kommentit automaattisesti.
     Open Deep Links In New Window: Avaa FreeTube uudelleenohjatut URL-osoitteet uudessa ikkunassa
   Theme Settings:
-    Theme Settings: 'Teema'
-    Match Top Bar with Main Color: 'Käytä pääväriä yläpalkissa'
+    Theme Settings: "Teema"
+    Match Top Bar with Main Color: "Käytä pääväriä yläpalkissa"
     Base Theme:
-      Base Theme: 'Perusteema'
-      Black: 'Musta'
-      Dark: 'Tumma'
-      Light: 'Vaalea'
-      Dracula: 'Dracula-teema'
+      Base Theme: "Perusteema"
+      Black: "Musta"
+      Dark: "Tumma"
+      Light: "Vaalea"
+      Dracula: "Dracula-teema"
       System Default: Järjestelmän oletusarvo
       Catppuccin Mocha: Catppuccin Mocha -teema
       Hot Pink: Pinkki
@@ -269,30 +271,30 @@ Settings:
       Gruvbox Dark: Gruvbox Tumma
       Gruvbox Light: Gruvbox Valo
     Main Color Theme:
-      Main Color Theme: 'Pääväriteema'
-      Red: 'Punainen'
-      Pink: 'Vaaleanpunainen'
-      Purple: 'Purppura'
-      Deep Purple: 'Syvä purppura'
-      Indigo: 'Indigonsininen'
-      Blue: 'Sininen'
-      Light Blue: 'Vaaleansininen'
-      Cyan: 'Syaani'
-      Teal: 'Sinivihreä'
-      Green: 'Vihreä'
-      Light Green: 'Vaaleanvihreä'
-      Lime: 'Limenvihreä'
-      Yellow: 'Keltainen'
-      Amber: 'Meripihka'
-      Orange: 'Oranssi'
-      Deep Orange: 'Syvä oranssi'
-      Dracula Cyan: 'Dracula Syaani'
-      Dracula Green: 'Dracula Vihreä'
-      Dracula Orange: 'Dracula Oranssi'
-      Dracula Pink: 'Dracula Vaaleanpunainen'
-      Dracula Purple: 'Dracula Purppura'
-      Dracula Red: 'Dracula Punainen'
-      Dracula Yellow: 'Dracula Keltainen'
+      Main Color Theme: "Pääväriteema"
+      Red: "Punainen"
+      Pink: "Vaaleanpunainen"
+      Purple: "Purppura"
+      Deep Purple: "Syvä purppura"
+      Indigo: "Indigonsininen"
+      Blue: "Sininen"
+      Light Blue: "Vaaleansininen"
+      Cyan: "Syaani"
+      Teal: "Sinivihreä"
+      Green: "Vihreä"
+      Light Green: "Vaaleanvihreä"
+      Lime: "Limenvihreä"
+      Yellow: "Keltainen"
+      Amber: "Meripihka"
+      Orange: "Oranssi"
+      Deep Orange: "Syvä oranssi"
+      Dracula Cyan: "Dracula Syaani"
+      Dracula Green: "Dracula Vihreä"
+      Dracula Orange: "Dracula Oranssi"
+      Dracula Pink: "Dracula Vaaleanpunainen"
+      Dracula Purple: "Dracula Purppura"
+      Dracula Red: "Dracula Punainen"
+      Dracula Yellow: "Dracula Keltainen"
       Catppuccin Mocha Sky: Catppuccin Mocha Sky -teema
       Catppuccin Mocha Teal: Catppuccin Mocha Teal -teema
       Catppuccin Mocha Pink: Catppuccin Mocha Pink -teema
@@ -307,40 +309,41 @@ Settings:
       Catppuccin Mocha Green: Catppuccin Mocha Green -teema
       Catppuccin Mocha Blue: Catppuccin Mocha Blue -teema
       Catppuccin Mocha Lavender: Catppuccin Mocha Lavender -teema
-    Secondary Color Theme: 'Toissijainen väriteema'
-        #* Main Color Theme
+    Secondary Color Theme:
+      "Toissijainen väriteema"
+      #* Main Color Theme
     UI Scale: Käyttöliittymän koko
     Disable Smooth Scrolling: Poista tasainen vieritys käytöstä
     Expand Side Bar by Default: Laajenna sivupalkki oletusarvoisesti
     Hide Side Bar Labels: Piilota sivupalkin nimikkeet
     Hide FreeTube Header Logo: Piilota FreeTube-otsikkologo
   Player Settings:
-    Player Settings: 'Soittimen asetukset'
-    Play Next Video: 'Toista seuraava video'
-    Turn on Subtitles by Default: 'Ota tekstitys käyttöön oletusarvoisesti'
-    Autoplay Videos: 'Toista videot automaattisesti'
-    Proxy Videos Through Invidious: 'Välitä videot Invidiousin kautta'
-    Autoplay Playlists: 'Toista soittolistat automaattisesti'
-    Enable Theatre Mode by Default: 'Ota teatteritila käyttöön oletusarvoisesti'
-    Default Volume: 'Äänenvoimakkuuden oletusarvo'
-    Default Playback Rate: 'Toiston oletusnopeus'
+    Player Settings: "Soittimen asetukset"
+    Play Next Video: "Toista seuraava video"
+    Turn on Subtitles by Default: "Ota tekstitys käyttöön oletusarvoisesti"
+    Autoplay Videos: "Toista videot automaattisesti"
+    Proxy Videos Through Invidious: "Välitä videot Invidiousin kautta"
+    Autoplay Playlists: "Toista soittolistat automaattisesti"
+    Enable Theatre Mode by Default: "Ota teatteritila käyttöön oletusarvoisesti"
+    Default Volume: "Äänenvoimakkuuden oletusarvo"
+    Default Playback Rate: "Toiston oletusnopeus"
     Default Video Format:
-      Default Video Format: 'Videon oletusmuoto'
-      Dash Formats: 'DASH-formaatit'
-      Legacy Formats: 'Vanhat formaatit'
-      Audio Formats: 'Ääniformaatit'
+      Default Video Format: "Videon oletusmuoto"
+      Dash Formats: "DASH-formaatit"
+      Legacy Formats: "Vanhat formaatit"
+      Audio Formats: "Ääniformaatit"
     Default Quality:
-      Default Quality: 'Laadun oletusarvo'
-      Auto: 'Auto'
-      144p: '144p'
-      240p: '240p'
-      360p: '360p'
-      480p: '480p'
-      720p: '720p'
-      1080p: '1080p'
-      1440p: '1440p'
-      4k: '4K'
-      8k: '8K'
+      Default Quality: "Laadun oletusarvo"
+      Auto: "Auto"
+      144p: "144p"
+      240p: "240p"
+      360p: "360p"
+      480p: "480p"
+      720p: "720p"
+      1080p: "1080p"
+      1440p: "1440p"
+      4k: "4K"
+      8k: "8K"
     Next Video Interval: Seuraavan videon väli
     Display Play Button In Video Player: Näytä toista-nappula videotoistimessa
     Scroll Volume Over Video Player: Säädä äänenvoimakkuutta vierittämällä videon päällä
@@ -363,10 +366,10 @@ Settings:
     Enter Fullscreen on Display Rotate: Siirry koko näytön tilaan näyttöä kiertäessä
     Skip by Scrolling Over Video Player: Ohita vierittämällä videosoittimen yli
   Subscription Settings:
-    Subscription Settings: 'Tilausasetukset'
+    Subscription Settings: "Tilausasetukset"
     Fetch Feeds from RSS: Nouda RSS-syöte
     Fetch Automatically: Nouda syöte automaattisesti
-    'Limit the number of videos displayed for each channel': Rajoita kanavilta näytettyjen videoiden määrää
+    "Limit the number of videos displayed for each channel": Rajoita kanavilta näytettyjen videoiden määrää
     Confirm Before Unsubscribing: Vahvista ennen tilauksen peruuttamista
   Privacy Settings:
     Watch history has been cleared: Katseluhistoria poistettiin
@@ -444,7 +447,7 @@ Settings:
     Hide Video Description: Piilota videon kuvaus
     Hide Live Streams: Piilota suorat lähetykset
     Hide Sharing Actions: Piilota jakamistoiminnot
-    Hide Videos on Watch: 'Piilota katsotut videot'
+    Hide Videos on Watch: "Piilota katsotut videot"
     Hide Chapters: Piilota kappaleet
     Hide Channels: Piilota videot kanavilta
     Hide Upcoming Premieres: Piilota tulevat ensiesitykset
@@ -484,7 +487,7 @@ Settings:
     Proxy Warning: FreeTubella ei ole sisäänrakennettua välityspalvelinta, mutta voit yhdistää ulkoisella välityspalvelimella, kuten Tor:lla tai jonkin VPN-tarjoajan Socks5:llä.
   SponsorBlock Settings:
     Notify when sponsor segment is skipped: Ilmoita sponsoriosuuden yli hypättäessä
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': SponsorBlock-sponsorieston API-ohjelmointirajapinnan Url-osoite (vakio-osoite on https://sponsor.ajay.app)
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)": SponsorBlock-sponsorieston API-ohjelmointirajapinnan Url-osoite (vakio-osoite on https://sponsor.ajay.app)
     Enable SponsorBlock: Kytke SponsorBlock-sponsoriesto päälle
     SponsorBlock Settings: SponsorBlock-sponsorieston asetukset
     Skip Options:
@@ -533,9 +536,9 @@ Settings:
   Return to Settings Menu: Palaa asetusvalikkoon
 About:
   #On About page
-  About: 'Tietoja'
+  About: "Tietoja"
   #& About
-#On Channel Page
+  #On Channel Page
   GitHub issues: GitHub-ongelmat
   Report a problem: Ilmoita ongelmasta
   FAQ: UKK
@@ -562,28 +565,28 @@ About:
   Licensed under the: Lisenssi
   AGPLv3: AGPLv3
 Channel:
-  Subscribe: 'Tilaa'
-  Unsubscribe: 'Peruuta tilaus'
-  Search Channel: 'Etsi kanavaa'
-  Your search results have returned 0 results: 'Hakusi on tuottanut 0 tulosta'
+  Subscribe: "Tilaa"
+  Unsubscribe: "Peruuta tilaus"
+  Search Channel: "Etsi kanavaa"
+  Your search results have returned 0 results: "Hakusi on tuottanut 0 tulosta"
   Videos:
-    Videos: 'Videot'
-    This channel does not currently have any videos: 'Tällä kanavalla ei juuri nyt ole yhtään videota'
+    Videos: "Videot"
+    This channel does not currently have any videos: "Tällä kanavalla ei juuri nyt ole yhtään videota"
     Sort Types:
-      Newest: 'Uusimmat'
-      Oldest: 'Vanhimmat'
-      Most Popular: 'Suosituimmat'
+      Newest: "Uusimmat"
+      Oldest: "Vanhimmat"
+      Most Popular: "Suosituimmat"
   Playlists:
-    Playlists: 'Soittolistat'
-    This channel does not currently have any playlists: 'Tällä kanavalla ei juuri nyt ole yhtään soittolistaa'
+    Playlists: "Soittolistat"
+    This channel does not currently have any playlists: "Tällä kanavalla ei juuri nyt ole yhtään soittolistaa"
     Sort Types:
-      Last Video Added: 'Viimeksi lisätty video'
-      Newest: 'Uusin'
-      Oldest: 'Vanhin'
+      Last Video Added: "Viimeksi lisätty video"
+      Newest: "Uusin"
+      Oldest: "Vanhin"
   About:
-    About: 'Tietoja'
-    Channel Description: 'Kanavan kuvaus'
-    Featured Channels: 'Suositellut kanavat'
+    About: "Tietoja"
+    Channel Description: "Kanavan kuvaus"
+    Featured Channels: "Suositellut kanavat"
     Tags:
       Tags: Tunnisteet
       Search for: Etsi ”{tag}”
@@ -601,7 +604,7 @@ Channel:
     This channel currently does not have any posts: Tällä kanavalla ei ole tällä hetkellä mitään
     Reveal Answers: Näytä vastaukset
     Hide Answers: Piilota vastaukset
-    votes: '{votes} ääntä'
+    votes: "{votes} ääntä"
     Video hidden by FreeTube: Video on piilotettu FreeTuben toimesta
   Live:
     Live: Livenä
@@ -615,26 +618,26 @@ Channel:
     Releases: Julkaisut
     This channel does not currently have any releases: Tällä kanavalla ei ole yhtäkään julkaisua
 Video:
-  Open in YouTube: 'Avaa YouTubessa'
-  Copy YouTube Link: 'Kopioi YouTube-linkki'
-  Open YouTube Embedded Player: 'Avaa upotettu YouTube-soitin'
-  Copy YouTube Embedded Player Link: 'Kopioi upotetun YouTube-soittimen linkki'
-  Open in Invidious: 'Avaa Invidious'
-  Copy Invidious Link: 'Kopioi Invidious-linkki'
-  Views: 'Katsomiskertaa'
-  Watched: 'Katsotut'
+  Open in YouTube: "Avaa YouTubessa"
+  Copy YouTube Link: "Kopioi YouTube-linkki"
+  Open YouTube Embedded Player: "Avaa upotettu YouTube-soitin"
+  Copy YouTube Embedded Player Link: "Kopioi upotetun YouTube-soittimen linkki"
+  Open in Invidious: "Avaa Invidious"
+  Copy Invidious Link: "Kopioi Invidious-linkki"
+  Views: "Katsomiskertaa"
+  Watched: "Katsotut"
   # As in a Live Video
-  Live: 'Suora'
-  Live Now: 'Suorana nyt'
-  Live Chat: 'Live-keskustelu'
-  Enable Live Chat: 'Ota live-keskustelu käyttöön'
-  Live Chat is currently not supported in this build.: 'Live-keskustelua ei tueta tässä versiossa.'
-  Live chat is enabled. Chat messages will appear here once sent.: 'Live-keskustelu on käytössä. Lähetetyt viestit näkyvät tässä.'
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': 'Live-keskustelua ei tueta nykyisessä Invidious API:ssa. Suora yhteys Youtubeen vaaditaan.'
+  Live: "Suora"
+  Live Now: "Suorana nyt"
+  Live Chat: "Live-keskustelu"
+  Enable Live Chat: "Ota live-keskustelu käyttöön"
+  Live Chat is currently not supported in this build.: "Live-keskustelua ei tueta tässä versiossa."
+  Live chat is enabled. Chat messages will appear here once sent.: "Live-keskustelu on käytössä. Lähetetyt viestit näkyvät tässä."
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.": "Live-keskustelua ei tueta nykyisessä Invidious API:ssa. Suora yhteys Youtubeen vaaditaan."
   Published:
     In less than a minute: Alle minuutin kuluessa
-  Published on: 'Julkaistu'
-#& Videos
+  Published on: "Julkaistu"
+  #& Videos
   Video has been removed from your history: Video on poistettu historiastasi
   Video has been marked as watched: Video on merkitty katsotuksi
   Remove From History: Poista historiasta
@@ -664,7 +667,7 @@ Video:
       opening playlists: avataan soittoluettelot
       setting a playback rate: asetetaan toiston suhde
       starting video at offset: aloitetaan video poikkeamassa
-    UnsupportedActionTemplate: '{externalPlayer} ei tue: {action}'
+    UnsupportedActionTemplate: "{externalPlayer} ei tue: {action}"
     OpeningTemplate: Avataan {videoOrPlaylist} täten {externalPlayer}...
     playlist: soittoluettelo
     video: video
@@ -678,6 +681,7 @@ Video:
     sponsor: Sponsori
     recap: Kertaus
     filler: Täyte
+    hook: Hook
   Video has been removed from your saved list: Video poistettiin tallennettujen videoiden luettelostasi
   Video has been saved: Video on tallennettu
   Save Video: Tallenna video
@@ -685,18 +689,18 @@ Video:
   Show Super Chat Comment: Näytä Super Chat -kommentti
   Scroll to Bottom: Vieritä Alaspäin
   Upcoming: Tuleva
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': Live-chat ei ole käytettävissä tässä suoratoistossa. Lataaja on saattanut poistaa sen käytöstä.
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.": Live-chat ei ole käytettävissä tässä suoratoistossa. Lataaja on saattanut poistaa sen käytöstä.
   Unhide Channel: Näytä kanava
   Hide Channel: Piilota kanava
 #& Playlists
 Playlist:
   #& About
-  View Full Playlist: 'Näytä koko soittolista'
-  Last Updated On: 'Viimeksi päivitetty'
+  View Full Playlist: "Näytä koko soittolista"
+  Last Updated On: "Viimeksi päivitetty"
 
-# On Video Watch Page
-#* Published
-#& Views
+  # On Video Watch Page
+  #* Published
+  #& Views
   Playlist: Soittolista
   Sort By:
     DateAddedOldest: Ensin lisätty ensin
@@ -704,41 +708,41 @@ Playlist:
     AuthorAscending: Tekijä (A-Ö)
     AuthorDescending: Tekijä (Ö-A)
 Change Format:
-  Change Media Formats: 'Vaihda videoformaattia'
-  Use Dash Formats: 'Käytä DASH-formaatteja'
-  Use Legacy Formats: 'Käytä Legacy-formaatteja'
-  Use Audio Formats: 'Käytä ääniformaatteja'
+  Change Media Formats: "Vaihda videoformaattia"
+  Use Dash Formats: "Käytä DASH-formaatteja"
+  Use Legacy Formats: "Käytä Legacy-formaatteja"
+  Use Audio Formats: "Käytä ääniformaatteja"
   Audio formats are not available for this video: Audioformaatit eivät ole saatavilla tähän videoon
   Dash formats are not available for this video: DASH-formaatit eivät ole saatavilla tähän videoon
 Share:
-  Share Video: 'Jaa video'
-  Share Playlist: 'Jaa soittolista'
-  Copy Link: 'Kopioi linkki'
-  Open Link: 'Avaa linkki'
-  Copy Embed: 'Kopioi upotus'
-  Open Embed: 'Avaa upotus'
+  Share Video: "Jaa video"
+  Share Playlist: "Jaa soittolista"
+  Copy Link: "Kopioi linkki"
+  Open Link: "Avaa linkki"
+  Copy Embed: "Kopioi upotus"
+  Open Embed: "Avaa upotus"
   # On Click
-  Invidious URL copied to clipboard: 'Invidious-osoite leikepöydälle'
-  Invidious Embed URL copied to clipboard: 'Invidious-upotus kopioitu leikepöydälle'
-  YouTube URL copied to clipboard: 'YouTube-osoite kopioitu leikepöydälle'
-  YouTube Embed URL copied to clipboard: 'YouTube-upotteen osoite kopioitu leikepöydälle'
+  Invidious URL copied to clipboard: "Invidious-osoite leikepöydälle"
+  Invidious Embed URL copied to clipboard: "Invidious-upotus kopioitu leikepöydälle"
+  YouTube URL copied to clipboard: "YouTube-osoite kopioitu leikepöydälle"
+  YouTube Embed URL copied to clipboard: "YouTube-upotteen osoite kopioitu leikepöydälle"
   Include Timestamp: Sisällytä aikaleima
   YouTube Channel URL copied to clipboard: Kanavan Youtube URL kopioitu leikepöydälle
   Invidious Channel URL copied to clipboard: Kanavan Invidious URL kopioutu leikepöydälle
   Share Channel: Jaa kanava
-Mini Player: 'Pieni soitin'
+Mini Player: "Pieni soitin"
 Comments:
-  Comments: 'Kommentit'
-  Click to View Comments: 'Napsauta avataksesi kommentit'
-  Getting comment replies, please wait: 'Haetaan vastauksia, odota hetki'
-  Hide Comments: 'Piilota kommentit'
+  Comments: "Kommentit"
+  Click to View Comments: "Napsauta avataksesi kommentit"
+  Getting comment replies, please wait: "Haetaan vastauksia, odota hetki"
+  Hide Comments: "Piilota kommentit"
   # Context: View 10 Replies, View 1 Reply
-  View: 'Näytä'
-  Hide: 'Piilota'
-  Replies: 'Vastaukset'
-  Reply: 'Vastaa'
-  There are no comments available for this video: 'Tähän videoon ei ole yhtään kommenttia'
-  Load More Comments: 'Lataa lisää kommentteja'
+  View: "Näytä"
+  Hide: "Piilota"
+  Replies: "Vastaukset"
+  Reply: "Vastaa"
+  There are no comments available for this video: "Tähän videoon ei ole yhtään kommenttia"
+  Load More Comments: "Lataa lisää kommentteja"
   There are no more comments for this video: Ei ole enempää kommentteja tälle videolle
   Newest first: Uusimmat ensin
   Top comments: Suosituimmat kommentit
@@ -750,30 +754,30 @@ Comments:
   View {replyCount} replies: Näytä {replyCount} vastausta
   Hearted: Tykätty
   Subscribed: Tilattu
-Up Next: 'Seuraavaksi'
+Up Next: "Seuraavaksi"
 
 # Toast Messages
-Local API Error (Click to copy): 'Paikallinen API-virhe (Kopioi napsauttamalla)'
-Invidious API Error (Click to copy): 'Invidious API-virhe (Kopioi napsauttamalla)'
-Falling back to Invidious API: 'Palaa takaisin Invidious-sovellusliittymään'
-Falling back to Local API: 'Palaa takaisin paikalliseen sovellusliittymään'
-Loop is now disabled: 'Silmukka on poistettu käytöstä'
-Loop is now enabled: 'Silmukka on nyt käytössä'
-Shuffle is now disabled: 'Satunnaistoisto on poistettu käytöstä'
-Shuffle is now enabled: 'Satunnaistoisto on nyt käytössä'
-Playing Next Video: 'Seuraavan videon toistaminen'
-Playing Previous Video: 'Edellisen videon toistaminen'
-Canceled next video autoplay: 'Peruttiin seuraavan videon toistaminen'
-'The playlist has ended. Enable loop to continue playing': 'Soittolista on pääättynyt. Ota silmukka käyttöön jatkaaksesi toistoa'
+Local API Error (Click to copy): "Paikallinen API-virhe (Kopioi napsauttamalla)"
+Invidious API Error (Click to copy): "Invidious API-virhe (Kopioi napsauttamalla)"
+Falling back to Invidious API: "Palaa takaisin Invidious-sovellusliittymään"
+Falling back to Local API: "Palaa takaisin paikalliseen sovellusliittymään"
+Loop is now disabled: "Silmukka on poistettu käytöstä"
+Loop is now enabled: "Silmukka on nyt käytössä"
+Shuffle is now disabled: "Satunnaistoisto on poistettu käytöstä"
+Shuffle is now enabled: "Satunnaistoisto on nyt käytössä"
+Playing Next Video: "Seuraavan videon toistaminen"
+Playing Previous Video: "Edellisen videon toistaminen"
+Canceled next video autoplay: "Peruttiin seuraavan videon toistaminen"
+"The playlist has ended. Enable loop to continue playing": "Soittolista on pääättynyt. Ota silmukka käyttöön jatkaaksesi toistoa"
 
-Yes: 'Kyllä'
-No: 'Ei'
+Yes: "Kyllä"
+No: "Ei"
 Locale Name: suomi
 The playlist has been reversed: Soittolista on muutettu käänteiseksi
 Profile:
-  '{profile} is now the active profile': '{profile} on nyt aktiivinen profiili'
+  "{profile} is now the active profile": "{profile} on nyt aktiivinen profiili"
   Your default profile has been changed to your primary profile: Oletusprofiilisi on vaihdettu ensisijaiseksi profiiliksesi
-  Removed {profile} from your profiles: '{profile} on poistettu profiileistasi'
+  Removed {profile} from your profiles: "{profile} on poistettu profiileistasi"
   Your default profile has been set to {profile}: Oletusprofiiliksesi on määritetty {profile}
   Profile has been updated: Profiili on päivitetty
   Profile has been created: Profiili on luotu
@@ -793,14 +797,13 @@ Profile:
   All Channels: Kaikki kanavat
   Profile Select: Profiilin valinta
   Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: Haluatko varmasti poistaa valitut kanavat? Kanavia ei poisteta muista profiileista.
-  ? This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.
-  : Tämä on ensisijainen profiilisi. Haluatko poistaa valitut kanavat? Kanavat poistetaan myös muista profiileista.
+  This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.: Tämä on ensisijainen profiilisi. Haluatko poistaa valitut kanavat? Kanavat poistetaan myös muista profiileista.
   No channel(s) have been selected: Kanavia ei ole valittu
   Add Selected To Profile: Lisää valitut profiiliin
   Delete Selected: Poista valitut
   Select None: Älä valitse mitään
   Select All: Valitse Kaikki
-  '{number} selected': '{number} valittu'
+  "{number} selected": "{number} valittu"
   Other Channels: Muut kanavat
   Subscription List: Tilauslista
   Profile Filter: Profiilisuodatin
@@ -863,24 +866,24 @@ Channels:
   Channels: Kanavat
   Title: Kanavaluettelo
   Search bar placeholder: Etsi kanavia
-  Count: '{number} kanava(a) löydetty.'
+  Count: "{number} kanava(a) löydetty."
   Empty: Kanavaluettelosi on tällä hetkellä tyhjä.
   Unsubscribe Prompt: Haluatko varmasti perua kanavan ”{channelName}” tilauksen?
 Clipboard:
   Copy failed: Kopiointi leikepöydälle epäonnistui
   Cannot access clipboard without a secure connection: Leikepöytää ei voi käyttää ilman suojattua yhteyttä
 Chapters:
-  'Chapters list hidden, current chapter: {chapterName}': 'Lukujen luettelo piilotettu, nykyinen luku: {chapterName}'
+  "Chapters list hidden, current chapter: {chapterName}": "Lukujen luettelo piilotettu, nykyinen luku: {chapterName}"
   Chapters: Luvut
-  'Chapters list visible, current chapter: {chapterName}': 'Lukujen luettelo näkyvissä, nykyinen luku: {chapterName}'
+  "Chapters list visible, current chapter: {chapterName}": "Lukujen luettelo näkyvissä, nykyinen luku: {chapterName}"
 Preferences: Asetukset
 Ok: OK
 Hashtag:
   Hashtag: Avainsana
   This hashtag does not currently have any videos: Tällä avainsanalla ei ole tällä hetkellä yhtään videota
-Channel Hidden: '{channel} lisätty kanavasuodattimeen'
+Channel Hidden: "{channel} lisätty kanavasuodattimeen"
 Go to page: Siirry sivulle {page}
-Channel Unhidden: '{channel} poistettu kanavasuodattimesta'
+Channel Unhidden: "{channel} poistettu kanavasuodattimesta"
 Age Restricted:
   This video is age restricted: Tämä video on ikärajoitettu
   This channel is age restricted: Tämä kanava on ikärajoitettu
@@ -896,7 +899,7 @@ Search Listing:
     Closed Captions: Suljetut kuvatekstit
 Feed:
   Refresh Feed: Päivitä {subscriptionName}
-  Feed Last Updated: 'Syöte {feedName} päivitetty viimeksi: {date}'
+  Feed Last Updated: "Syöte {feedName} päivitetty viimeksi: {date}"
 Yes, Delete: Kyllä, poista
 checkmark: ✓
 Cancel: Peruuta

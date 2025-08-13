@@ -273,6 +273,10 @@ const state = {
     color: 'Purple',
     skip: 'doNothing'
   },
+  sponsorBlockHook: {
+    color: 'RoyalBlue',
+    skip: 'doNothing'
+  },
   thumbnailPreference: '',
   blurThumbnails: false,
   useProxy: false,

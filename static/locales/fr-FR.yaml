@@ -1,37 +1,37 @@
 # Webkit Menu Bar
-File: 'Fichier'
-Quit: 'Quitter'
-Edit: 'Modifier'
-Undo: 'Annuler'
-Redo: 'Rétablir'
-Cut: 'Couper'
-Copy: 'Copier'
-Paste: 'Coller'
-Delete: 'Supprimer'
-Select all: 'Tout sélectionner'
-Reload: 'Actualiser'
-Force Reload: 'Forcer l''actualisation'
-Toggle Developer Tools: 'Activer les outils de développement'
-Actual size: 'Taille réelle'
-Zoom in: 'Zoom avant'
-Zoom out: 'Zoom arrière'
-Toggle fullscreen: 'Plein écran'
-Window: 'Fenêtre'
-Minimize: 'Réduire'
-Close: 'Fermer'
-Back: 'Retour'
-Forward: 'Avancer'
+File: "Fichier"
+Quit: "Quitter"
+Edit: "Modifier"
+Undo: "Annuler"
+Redo: "Rétablir"
+Cut: "Couper"
+Copy: "Copier"
+Paste: "Coller"
+Delete: "Supprimer"
+Select all: "Tout sélectionner"
+Reload: "Actualiser"
+Force Reload: "Forcer l'actualisation"
+Toggle Developer Tools: "Activer les outils de développement"
+Actual size: "Taille réelle"
+Zoom in: "Zoom avant"
+Zoom out: "Zoom arrière"
+Toggle fullscreen: "Plein écran"
+Window: "Fenêtre"
+Minimize: "Réduire"
+Close: "Fermer"
+Back: "Retour"
+Forward: "Avancer"
 
 # Global
 # Anything shared among components / views should be put here
 Global:
-  Videos: 'Vidéos'
+  Videos: "Vidéos"
   Shorts: Shorts
   Live: En direct
   Posts: Posts
   Sort By: Trier par
 
-# Search Bar
+  # Search Bar
   Counts:
     Video Count: 1 vidéo | {count} vidéos
     Channel Count: 1 chaine | {count} chaines
@@ -40,41 +40,42 @@ Global:
     Watching Count: 1 spectateur | {count} spectateurs
     Comment Count: 1 commentaire | {count} commentaires
     Like Count: 1 j’aime | {count} j’aime
-Search / Go to URL: 'Rechercher / ouvrir l''URL'
+Search / Go to URL:
+  "Rechercher / ouvrir l'URL"
   # In Filter Button
 Search Filters:
-  Search Filters: 'Filtres de recherche'
+  Search Filters: "Filtres de recherche"
   Sort By:
-    Most Relevant: 'Plus pertinent'
-    Rating: 'Avis'
-    Upload Date: 'Date de mise en ligne'
-    View Count: 'Nombre de vues'
+    Most Relevant: "Plus pertinent"
+    Rating: "Avis"
+    Upload Date: "Date de mise en ligne"
+    View Count: "Nombre de vues"
   Time:
-    Time: 'Date'
-    Any Time: 'Toutes les dates'
-    Last Hour: 'Dernière heure'
-    Today: 'Aujourd’hui'
-    This Week: 'Cette semaine'
-    This Month: 'Ce mois-ci'
-    This Year: 'Cette année'
+    Time: "Date"
+    Any Time: "Toutes les dates"
+    Last Hour: "Dernière heure"
+    Today: "Aujourd’hui"
+    This Week: "Cette semaine"
+    This Month: "Ce mois-ci"
+    This Year: "Cette année"
   Type:
-    Type: 'Type'
-    All Types: 'Tous les types'
-    Videos: 'Vidéos'
-    Channels: 'Chaines'
+    Type: "Type"
+    All Types: "Tous les types"
+    Videos: "Vidéos"
+    Channels: "Chaines"
     #& Playlists
     Movies: Films
   Duration:
-    Duration: 'Durée'
-    All Durations: 'Toutes les durées'
-    Short (< 4 minutes): 'Court (moins de 4 min)'
-    Long (> 20 minutes): 'Longue (plus de 20 min)'
-  # On Search Page
+    Duration: "Durée"
+    All Durations: "Toutes les durées"
+    Short (< 4 minutes): "Court (moins de 4 min)"
+    Long (> 20 minutes): "Longue (plus de 20 min)"
+    # On Search Page
     Medium (4 - 20 minutes): Moyenne (de 4 à 20 min)
-  Search Results: 'Résultats de la recherche'
-  Fetching results. Please wait: 'Récupération des résultats. Veuillez patienter'
-  Fetch more results: 'Afficher plus de résultats'
-# Sidebar
+  Search Results: "Résultats de la recherche"
+  Fetching results. Please wait: "Récupération des résultats. Veuillez patienter"
+  Fetch more results: "Afficher plus de résultats"
+  # Sidebar
   There are no more results for this search: Il n’y a pas plus de résultats pour cette recherche
   Features:
     Creative Commons: Creative Commons
@@ -90,9 +91,9 @@ Search Filters:
     VR180: VR180
   Clear Filters: Effacer les filtres
 Subscriptions:
-    # On Subscriptions Page
-  Subscriptions: 'Abonnements'
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': 'Votre liste d’abonnements est actuellement vide. Si vous souhaitez importer vos abonnements, vous pouvez aller dans Paramètres des données et sélectionner Importer des abonnements ou vous pouvez rechercher une chaine et vous y abonner.'
+  # On Subscriptions Page
+  Subscriptions: "Abonnements"
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.": "Votre liste d’abonnements est actuellement vide. Si vous souhaitez importer vos abonnements, vous pouvez aller dans Paramètres des données et sélectionner Importer des abonnements ou vous pouvez rechercher une chaine et vous y abonner."
   This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: Ce profil comporte un grand nombre d'abonnements.  Le flux RSS dépassera la limite fixée
   Load More Videos: Charger plus de vidéos
   Error Channels: Chaines avec des erreurs
@@ -103,16 +104,16 @@ Subscriptions:
   Load More Posts: Charger plus de billets
   Empty Posts: Les chaines auxquelles vous êtes abonné(e) ne contiennent actuellement aucun billet.
 Trending:
-  Trending: 'Tendance'
+  Trending: "Tendance"
   Trending Tabs: Onglets des Tendances
   Movies: Films
   Gaming: Jeux vidéo
   Music: Musique
   Default: Par défaut
-Most Popular: 'Les plus populaires'
-Playlists: 'Listes de lecture'
+Most Popular: "Les plus populaires"
+Playlists: "Listes de lecture"
 User Playlists:
-  Your Playlists: 'Vos listes de lecture'
+  Your Playlists: "Vos listes de lecture"
   Search bar placeholder: Recherche de listes de lecture
   Empty Search Message: Il n'y a pas de vidéos dans cette liste de lecture qui correspondent à votre recherche
   AddVideoPrompt:
@@ -123,11 +124,11 @@ User Playlists:
       "{videoCount} video(s) added to 1 playlist": 1 vidéo ajoutée à 1 liste de lecture | {videoCount} vidéos ajoutées à 1 liste de lecture
       You haven't selected any playlist yet.: Vous n'avez pas encore sélectionné de liste de lecture.
       "{videoCount} video(s) added to {playlistCount} playlists": 1 vidéo ajoutée à {playlistCount} listes de lecture | {videoCount} vidéos ajoutées à {playlistCount} listes de lecture
-    N playlists selected: '{playlistCount} Sélectionnée(s)'
+    N playlists selected: "{playlistCount} Sélectionnée(s)"
     Added {count} Times: Déjà ajouté | Ajouté {count} fois
     Allow Adding Duplicate Video(s): Autoriser l'ajout de vidéos en double
-    "{videoCount}/{totalVideoCount} Videos Will Be Added": '{videoCount}/{totalVideoCount} vidéos seront ajoutées'
-    "{videoCount}/{totalVideoCount} Videos Already Added": '{videoCount}/{totalVideoCount} vidéos déjà ajoutées'
+    "{videoCount}/{totalVideoCount} Videos Will Be Added": "{videoCount}/{totalVideoCount} vidéos seront ajoutées"
+    "{videoCount}/{totalVideoCount} Videos Already Added": "{videoCount}/{totalVideoCount} vidéos déjà ajoutées"
   SinglePlaylistView:
     Toast:
       There were no videos to remove.: Il n'y avait aucune vidéo à supprimer.
@@ -193,12 +194,12 @@ User Playlists:
   Remove Duplicate Videos: Retirer les vidéos en double
   The playlist has been successfully exported: La liste de lecture a été exportée avec succès
   Export Playlist: Exporter cette liste de lecture
-  TotalTimePlaylist: 'Durée totale : {duration}'
+  TotalTimePlaylist: "Durée totale : {duration}"
 History:
   # On History Page
-  History: 'Historique'
-  Watch History: 'Historique de visionnage'
-  Your history list is currently empty.: 'Votre historique est vide.'
+  History: "Historique"
+  Watch History: "Historique de visionnage"
+  Your history list is currently empty.: "Votre historique est vide."
   Search bar placeholder: "Recherche dans l'historique"
   Empty Search Message: Il n'y a pas de vidéos dans votre historique qui correspondent à votre recherche
   Case Sensitive Search: Recherche sensible à la casse
@@ -206,31 +207,32 @@ History:
   DateNewestHistory: Derniers visionnés en premier
 Settings:
   # On Settings Page
-  Settings: 'Paramètres'
+  Settings: "Paramètres"
   General Settings:
-    General Settings: 'Général'
-    Fallback to Non-Preferred Backend on Failure: 'Revenir à l’API interne non préférentielle en cas d’échec'
-    Enable Search Suggestions: 'Activer les suggestions de recherche'
-    Default Landing Page: 'Page de lancement par défaut'
-    Locale Preference: 'Paramètres régionaux'
+    General Settings: "Général"
+    Fallback to Non-Preferred Backend on Failure: "Revenir à l’API interne non préférentielle en cas d’échec"
+    Enable Search Suggestions: "Activer les suggestions de recherche"
+    Default Landing Page: "Page de lancement par défaut"
+    Locale Preference: "Paramètres régionaux"
     Preferred API Backend:
-      Preferred API Backend: 'API interne préférée'
-      Local API: 'API locale'
-      Invidious API: 'API Invidious'
+      Preferred API Backend: "API interne préférée"
+      Local API: "API locale"
+      Invidious API: "API Invidious"
     Video View Type:
-      Video View Type: 'Type d’affichage des vidéos'
-      Grid: 'Grille'
-      List: 'Liste'
+      Video View Type: "Type d’affichage des vidéos"
+      Grid: "Grille"
+      List: "Liste"
     Thumbnail Preference:
-      Thumbnail Preference: 'Préférences des miniatures'
-      Default: 'Par défaut'
-      Beginning: 'Début'
-      Middle: 'Milieu'
-      End: 'Fin'
+      Thumbnail Preference: "Préférences des miniatures"
+      Default: "Par défaut"
+      Beginning: "Début"
+      Middle: "Milieu"
+      End: "Fin"
       Hidden: Masqué
       Blur: Flou
-    Region for Trending: 'Pays pour les tendances'
-        #! List countries
+    Region for Trending:
+      "Pays pour les tendances"
+      #! List countries
     Check for Latest Blog Posts: Consulter les derniers billets du blog
     Check for Updates: Vérifier les mises à jour
     View all Invidious instance information: Voir les informations de toutes les instances Invidious
@@ -251,14 +253,14 @@ Settings:
       Tooltip: Chargement automatique des pages supplémentaires et des commentaires.
     Open Deep Links In New Window: Ouvrir les URL transmises à FreeTube dans une nouvelle fenêtre
   Theme Settings:
-    Theme Settings: 'Thème'
-    Match Top Bar with Main Color: 'Faire correspondre la barre supérieure à la couleur principale'
+    Theme Settings: "Thème"
+    Match Top Bar with Main Color: "Faire correspondre la barre supérieure à la couleur principale"
     Base Theme:
-      Base Theme: 'Thème de base'
-      Black: 'Noir'
-      Dark: 'Sombre'
-      Light: 'Clair'
-      Dracula: 'Dracula'
+      Base Theme: "Thème de base"
+      Black: "Noir"
+      Dark: "Sombre"
+      Light: "Clair"
+      Dracula: "Dracula"
       System Default: Paramètres système
       Catppuccin Mocha: Catppuccin Moka
       Pastel Pink: Rose pastel
@@ -276,30 +278,30 @@ Settings:
       Everforest Dark Hard: Jungle Dur Sombre
       Everforest Dark Medium: Jungle Médian Sombre
     Main Color Theme:
-      Main Color Theme: 'Couleur principale'
-      Red: 'Rouge'
-      Pink: 'Rose'
-      Purple: 'Violet'
-      Deep Purple: 'Violet foncé'
-      Indigo: 'Indigo'
-      Blue: 'Bleu'
-      Light Blue: 'Bleu clair'
-      Cyan: 'bleu-vert'
-      Teal: 'Bleu sarcelle'
-      Green: 'Vert'
-      Light Green: 'Vert clair'
-      Lime: 'Citron vert'
-      Yellow: 'Jaune'
-      Amber: 'Ambre'
-      Orange: 'Orange'
-      Deep Orange: 'Orange foncé'
-      Dracula Cyan: 'bleu-vert Dracula'
-      Dracula Green: 'Dracula Vert'
-      Dracula Orange: 'Dracula Orange'
-      Dracula Pink: 'Dracula Rose'
-      Dracula Purple: 'Dracula Violet'
-      Dracula Red: 'Dracula Rouge'
-      Dracula Yellow: 'Dracula Jaune'
+      Main Color Theme: "Couleur principale"
+      Red: "Rouge"
+      Pink: "Rose"
+      Purple: "Violet"
+      Deep Purple: "Violet foncé"
+      Indigo: "Indigo"
+      Blue: "Bleu"
+      Light Blue: "Bleu clair"
+      Cyan: "bleu-vert"
+      Teal: "Bleu sarcelle"
+      Green: "Vert"
+      Light Green: "Vert clair"
+      Lime: "Citron vert"
+      Yellow: "Jaune"
+      Amber: "Ambre"
+      Orange: "Orange"
+      Deep Orange: "Orange foncé"
+      Dracula Cyan: "bleu-vert Dracula"
+      Dracula Green: "Dracula Vert"
+      Dracula Orange: "Dracula Orange"
+      Dracula Pink: "Dracula Rose"
+      Dracula Purple: "Dracula Violet"
+      Dracula Red: "Dracula Rouge"
+      Dracula Yellow: "Dracula Jaune"
       Catppuccin Mocha Flamingo: Catppuccin Moka Flamant Rose
       Catppuccin Mocha Pink: Catppuccin Moka Rose
       Catppuccin Mocha Rosewater: Catppuccin Moka Eau de Rose
@@ -360,40 +362,41 @@ Settings:
       Everforest Light Purple: Jungle Violet Clair
       Everforest Dark Red: Jungle Rouge Sombre
       Everforest Light Yellow: Jungle Jaune Clair
-    Secondary Color Theme: 'Couleur secondaire'
-        #* Main Color Theme
+    Secondary Color Theme:
+      "Couleur secondaire"
+      #* Main Color Theme
     UI Scale: Échelle de l'interface utilisateur
     Expand Side Bar by Default: Étendre la barre latérale par défaut
     Disable Smooth Scrolling: Désactiver le défilement fluide
     Hide Side Bar Labels: Masquer les étiquettes dans la barre latérale
     Hide FreeTube Header Logo: Masquer le logo FreeTube dans l’en-tête
   Player Settings:
-    Player Settings: 'Lecteur'
-    Play Next Video: 'Lecture automatique des vidéos recommandées'
-    Turn on Subtitles by Default: 'Activer les sous-titres par défaut'
-    Autoplay Videos: 'Démarrer les vidéos automatiquement'
-    Proxy Videos Through Invidious: 'Proxy vidéo via Invidious'
-    Autoplay Playlists: 'Lire automatiquement les vidéos des listes de lecture'
-    Enable Theatre Mode by Default: 'Activer le mode cinéma par défaut'
-    Default Volume: 'Volume par défaut'
-    Default Playback Rate: 'Vitesse de lecture par défaut'
+    Player Settings: "Lecteur"
+    Play Next Video: "Lecture automatique des vidéos recommandées"
+    Turn on Subtitles by Default: "Activer les sous-titres par défaut"
+    Autoplay Videos: "Démarrer les vidéos automatiquement"
+    Proxy Videos Through Invidious: "Proxy vidéo via Invidious"
+    Autoplay Playlists: "Lire automatiquement les vidéos des listes de lecture"
+    Enable Theatre Mode by Default: "Activer le mode cinéma par défaut"
+    Default Volume: "Volume par défaut"
+    Default Playback Rate: "Vitesse de lecture par défaut"
     Default Video Format:
-      Default Video Format: 'Format de vidéo par défaut'
-      Dash Formats: 'Formats DASH'
-      Legacy Formats: 'Format Legacy'
-      Audio Formats: 'Formats audio'
+      Default Video Format: "Format de vidéo par défaut"
+      Dash Formats: "Formats DASH"
+      Legacy Formats: "Format Legacy"
+      Audio Formats: "Formats audio"
     Default Quality:
-      Default Quality: 'Qualité par défaut'
-      Auto: 'Auto'
-      144p: '144p'
-      240p: '240p'
-      360p: '360p'
-      480p: '480p'
-      720p: '720p'
-      1080p: '1080p'
-      1440p: '1440p'
-      4k: '4K'
-      8k: '8K'
+      Default Quality: "Qualité par défaut"
+      Auto: "Auto"
+      144p: "144p"
+      240p: "240p"
+      360p: "360p"
+      480p: "480p"
+      720p: "720p"
+      1080p: "1080p"
+      1440p: "1440p"
+      4k: "4K"
+      8k: "8K"
     Next Video Interval: Décompte de la lecture automatique
     Scroll Volume Over Video Player: Contrôler le volume par la molette sur la vidéo
     Display Play Button In Video Player: Afficher le bouton de lecture dans le lecteur vidéo
@@ -423,12 +426,12 @@ Settings:
       Full Screen: Plein écran
       Theater: Mode cinéma
   Subscription Settings:
-    Subscription Settings: 'Abonnements'
+    Subscription Settings: "Abonnements"
     Fetch Feeds from RSS: Récupération de flux RSS
     Fetch Automatically: Récupération automatique des flux
     Confirm Before Unsubscribing: Confirmer avant de se désabonner
 
-    'Limit the number of videos displayed for each channel': Limiter le nombre de vidéos affichées pour chaque chaîne
+    "Limit the number of videos displayed for each channel": Limiter le nombre de vidéos affichées pour chaque chaîne
     To: Pour
   Privacy Settings:
     Privacy Settings: Confidentialité
@@ -508,7 +511,7 @@ Settings:
     Hide Comments: Masquer les commentaires
     Hide Live Streams: Masquer les flux en direct
     Hide Sharing Actions: Masquer les actions de partage
-    Hide Videos on Watch: 'Masquer les vidéos visionnées'
+    Hide Videos on Watch: "Masquer les vidéos visionnées"
     Hide Chapters: Masquer les chapitres
     Hide Upcoming Premieres: Masquer les avant-premières à venir
     Hide Channels: Masquer les vidéos des chaînes
@@ -558,7 +561,7 @@ Settings:
     Proxy Warning: FreeTube n'a pas de proxy intégré mais peut se connecter à un proxy externe, tel qu'un proxy fonctionnant sur votre machine comme Tor ou un proxy externe tel qu'un proxy SOCKS5 fourni par certains VPN. Si cette option est activée, assurez-vous que votre proxy/Tor est configuré correctement, sinon FreeTube ne pourra pas récupérer de données.
   SponsorBlock Settings:
     Notify when sponsor segment is skipped: Notification lorsqu’un segment sponsorisé est ignoré
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': 'URL de l’API SponsorBlock (par défaut : https://sponsor.ajay.app)'
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)": "URL de l’API SponsorBlock (par défaut : https://sponsor.ajay.app)"
     Enable SponsorBlock: Activer SponsorBlock
     SponsorBlock Settings: SponsorBlock
     Skip Options:
@@ -570,7 +573,7 @@ Settings:
     Category Color: Couleur de la catégorie
     UseDeArrowTitles: Utiliser DeArrow pour les titres des vidéos
     UseDeArrowThumbnails: Utiliser DeArrow pour les miniatures
-    'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': "URL de l'API du générateur de miniatures DeArrow (par défaut : https://dearrow-thumb.ajay.app)"
+    "DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)": "URL de l'API du générateur de miniatures DeArrow (par défaut : https://dearrow-thumb.ajay.app)"
   External Player Settings:
     Ignore Unsupported Action Warnings: Ignorer les avertissements concernant les actions non prises en charge
     External Player: Lecteur externe
@@ -582,9 +585,9 @@ Settings:
         Name: Aucun
     Ignore Default Arguments: Ignorer les arguments par défaut
   Download Settings:
-    Download Settings: 'Téléchargement'
-    Ask Download Path: 'Demander l’emplacement de téléchargement'
-    Choose Path: 'Choisir l’emplacement'
+    Download Settings: "Téléchargement"
+    Ask Download Path: "Demander l’emplacement de téléchargement"
+    Choose Path: "Choisir l’emplacement"
     Download Behavior: Méthode de téléchargement
     Download in app: Via l’application
     Open in web browser: Ouvrir dans le navigateur web
@@ -610,9 +613,9 @@ Settings:
   Return to Settings Menu: Revenir au Menu paramètres
 About:
   #On About page
-  About: 'À propos'
+  About: "À propos"
   #& About
-#On Channel Page
+  #On Channel Page
   Website: Site web
   Email: Courriel
   Help: Aide
@@ -639,28 +642,28 @@ About:
   AGPLv3: AGPLv3
   Licensed under the: Sous licence
 Channel:
-  Subscribe: 'S’abonner'
-  Unsubscribe: 'Se désabonner'
-  Search Channel: 'Chercher dans la chaine'
-  Your search results have returned 0 results: 'Les résultats de votre recherche ont donné 0 résultat'
+  Subscribe: "S’abonner"
+  Unsubscribe: "Se désabonner"
+  Search Channel: "Chercher dans la chaine"
+  Your search results have returned 0 results: "Les résultats de votre recherche ont donné 0 résultat"
   Videos:
-    Videos: 'Vidéos'
-    This channel does not currently have any videos: 'Cette chaîne n''a pas de vidéos actuellement'
+    Videos: "Vidéos"
+    This channel does not currently have any videos: "Cette chaîne n'a pas de vidéos actuellement"
     Sort Types:
-      Newest: 'Plus récent'
-      Oldest: 'Plus ancien'
-      Most Popular: 'Les plus populaires'
+      Newest: "Plus récent"
+      Oldest: "Plus ancien"
+      Most Popular: "Les plus populaires"
   Playlists:
-    Playlists: 'Listes de lecture'
-    This channel does not currently have any playlists: 'Cette chaine n’a pas encore de liste de lecture'
+    Playlists: "Listes de lecture"
+    This channel does not currently have any playlists: "Cette chaine n’a pas encore de liste de lecture"
     Sort Types:
-      Last Video Added: 'Dernière vidéo ajoutée'
-      Newest: 'Les plus récentes'
-      Oldest: 'Les plus anciennes'
+      Last Video Added: "Dernière vidéo ajoutée"
+      Newest: "Les plus récentes"
+      Oldest: "Les plus anciennes"
   About:
-    About: 'À propos'
-    Channel Description: 'Description de la chaîne'
-    Featured Channels: 'Chaînes en vedette'
+    About: "À propos"
+    Channel Description: "Description de la chaîne"
+    Featured Channels: "Chaînes en vedette"
     Tags:
       Tags: Étiquettes
       Search for: Rechercher « {tag} »
@@ -676,7 +679,7 @@ Channel:
   Channel Tabs: Onglets des chaînes
   Posts:
     This channel currently does not have any posts: Cette chaîne n'a actuellement aucune publication
-    votes: '{votes} votes'
+    votes: "{votes} votes"
     Reveal Answers: Afficher les réponses
     Hide Answers: Masquer les réponses
     Video hidden by FreeTube: Vidéo cachée par FreeTube
@@ -700,30 +703,30 @@ Channel:
     Courses: Cours
     This channel does not currently have any courses: Cette chaîne n'a actuellement pas de cours
 Video:
-  Mark As Watched: 'Marquer comme vu'
-  Remove From History: 'Supprimer de l''historique'
-  Video has been marked as watched: 'La vidéo a été marqué comme Vu'
-  Video has been removed from your history: 'La vidéo a été retiré de votre historique'
-  Open in YouTube: 'Ouvrir sur YouTube'
-  Copy YouTube Link: 'Copier le lien YouTube'
-  Open YouTube Embedded Player: 'Ouvrir sur Youtube-NoCookie'
-  Copy YouTube Embedded Player Link: 'Copier le lien YouTube-NoCookie'
-  Open in Invidious: 'Ouvrir sur Individious'
-  Copy Invidious Link: 'Copier le lien Individious'
-  Views: 'Vues'
-  Watched: 'Vu'
+  Mark As Watched: "Marquer comme vu"
+  Remove From History: "Supprimer de l'historique"
+  Video has been marked as watched: "La vidéo a été marqué comme Vu"
+  Video has been removed from your history: "La vidéo a été retiré de votre historique"
+  Open in YouTube: "Ouvrir sur YouTube"
+  Copy YouTube Link: "Copier le lien YouTube"
+  Open YouTube Embedded Player: "Ouvrir sur Youtube-NoCookie"
+  Copy YouTube Embedded Player Link: "Copier le lien YouTube-NoCookie"
+  Open in Invidious: "Ouvrir sur Individious"
+  Copy Invidious Link: "Copier le lien Individious"
+  Views: "Vues"
+  Watched: "Vu"
   # As in a Live Video
-  Live: 'En direct'
-  Live Now: 'En direct maintenant'
-  Live Chat: 'Tchat en direct'
-  Enable Live Chat: 'Activer le tchat en direct'
-  Live Chat is currently not supported in this build.: 'Le tchat en direct n''est actuellement pas pris en charge dans cette version.'
-  Live chat is enabled. Chat messages will appear here once sent.: 'Le tchat en direct est activé. Les messages de tchat apparaîtront ici une fois envoyés.'
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': 'Le tchat en direct n''est actuellement pas pris en charge avec l''API Invidious. Une connexion directe à YouTube est requise.'
+  Live: "En direct"
+  Live Now: "En direct maintenant"
+  Live Chat: "Tchat en direct"
+  Enable Live Chat: "Activer le tchat en direct"
+  Live Chat is currently not supported in this build.: "Le tchat en direct n'est actuellement pas pris en charge dans cette version."
+  Live chat is enabled. Chat messages will appear here once sent.: "Le tchat en direct est activé. Les messages de tchat apparaîtront ici une fois envoyés."
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.": "Le tchat en direct n'est actuellement pas pris en charge avec l'API Invidious. Une connexion directe à YouTube est requise."
   Published:
     In less than a minute: En moins d'une minute
-  Published on: 'Mise en ligne le'
-#& Videos
+  Published on: "Mise en ligne le"
+  #& Videos
   Play Previous Video: Lire la vidéo précédente
   Play Next Video: Lire la vidéo suivante
   Autoplay: Lecture auto
@@ -751,6 +754,7 @@ Video:
     outro: Conclusion
     intro: Intro
     filler: Bouche-trou
+    hook: Hook
     recap: Récap
   External Player:
     playlist: liste de lecture
@@ -763,14 +767,14 @@ Video:
       opening playlists: ouvrir des listes de lecture
       setting a playback rate: régler la vitesse de lecture
       starting video at offset: démarrer la vidéo avec un décalage
-    UnsupportedActionTemplate: '{externalPlayer} non pris en charge : {action}'
+    UnsupportedActionTemplate: "{externalPlayer} non pris en charge : {action}"
     OpeningTemplate: Ouverture de {videoOrPlaylist} avec {externalPlayer}…
     OpenInTemplate: Ouvrir avec {externalPlayer}
   Premieres: Avant-première
   Show Super Chat Comment: Afficher le commentaire Super Chat
   Scroll to Bottom: Faire défiler jusqu'en bas
   Upcoming: À venir
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': Le chat en direct n'est pas disponible pour ce flux. Il a peut-être été désactivé par le téléchargeur.
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.": Le chat en direct n'est pas disponible pour ce flux. Il a peut-être été désactivé par le téléchargeur.
   Hide Channel: Cacher la chaîne
   Unhide Channel: Rétablir la chaîne
   More Options: Plus d'options
@@ -783,20 +787,20 @@ Video:
     Hide Stats: Masquer les stats
     Stats:
       Stats: Stats
-      Video ID: 'Identifiant de la vidéo : {videoId}'
-      Media Formats: 'Formats du média : {formats}'
-      Resolution: 'Résolution : {width}×{height}@{frameRate}'
-      Player Dimensions: 'Dimensions du lecteur : {width}×{height}'
-      Volume: 'Volume : {volumePercentage} %'
-      Bandwidth: 'Bande passante : {bandwidth} kb/s'
-      Bitrate: 'Débit binaire : {bitrate} kb/s'
-      Buffered: 'Mise en mémoire tampon : {bufferedPercentage} %'
-      CodecAudio: 'Codec : {audioCodec} ({audioItag})'
-      CodecsVideoAudioNoItags: 'Codecs : {videoCodec} / {audioCodec}'
-      CodecsVideoAudio: 'Codecs : {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})'
-      Dropped Frames / Total Frames: 'Images perdues : {droppedFrames} / Images totales : {totalFrames}'
+      Video ID: "Identifiant de la vidéo : {videoId}"
+      Media Formats: "Formats du média : {formats}"
+      Resolution: "Résolution : {width}×{height}@{frameRate}"
+      Player Dimensions: "Dimensions du lecteur : {width}×{height}"
+      Volume: "Volume : {volumePercentage} %"
+      Bandwidth: "Bande passante : {bandwidth} kb/s"
+      Bitrate: "Débit binaire : {bitrate} kb/s"
+      Buffered: "Mise en mémoire tampon : {bufferedPercentage} %"
+      CodecAudio: "Codec : {audioCodec} ({audioItag})"
+      CodecsVideoAudioNoItags: "Codecs : {videoCodec} / {audioCodec}"
+      CodecsVideoAudio: "Codecs : {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})"
+      Dropped Frames / Total Frames: "Images perdues : {droppedFrames} / Images totales : {totalFrames}"
     Skipped segment: Segment {segmentCategory} ignoré
-    TranslatedCaptionTemplate: '{language} (traduit depuis : {originalLanguage})'
+    TranslatedCaptionTemplate: "{language} (traduit depuis : {originalLanguage})"
     Exit Full Window: Quitter la fenêtre pleine
     Take Screenshot: Prendre une capture d'écran
     You appear to be offline: Vous semblez être hors ligne.
@@ -811,17 +815,17 @@ Video:
     Show Original Details: Afficher les détails originaux
     Show Modified Details: Afficher les détails modifiés
   DRMProtected: Les vidéos protégées par DRM ne peuvent pas être lues dans FreeTube, car elles nécessitent des composants propriétaires et à source fermée. Si vous souhaitez regarder cette vidéo, veuillez la visionner sur le site officiel de YouTube dans un navigateur Web prenant en charge le DRM.
-#& Playlists
+  #& Playlists
   Save Watched Progress: Enregistrer l'état de visionnage
   Watched Progress Saved: État de visionnage enregistré
 Playlist:
   #& About
-  View Full Playlist: 'Afficher la liste de lecture complète'
-  Last Updated On: 'Dernière mise à jour le'
+  View Full Playlist: "Afficher la liste de lecture complète"
+  Last Updated On: "Dernière mise à jour le"
 
-# On Video Watch Page
-#* Published
-#& Views
+  # On Video Watch Page
+  #* Published
+  #& Views
   Playlist: Liste de lecture
   Sort By:
     DateAddedNewest: Dernier ajouté en premier
@@ -836,42 +840,42 @@ Playlist:
     PublishedNewest: Dernier publié en premier
     PublishedOldest: Premier publié en premier
 Change Format:
-  Change Media Formats: 'Changer le format de la vidéo'
-  Use Dash Formats: 'Utiliser le format DASH'
-  Use Legacy Formats: 'Utiliser le format Legacy'
-  Use Audio Formats: 'Utiliser le format Audio'
+  Change Media Formats: "Changer le format de la vidéo"
+  Use Dash Formats: "Utiliser le format DASH"
+  Use Legacy Formats: "Utiliser le format Legacy"
+  Use Audio Formats: "Utiliser le format Audio"
   Audio formats are not available for this video: Le format Audio n'est pas disponible pour cette vidéo
   Dash formats are not available for this video: Le format DASH n'est pas disponible pour cette vidéo
   Legacy formats are not available for this video: Les formats héritage ne sont pas disponibles pour cette vidéo
 Share:
-  Share Video: 'Partager la vidéo'
-  Share Playlist: 'Partager la liste de lecture'
-  Copy Link: 'Copier le lien'
-  Open Link: 'Ouvrir le lien'
-  Copy Embed: 'Copier le code d''intégration'
-  Open Embed: 'Ouvrir le code d''intégration'
+  Share Video: "Partager la vidéo"
+  Share Playlist: "Partager la liste de lecture"
+  Copy Link: "Copier le lien"
+  Open Link: "Ouvrir le lien"
+  Copy Embed: "Copier le code d'intégration"
+  Open Embed: "Ouvrir le code d'intégration"
   # On Click
-  Invidious URL copied to clipboard: 'URL Individious copié dans le presse-papier'
-  Invidious Embed URL copied to clipboard: 'URL d''intégration Individious copié dans le presse-papier'
-  YouTube URL copied to clipboard: 'URL YouTube copié dans le presse-papiers'
-  YouTube Embed URL copied to clipboard: 'URL d''intégration YouTube copié dans le presse-papiers'
+  Invidious URL copied to clipboard: "URL Individious copié dans le presse-papier"
+  Invidious Embed URL copied to clipboard: "URL d'intégration Individious copié dans le presse-papier"
+  YouTube URL copied to clipboard: "URL YouTube copié dans le presse-papiers"
+  YouTube Embed URL copied to clipboard: "URL d'intégration YouTube copié dans le presse-papiers"
   Include Timestamp: Inclure l'horodatage
   YouTube Channel URL copied to clipboard: L'URL YouTube de la chaîne est copiée dans le presse-papiers
   Invidious Channel URL copied to clipboard: L'URL Invidious de la chaîne est copiée dans le presse-papiers
   Share Channel: Partager la chaîne
-Mini Player: 'Mini-lecteur'
+Mini Player: "Mini-lecteur"
 Comments:
-  Comments: 'Commentaires'
-  Click to View Comments: 'Afficher les commentaires'
-  Getting comment replies, please wait: 'Récupération des commentaires, veuillez patienter'
-  Hide Comments: 'Masquer les commentaires'
+  Comments: "Commentaires"
+  Click to View Comments: "Afficher les commentaires"
+  Getting comment replies, please wait: "Récupération des commentaires, veuillez patienter"
+  Hide Comments: "Masquer les commentaires"
   # Context: View 10 Replies, View 1 Reply
-  View: 'Voir'
-  Hide: 'Masquer'
-  Replies: 'Réponses'
-  Reply: 'Réponse'
-  There are no comments available for this video: 'Il n''y a aucun commentaire pour cette vidéo'
-  Load More Comments: 'Charger plus de commentaires'
+  View: "Voir"
+  Hide: "Masquer"
+  Replies: "Réponses"
+  Reply: "Réponse"
+  There are no comments available for this video: "Il n'y a aucun commentaire pour cette vidéo"
+  Load More Comments: "Charger plus de commentaires"
   There are no more comments for this video: Il n'y a plus de commentaires pour cette vidéo
   Newest first: Les plus récents d'abord
   Top comments: Top des commentaires
@@ -884,27 +888,27 @@ Comments:
   View {replyCount} replies: Voir les {replyCount} réponses
   Subscribed: Abonné(e)
   There are no comments available for this post: Il n'y a pas de commentaire associé à ce message
-Up Next: 'À suivre'
+Up Next: "À suivre"
 
 # Toast Messages
-Local API Error (Click to copy): 'Erreur d’API locale (cliquez pour copier)'
-Invidious API Error (Click to copy): 'Erreur d''API Invidious (Cliquez pour copier)'
-Falling back to Invidious API: 'Revenir à l''API Invidious'
-Falling back to Local API: 'Revenir à l''API locale'
-Loop is now disabled: 'La boucle est maintenant désactivée'
-Loop is now enabled: 'La boucle est maintenant activée'
-Shuffle is now disabled: 'Mode aléatoire désactivé'
-Shuffle is now enabled: 'Mode aléatoire activé'
-Playing Next Video: 'Lecture de la vidéo suivante'
-Playing Previous Video: 'Lecture de la vidéo précédente'
-Canceled next video autoplay: 'Annuler la lecture automatique'
-'The playlist has ended. Enable loop to continue playing': 'Fin de la liste de lecture. Activer la lecture en boucle pour continuer'
+Local API Error (Click to copy): "Erreur d’API locale (cliquez pour copier)"
+Invidious API Error (Click to copy): "Erreur d'API Invidious (Cliquez pour copier)"
+Falling back to Invidious API: "Revenir à l'API Invidious"
+Falling back to Local API: "Revenir à l'API locale"
+Loop is now disabled: "La boucle est maintenant désactivée"
+Loop is now enabled: "La boucle est maintenant activée"
+Shuffle is now disabled: "Mode aléatoire désactivé"
+Shuffle is now enabled: "Mode aléatoire activé"
+Playing Next Video: "Lecture de la vidéo suivante"
+Playing Previous Video: "Lecture de la vidéo précédente"
+Canceled next video autoplay: "Annuler la lecture automatique"
+"The playlist has ended. Enable loop to continue playing": "Fin de la liste de lecture. Activer la lecture en boucle pour continuer"
 
-Yes: 'Oui'
-No: 'Non'
+Yes: "Oui"
+No: "Non"
 Locale Name: Français
 Profile:
-  '{profile} is now the active profile': '{profile} est maintenant le profil actif'
+  "{profile} is now the active profile": "{profile} est maintenant le profil actif"
   Your default profile has been changed to your primary profile: Votre profil par défaut a été modifié en votre profil principal
   Removed {profile} from your profiles: Supprimer {profile} de vos profils
   Your default profile has been set to {profile}: Votre profil par défaut a été fixé à {profile}
@@ -927,14 +931,13 @@ Profile:
   Profile Select: Sélection du profil
   Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: Êtes-vous sûr(e) de vouloir supprimer les chaines sélectionnées ?  Ceci ne supprimera pas la chaine de tout autre profil.
   Subscription List: Liste des abonnements
-  ? This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.
-  : Ceci est votre profil principal.  Êtes-vous sûr(e) de vouloir supprimer les chaînes sélectionnées ?  Les mêmes chaînes seront supprimées dans tous les profils où elles se trouvent.
+  This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.: Ceci est votre profil principal.  Êtes-vous sûr(e) de vouloir supprimer les chaînes sélectionnées ?  Les mêmes chaînes seront supprimées dans tous les profils où elles se trouvent.
   No channel(s) have been selected: Aucune chaîne(s) n'a été sélectionnée
   Add Selected To Profile: Ajouter la sélection au profil
   Delete Selected: Supprimer la sélection
   Select None: Ne rien sélectionner
   Select All: Tout sélectionner
-  '{number} selected': '{number} sélectionné(s)'
+  "{number} selected": "{number} sélectionné(s)"
   Other Channels: Autres chaînes
   Profile Filter: Filtre de profil
   Profile Settings: Profil
@@ -962,7 +965,7 @@ Tooltips:
     Invidious Instance: L'instance Invidious à laquelle FreeTube se connectera pour les appels API.
     Thumbnail Preference: Toutes les miniatures dans FreeTube seront remplacées par une image extraite de la vidéo, floutée ou masquée, au lieu de la miniature par défaut.
     Fallback to Non-Preferred Backend on Failure: Lorsque votre API préférée a un problème, FreeTube tentera automatiquement d'utiliser votre API non préférée comme méthode de secours lorsqu'elle est activée.
-    Preferred API Backend: 'Choisissez l’API interne que FreeTube utilise pour obtenir les données : l’API locale est un extracteur intégré, l’API Invidious nécessite un serveur Invidious pour se connecter.'
+    Preferred API Backend: "Choisissez l’API interne que FreeTube utilise pour obtenir les données : l’API locale est un extracteur intégré, l’API Invidious nécessite un serveur Invidious pour se connecter."
     Region for Trending: Ceci vous permet de choisir les vidéos tendance du pays que vous souhaitez afficher.
     External Link Handling: "Choisissez le comportement par défaut quand on clique sur un lien qui ne peut être ouvert dans FreeTube.\nPar défaut, FreeTube ouvrira le lien dans votre navigateur par défaut.\n"
     Open Deep Links In New Window: Les URL transmises à FreeTube, par exemple via des extensions de redirection d'un navigateur web ou via des arguments en ligne de commande, seront ouvertes dans une nouvelle fenêtre.
@@ -971,7 +974,7 @@ Tooltips:
     Ignore Warnings: Suppression des avertissements lorsque le lecteur externe actuel ne prend pas en charge l'action en cours (par exemple, inversion des listes de lecture, etc.).
     Custom External Player Executable: Par défaut, FreeTube suppose que le lecteur externe choisi peut être trouvé via la variable d'environnement PATH. Si nécessaire, un chemin personnalisé peut être défini ici.
     External Player: La sélection du lecteur externe affichera une icône sur la miniature qui ouvrira la vidéo (liste de lecture, si prise en charge) dans le lecteur externe. Attention, les paramètres Invidious n'affectent pas les lecteurs externes.
-    DefaultCustomArgumentsTemplate: '(Par défaut : « {defaultCustomArguments} »)'
+    DefaultCustomArgumentsTemplate: "(Par défaut : « {defaultCustomArguments} »)"
     Ignore Default Arguments: Ne pas envoyer d'arguments par défaut au lecteur externe en dehors de l'URL de la vidéo (par exemple, la vitesse de lecture, l'URL de la liste de lecture, etc...). Les arguments personnalisés seront toujours transmis.
   Experimental Settings:
     Replace HTTP Cache: Désactive le cache HTTP d'Electron basé sur le disque et active un cache d'image personnalisé en mémoire. Ceci entraînera une augmentation de l'utilisation de la mémoire vive.
@@ -994,10 +997,10 @@ Search Bar:
   Remove: Retirer
 Are you sure you want to open this link?: Êtes-vous sûr(e) de vouloir ouvrir ce lien ?
 External link opening has been disabled in the general settings: L'ouverture des liens externes a été désactivée dans les paramètres généraux
-Downloading has completed: '{videoTitle} a fini de se télécharger'
-Starting download: 'Début du téléchargement de {videoTitle}'
-Downloading failed: 'Il y a eu un problème lors du téléchargement de {videoTitle}'
-Downloading canceled: 'Le téléchargement est annulé par l''utilisateur'
+Downloading has completed: "{videoTitle} a fini de se télécharger"
+Starting download: "Début du téléchargement de {videoTitle}"
+Downloading failed: "Il y a eu un problème lors du téléchargement de {videoTitle}"
+Downloading canceled: "Le téléchargement est annulé par l'utilisateur"
 Download folder does not exist: 'Le répertoire "$" de téléchargement n''existe pas. Mode sans répertoire activé.'
 Screenshot Success: Capture d'écran enregistrée
 Screenshot Error: La capture d’écran a échoué. {error}
@@ -1007,15 +1010,15 @@ Channels:
   Title: Liste des chaines
   Empty: Votre liste de chaînes est actuellement vide.
   Search bar placeholder: Rechercher des chaines
-  Count: '{number} chaîne(s) trouvée(s).'
+  Count: "{number} chaîne(s) trouvée(s)."
   Unsubscribe Prompt: Êtes-vous sûr(e) de vouloir vous désabonner de « {channelName} » ?
 Clipboard:
   Copy failed: La copie dans le presse-papiers a échoué
   Cannot access clipboard without a secure connection: Impossible d'accéder au presse-papiers sans une connexion sécurisée
 Chapters:
   Chapters: Chapitres
-  'Chapters list visible, current chapter: {chapterName}': 'Liste des chapitres visible, chapitre actuel : {chapterName}'
-  'Chapters list hidden, current chapter: {chapterName}': 'Liste des chapitres cachée, chapitre actuel : {chapterName}'
+  "Chapters list visible, current chapter: {chapterName}": "Liste des chapitres visible, chapitre actuel : {chapterName}"
+  "Chapters list hidden, current chapter: {chapterName}": "Liste des chapitres cachée, chapitre actuel : {chapterName}"
   Key Moments: Moments clés
 Preferences: Préférences
 Ok: OK
@@ -1023,8 +1026,8 @@ Hashtag:
   Hashtag: Mot-clé
   This hashtag does not currently have any videos: Ce mot-clé n'a actuellement aucune vidéo
 Go to page: Aller à {page}
-Channel Hidden: '{channel} ajouté au filtre de chaîne'
-Channel Unhidden: '{channel} retiré du filtre de chaîne'
+Channel Hidden: "{channel} ajouté au filtre de chaîne"
+Channel Unhidden: "{channel} retiré du filtre de chaîne"
 Trimmed input must be at least N characters long: L'entrée tronquée doit comporter au moins 1 caractère | L'entrée tronquée doit comporter au moins {length} caractères
 Tag already exists: L'étiquette « {tagName} » existe déjà
 Age Restricted:
@@ -1032,10 +1035,10 @@ Age Restricted:
   This video is age restricted: Cette vidéo est soumise à des restrictions d'âge
 Close Banner: Fermer la bannière
 # French is the only language that should change this (they have a space before the colon)
-Display Label: '{label} : {value}'
+Display Label: "{label} : {value}"
 checkmark: ✓
 Feed:
-  Feed Last Updated: 'Dernière mise à jour du flux {feedName} : {date}'
+  Feed Last Updated: "Dernière mise à jour du flux {feedName} : {date}"
   Refresh Feed: Rafraîchir {subscriptionName}
 Moments Ago: il y a quelques instants
 Yes, Delete: Oui, effacer
@@ -1064,21 +1067,21 @@ Keys:
   enter: Entrée
   plus: Plus
   shift: Maj
-KeyboardShortcutTemplate: '{label} ({shortcut})'
+KeyboardShortcutTemplate: "{label} ({shortcut})"
 Right-click or hold to see history: Clic droit ou maintenez pour voir l’historique
 Autoplay Interruption Timer: Lecture automatique annulée après {autoplayInterruptionIntervalHours} heures d'inactivité
 Description:
-  Expand Description: '...plus'
+  Expand Description: "...plus"
   Collapse Description: Montrer moins
 KeyboardShortcutPrompt:
   Keyboard Shortcuts: Raccourcis clavier
   Sections:
     Video:
-      Playback: 'Vidéo : Lecture'
-      General: 'Vidéo : Général'
+      Playback: "Vidéo : Lecture"
+      General: "Vidéo : Général"
     App:
-      General: 'Application : Générale'
-      Situational: 'Application : Situationnelle'
+      General: "Application : Générale"
+      Situational: "Application : Situationnelle"
   Show Keyboard Shortcuts: Afficher les raccourcis clavier
   History Forward: Aller à la page suivante
   Navigate to Settings: Naviguer vers la page des paramètres
@@ -1091,7 +1094,7 @@ KeyboardShortcutPrompt:
   Large Fast Forward: Avancer de 10 secondes / Avancer rapidement la vidéo en fonction de la vitesse de lecture actuelle
   Mute: Activer/Désactiver le son
   Decrease Video Speed: Diminuer la vitesse de la vidéo en fonction de l'intervalle de la vitesse de lecture vidéo
-  Fullscreen: 'Activer/désactiver le plein écran'
+  Fullscreen: "Activer/désactiver le plein écran"
   Increase Video Speed: Augmenter la vitesse de la vidéo en fonction de l'intervalle de la vitesse de lecture vidéo
   New Window: Créer une nouvelle fenêtre
   Large Rewind: Rembobiner de 10 secondes / Rembobiner la vidéo en fonction de la vitesse de lecture actuelle

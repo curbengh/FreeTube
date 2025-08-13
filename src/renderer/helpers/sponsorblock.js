@@ -11,7 +11,7 @@ async function getVideoHash(videoId) {
 }
 
 /**
- * @typedef {'sponsor' | 'selfpromo' | 'interaction' | 'intro' | 'outro' | 'preview' | 'music_offtopic' | 'filler'} SponsorBlockCategory
+ * @typedef {'sponsor' | 'selfpromo' | 'interaction' | 'intro' | 'outro' | 'preview' | 'music_offtopic' | 'filler' | 'hook'} SponsorBlockCategory
  */
 
 /**

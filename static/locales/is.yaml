@@ -1,34 +1,34 @@
 # Put the name of your locale in the same language
-Locale Name: 'Íslenska'
+Locale Name: "Íslenska"
 
 # Webkit Menu Bar
-File: 'Skrá'
-Quit: 'Hætta'
-Edit: 'Breyta'
-Undo: 'Afturkalla'
-Redo: 'Endurtaka'
-Cut: 'Klippa'
-Copy: 'Afrita'
-Paste: 'Líma'
-Delete: 'Eyða'
-Select all: 'Velja allt'
-Reload: 'Endurlesa'
-Force Reload: 'Þvinga endurlestur'
-Toggle Developer Tools: 'Víxla forritaratólum af/á'
-Actual size: 'Raunstærð'
-Zoom in: 'Renna að'
-Zoom out: 'Renna frá'
-Toggle fullscreen: 'Víxla skjáfylli af/á'
-Window: 'Gluggi'
-Minimize: 'Lágmarka'
-Close: 'Loka'
-Back: 'Til baka'
-Forward: 'Áfram'
+File: "Skrá"
+Quit: "Hætta"
+Edit: "Breyta"
+Undo: "Afturkalla"
+Redo: "Endurtaka"
+Cut: "Klippa"
+Copy: "Afrita"
+Paste: "Líma"
+Delete: "Eyða"
+Select all: "Velja allt"
+Reload: "Endurlesa"
+Force Reload: "Þvinga endurlestur"
+Toggle Developer Tools: "Víxla forritaratólum af/á"
+Actual size: "Raunstærð"
+Zoom in: "Renna að"
+Zoom out: "Renna frá"
+Toggle fullscreen: "Víxla skjáfylli af/á"
+Window: "Gluggi"
+Minimize: "Lágmarka"
+Close: "Loka"
+Back: "Til baka"
+Forward: "Áfram"
 
 # Global
 # Anything shared among components / views should be put here
 Global:
-  Videos: 'Myndskeið'
+  Videos: "Myndskeið"
   Shorts: Símamyndir
   Live: Í beinni
   Posts: Færslur
@@ -42,47 +42,48 @@ Global:
     Watching Count: 1 að horfa | {count} að horfa
     Like Count: 1 líkaði | {count} líkaði
     Comment Count: 1 athugasemd | {count} athugasemdir
-Version {versionNumber} is now available!  Click for more details: 'Útgáfa {versionNumber} er tiltæk!  Smelltu til að skoða nánar'
-Download From Site: 'Sækja af vefsvæði'
-A new blog is now available, {blogTitle}. Click to view more: 'Ný bloggfærsla er núna er tiltæk, {blogTitle}. Smelltu til að skoða nánar'
+Version {versionNumber} is now available!  Click for more details: "Útgáfa {versionNumber} er tiltæk!  Smelltu til að skoða nánar"
+Download From Site: "Sækja af vefsvæði"
+A new blog is now available, {blogTitle}. Click to view more: "Ný bloggfærsla er núna er tiltæk, {blogTitle}. Smelltu til að skoða nánar"
 
 # Search Bar
-Search / Go to URL: 'Leita / Fara á slóð'
+Search / Go to URL:
+  "Leita / Fara á slóð"
   # In Filter Button
 Search Filters:
-  Search Filters: 'Leitarsíur'
+  Search Filters: "Leitarsíur"
   Sort By:
-    Most Relevant: 'Mest viðeigandi'
-    Rating: 'Einkunn'
-    Upload Date: 'Dags. innsendingar'
-    View Count: 'Fjöldi áhorfa'
+    Most Relevant: "Mest viðeigandi"
+    Rating: "Einkunn"
+    Upload Date: "Dags. innsendingar"
+    View Count: "Fjöldi áhorfa"
   Time:
-    Time: 'Tími'
-    Any Time: 'Hvenær sem er'
-    Last Hour: 'Síðustu klukkustund'
-    Today: 'Í dag'
-    This Week: 'Í þessari viku'
-    This Month: 'Í þessum mánuði'
-    This Year: 'Á þessu ári'
+    Time: "Tími"
+    Any Time: "Hvenær sem er"
+    Last Hour: "Síðustu klukkustund"
+    Today: "Í dag"
+    This Week: "Í þessari viku"
+    This Month: "Í þessum mánuði"
+    This Year: "Á þessu ári"
   Type:
-    Type: 'Tegund'
-    All Types: 'Allar tegundir'
-    Videos: 'Myndskeið'
-    Channels: 'Rásir'
+    Type: "Tegund"
+    All Types: "Allar tegundir"
+    Videos: "Myndskeið"
+    Channels: "Rásir"
     #& Playlists
     Movies: Kvikmyndir
   Duration:
-    Duration: 'Tímalengd'
-    All Durations: 'Allar tímalengdir'
-    Short (< 4 minutes): 'Stutt (< 4 mínútur)'
-    Long (> 20 minutes): 'Langt (> 20 mínútur)'
-  # On Search Page
+    Duration: "Tímalengd"
+    All Durations: "Allar tímalengdir"
+    Short (< 4 minutes): "Stutt (< 4 mínútur)"
+    Long (> 20 minutes): "Langt (> 20 mínútur)"
+    # On Search Page
     Medium (4 - 20 minutes): Miðlungs (4 - 20 mínútur)
-  Search Results: 'Leitarniðurstöður'
-  Fetching results. Please wait: 'Sæki niðurstöður. Hinkraðu aðeins'
-  Fetch more results: 'Sækja fleiri niðurstöður'
-  There are no more results for this search: 'Engar fleiri niðurstöður samsvara leitinni þinni'
-# Sidebar
+  Search Results: "Leitarniðurstöður"
+  Fetching results. Please wait: "Sæki niðurstöður. Hinkraðu aðeins"
+  Fetch more results: "Sækja fleiri niðurstöður"
+  There are no more results for this search: "Engar fleiri niðurstöður samsvara leitinni þinni"
+  # Sidebar
   Features:
     HD: HD
     Subtitles: Skjátextar
@@ -97,11 +98,11 @@ Search Filters:
     Features: Eiginleikar
   Clear Filters: Hreinsa síur
 Subscriptions:
-    # On Subscriptions Page
-  Subscriptions: 'Áskriftir'
-  This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: 'Þetta notkunarsnið er með mikinn fjölda áskrifta. Þvinga notkun á RSS til að forðast takmarkanir á magni'
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': 'Listi með áskriftum er tómur í augnablikinu. Ef þú vilt flytja inn áskriftirnar þínar, geturðu farið í stillingar gagna og valið ''Flytja inn áskriftir'' eða leitað að rás og gerst áskrifandi að henni.'
-  Load More Videos: 'Hlaða inn fleiri myndskeiðum'
+  # On Subscriptions Page
+  Subscriptions: "Áskriftir"
+  This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: "Þetta notkunarsnið er með mikinn fjölda áskrifta. Þvinga notkun á RSS til að forðast takmarkanir á magni"
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.": "Listi með áskriftum er tómur í augnablikinu. Ef þú vilt flytja inn áskriftirnar þínar, geturðu farið í stillingar gagna og valið 'Flytja inn áskriftir' eða leitað að rás og gerst áskrifandi að henni."
+  Load More Videos: "Hlaða inn fleiri myndskeiðum"
   Error Channels: Hugbúnaðarrásir með villum
   Disabled Automatic Fetching: Þú hefur gert sjálfvirkt niðurhal áskrifta óvirkt. Endurlestu áskriftirnar og þær munu birtast hér.
   Empty Channels: Rásirnar sem þú ert með í áskrift eru er ekki með nein myndskeið.
@@ -109,18 +110,18 @@ Subscriptions:
   All Subscription Tabs Hidden: Allir áskriftaflipar eru faldir. Til að sjá efni hér, skaltu gera einhverja flipa sýnilega í "{subsection}" hlutanum í "{settingsSection}".
   Load More Posts: Hlaða inn fleiri færslum
   Empty Posts: Rásirnar sem þú ert áskrifandi að eru ekki með neinar færslur.
-More: 'Meira'
+More: "Meira"
 Trending:
-  Trending: 'Í umræðunni'
+  Trending: "Í umræðunni"
   Trending Tabs: Vinsælir flipar
   Movies: Kvikmyndir
   Gaming: Leikir
   Music: Tónlist
   Default: Sjálfgefið
-Most Popular: 'Vinsælast'
-Playlists: 'Spilunarlistar'
+Most Popular: "Vinsælast"
+Playlists: "Spilunarlistar"
 User Playlists:
-  Your Playlists: 'Spilunarlistarnir þínir'
+  Your Playlists: "Spilunarlistarnir þínir"
   Search bar placeholder: Leita að spilunarlistum
   Empty Search Message: Það eru engin myndskeið í þessum spilunarlista sem samsvara leitinni þinni
   You have no playlists. Click on the create new playlist button to create a new one.: Þú ert ekki með neina spilunarlista. Smelltu á hnappinn til að búa til nýjan spilunarlista.
@@ -163,7 +164,7 @@ User Playlists:
       Video has been removed. Click here to undo.: Myndskeiðið hefur verið fjarlægt. Smelltu hér til að afturkalla.
     Search for Videos: Leita að myndskeiðum
   AddVideoPrompt:
-    N playlists selected: '{playlistCount} valin'
+    N playlists selected: "{playlistCount} valin"
     Search in Playlists: Leita í spilunarlistum
     Save: Vista
     Toast:
@@ -173,8 +174,8 @@ User Playlists:
     Select a playlist to add your N videos to: Veldu spilunarlista til að bæta myndskeiðinu þínu á | Veldu spilunarlista til að bæta {videoCount}̣ myndskeiðunum þínum á
     Added {count} Times: Þegar bætt við | Bætt við {count} sinnum
     Allow Adding Duplicate Video(s): Leyfa að tvíteknum myndskeiðum sé bætt við
-    "{videoCount}/{totalVideoCount} Videos Will Be Added": '{videoCount}/{totalVideoCount} myndskeiðum verður bætt við'
-    "{videoCount}/{totalVideoCount} Videos Already Added": '{videoCount}/{totalVideoCount} myndskeiðum hefur þegar verið bætt við'
+    "{videoCount}/{totalVideoCount} Videos Will Be Added": "{videoCount}/{totalVideoCount} myndskeiðum verður bætt við"
+    "{videoCount}/{totalVideoCount} Videos Already Added": "{videoCount}/{totalVideoCount} myndskeiðum hefur þegar verið bætt við"
   CreatePlaylistPrompt:
     Create: Búa til
     New Playlist Name: Heiti á nýjum spilunarlista
@@ -201,12 +202,12 @@ User Playlists:
   Are you sure you want to remove {playlistItemCount} watched videos from this playlist? This cannot be undone: Ertu viss um að þú viljir fjarlægja 1 áhorft myndskeið af þessum spilunarlista? Þetta er ekki hægt að afturkalla. | Ertu viss um að þú viljir fjarlægja {playlistItemCount} áhorfð myndskeið af þessum spilunarlista? Þetta er ekki hægt að afturkalla.
   Export Playlist: Flytja út þennan spilunarlista
   The playlist has been successfully exported: Það tókst að flytja út þennan spilunarlista
-  TotalTimePlaylist: 'Heildartími: {duration}'
+  TotalTimePlaylist: "Heildartími: {duration}"
 History:
   # On History Page
-  History: 'Áhorf'
-  Watch History: 'Áhorfsferill'
-  Your history list is currently empty.: 'Listi með áhorfsferli er tómur í augnablikinu.'
+  History: "Áhorf"
+  Watch History: "Áhorfsferill"
+  Your history list is currently empty.: "Listi með áhorfsferli er tómur í augnablikinu."
   Search bar placeholder: Leita í áhorfsferli
   Empty Search Message: Það eru engin myndskeið í ferlinum þínum sem samsvara leitinni þinni
   Case Sensitive Search: Leit háð há-/lágstöfum
@@ -214,41 +215,42 @@ History:
   DateNewestHistory: Síðast horft á fremst
 Settings:
   # On Settings Page
-  Settings: 'Stillingar'
-  The app needs to restart for changes to take effect. Restart and apply change?: 'Þú þarft að endurræsa forritið svo breytingarnar taki gildi. á að endurræsa og virkja breytingar?'
+  Settings: "Stillingar"
+  The app needs to restart for changes to take effect. Restart and apply change?: "Þú þarft að endurræsa forritið svo breytingarnar taki gildi. á að endurræsa og virkja breytingar?"
   General Settings:
-    General Settings: 'Almennt'
-    Check for Updates: 'Athuga með uppfærslur'
-    Check for Latest Blog Posts: 'Athuga með nýjustu bloggfærslur'
-    Fallback to Non-Preferred Backend on Failure: 'Nota varaleið um ekki-forgangsbakenda þegar villa kemur upp'
-    Enable Search Suggestions: 'Virkja tillögur í leit'
-    Default Landing Page: 'Sjálfgefin upphafssíða'
-    Locale Preference: 'Umbeðin staðfærsla'
+    General Settings: "Almennt"
+    Check for Updates: "Athuga með uppfærslur"
+    Check for Latest Blog Posts: "Athuga með nýjustu bloggfærslur"
+    Fallback to Non-Preferred Backend on Failure: "Nota varaleið um ekki-forgangsbakenda þegar villa kemur upp"
+    Enable Search Suggestions: "Virkja tillögur í leit"
+    Default Landing Page: "Sjálfgefin upphafssíða"
+    Locale Preference: "Umbeðin staðfærsla"
     Preferred API Backend:
-      Preferred API Backend: 'Forgangsbakendi API-kerfisviðmóts'
-      Local API: 'Staðvært API-kerfisviðmót'
-      Invidious API: 'Invidious API-kerfisviðmót'
+      Preferred API Backend: "Forgangsbakendi API-kerfisviðmóts"
+      Local API: "Staðvært API-kerfisviðmót"
+      Invidious API: "Invidious API-kerfisviðmót"
     Video View Type:
-      Video View Type: 'Tegund myndskeiðsskoðunar'
-      Grid: 'Reitir'
-      List: 'Listi'
+      Video View Type: "Tegund myndskeiðsskoðunar"
+      Grid: "Reitir"
+      List: "Listi"
     Thumbnail Preference:
-      Thumbnail Preference: 'Kjörstillingar smámynda'
-      Default: 'Sjálfgefið'
-      Beginning: 'Upphaf'
-      Middle: 'Miðja'
-      End: 'Endir'
+      Thumbnail Preference: "Kjörstillingar smámynda"
+      Default: "Sjálfgefið"
+      Beginning: "Upphaf"
+      Middle: "Miðja"
+      End: "Endir"
       Hidden: Falið
       Blur: Móska
-    View all Invidious instance information: 'Skoða allar upplýsingar um Invidious-tilvik'
-    Region for Trending: 'Landssvæði sem skal miða vinsældir við'
-        #! List countries
+    View all Invidious instance information: "Skoða allar upplýsingar um Invidious-tilvik"
+    Region for Trending:
+      "Landssvæði sem skal miða vinsældir við"
+      #! List countries
     System Default: Sjálfgefið í kerfinu
     Clear Default Instance: Hreinsa út sjálfgefið tilvik
     Set Current Instance as Default: Stilla fyrirliggjandi tilvik sem sjálfgefið
     Current instance will be randomized on startup: Fyrirliggjandi tilvik verður tilgreint af handahófi í ræsingu
     No default instance has been set: Ekkert sjálfgefið tilvik hefur verið stillt
-    The currently set default instance is {instance}: 'Fyrirliggjandi sjálfgefna tilvikið er {instance}'
+    The currently set default instance is {instance}: "Fyrirliggjandi sjálfgefna tilvikið er {instance}"
     Current Invidious Instance: Fyrirliggjandi Invidious-tilvik
     External Link Handling:
       No Action: Ekkert gert
@@ -260,17 +262,17 @@ Settings:
       Tooltip: Hlaða viðbótarsíðum og athugasemdum sjálfkrafa inn.
     Open Deep Links In New Window: Opna slóðir sem beint er til FreeTube í nýjum glugga
   Theme Settings:
-    Theme Settings: 'Þema'
-    Match Top Bar with Main Color: 'Láta toppstiku samsvara aðallit'
-    Expand Side Bar by Default: 'Fletta sjálfgefið út hliðarstiku'
-    Disable Smooth Scrolling: 'Gera mjúkt skrun óvirkt'
-    UI Scale: 'Kvörðun viðmóts'
+    Theme Settings: "Þema"
+    Match Top Bar with Main Color: "Láta toppstiku samsvara aðallit"
+    Expand Side Bar by Default: "Fletta sjálfgefið út hliðarstiku"
+    Disable Smooth Scrolling: "Gera mjúkt skrun óvirkt"
+    UI Scale: "Kvörðun viðmóts"
     Base Theme:
-      Base Theme: 'Grunnþema'
-      Black: 'Svart'
-      Dark: 'Dökkt'
-      Light: 'Ljóst'
-      Dracula: 'Drakúla'
+      Base Theme: "Grunnþema"
+      Black: "Svart"
+      Dark: "Dökkt"
+      Light: "Ljóst"
+      Dracula: "Drakúla"
       System Default: Sjálfgefið í kerfinu
       Catppuccin Mocha: Catppuccin Mocha
       Pastel Pink: Pastelbleikt
@@ -288,30 +290,30 @@ Settings:
       Everforest Light Hard: Everforest Ljóst-skarpt
       Everforest Light Medium: Everforest Ljóst-miðlungs
     Main Color Theme:
-      Main Color Theme: 'Aðallitur þema'
-      Red: 'Rautt'
-      Pink: 'Bleikt'
-      Purple: 'Purpurablátt'
-      Deep Purple: 'Dökkpurpurablátt'
-      Indigo: 'Djúpfjólublátt'
-      Blue: 'Blátt'
-      Light Blue: 'Ljósblátt'
-      Cyan: 'Blágrænt'
-      Teal: 'Djúpblágrænt'
-      Green: 'Grænt'
-      Light Green: 'Ljósgrænt'
-      Lime: 'Límónugrænt'
-      Yellow: 'Gult'
-      Amber: 'Raflitt'
-      Orange: 'Appelsínugult'
-      Deep Orange: 'Dimmappelsínugult'
-      Dracula Cyan: 'Drakúla Blágrænt'
-      Dracula Green: 'Drakúla Grænt'
-      Dracula Orange: 'Drakúla Appelsínugult'
-      Dracula Pink: 'Drakúla Bleikt'
-      Dracula Purple: 'Drakúla Purpurablátt'
-      Dracula Red: 'Drakúla Rautt'
-      Dracula Yellow: 'Drakúla Gult'
+      Main Color Theme: "Aðallitur þema"
+      Red: "Rautt"
+      Pink: "Bleikt"
+      Purple: "Purpurablátt"
+      Deep Purple: "Dökkpurpurablátt"
+      Indigo: "Djúpfjólublátt"
+      Blue: "Blátt"
+      Light Blue: "Ljósblátt"
+      Cyan: "Blágrænt"
+      Teal: "Djúpblágrænt"
+      Green: "Grænt"
+      Light Green: "Ljósgrænt"
+      Lime: "Límónugrænt"
+      Yellow: "Gult"
+      Amber: "Raflitt"
+      Orange: "Appelsínugult"
+      Deep Orange: "Dimmappelsínugult"
+      Dracula Cyan: "Drakúla Blágrænt"
+      Dracula Green: "Drakúla Grænt"
+      Dracula Orange: "Drakúla Appelsínugult"
+      Dracula Pink: "Drakúla Bleikt"
+      Dracula Purple: "Drakúla Purpurablátt"
+      Dracula Red: "Drakúla Rautt"
+      Dracula Yellow: "Drakúla Gult"
       Catppuccin Mocha Rosewater: Catppuccin Mocha rósavatn
       Catppuccin Mocha Flamingo: Catppuccin Mocha flamingó
       Catppuccin Mocha Mauve: Catppuccin Mocha lillablátt
@@ -372,37 +374,38 @@ Settings:
       Everforest Light Aqua: Everforest Ljóssægrænt
       Everforest Light Blue: Everforest Ljósblátt
       Everforest Light Purple: Everforest Ljóspurpuralitað
-    Secondary Color Theme: 'Aukalitur þema'
-        #* Main Color Theme
+    Secondary Color Theme:
+      "Aukalitur þema"
+      #* Main Color Theme
     Hide Side Bar Labels: Fela skýringar á hliðarstiku
     Hide FreeTube Header Logo: Fela táknmynd FreeTube í haus
   Player Settings:
-    Player Settings: 'Spilari'
-    Play Next Video: 'Spila sjálfkrafa myndskeið sem mælt er með'
-    Turn on Subtitles by Default: 'Sjálfgefið virkja skjátexta'
-    Autoplay Videos: 'Ræsa myndskeið sjálfkrafa'
-    Proxy Videos Through Invidious: 'Beina myndskeiðum í gegnum Invidious-milliþjón'
-    Autoplay Playlists: 'Spila sjálfkrafa myndskeið í spilunarlista'
-    Enable Theatre Mode by Default: 'Sjálfgefið virkja bíóham (theater mode)'
-    Default Volume: 'Sjálfgefinn hljóðstyrkur'
-    Default Playback Rate: 'Sjálfgefinn afspilunarhraði'
+    Player Settings: "Spilari"
+    Play Next Video: "Spila sjálfkrafa myndskeið sem mælt er með"
+    Turn on Subtitles by Default: "Sjálfgefið virkja skjátexta"
+    Autoplay Videos: "Ræsa myndskeið sjálfkrafa"
+    Proxy Videos Through Invidious: "Beina myndskeiðum í gegnum Invidious-milliþjón"
+    Autoplay Playlists: "Spila sjálfkrafa myndskeið í spilunarlista"
+    Enable Theatre Mode by Default: "Sjálfgefið virkja bíóham (theater mode)"
+    Default Volume: "Sjálfgefinn hljóðstyrkur"
+    Default Playback Rate: "Sjálfgefinn afspilunarhraði"
     Default Video Format:
-      Default Video Format: 'Sjálfgefið skráasnið myndskeiða'
-      Dash Formats: 'DASH-skráasnið'
-      Legacy Formats: 'Eldri skráasnið'
-      Audio Formats: 'Hljóðskráasnið'
+      Default Video Format: "Sjálfgefið skráasnið myndskeiða"
+      Dash Formats: "DASH-skráasnið"
+      Legacy Formats: "Eldri skráasnið"
+      Audio Formats: "Hljóðskráasnið"
     Default Quality:
-      Default Quality: 'Sjálfgefin gæði'
-      Auto: 'Sjálfvirkt'
-      144p: '144p'
-      240p: '240p'
-      360p: '360p'
-      480p: '480p'
-      720p: '720p'
-      1080p: '1080p'
-      1440p: '1440p'
-      4k: '4k'
-      8k: '8k'
+      Default Quality: "Sjálfgefin gæði"
+      Auto: "Sjálfvirkt"
+      144p: "144p"
+      240p: "240p"
+      360p: "360p"
+      480p: "480p"
+      720p: "720p"
+      1080p: "1080p"
+      1440p: "1440p"
+      4k: "4k"
+      8k: "8k"
     Next Video Interval: Niðurtalning í sjálfvirka spilun
     Display Play Button In Video Player: Birta afspilunarhnapp í myndspilara
     Scroll Volume Over Video Player: Skruna hljóðstyrk ofan á myndspilara
@@ -432,17 +435,17 @@ Settings:
       Picture in Picture: Mynd-í-mynd
       External Player: Utanaðkomandi spilari ({externalPlayerName})
   Privacy Settings:
-    Privacy Settings: 'Gagnaleynd'
-    Remember History: 'Muna áhorfsferil'
-    Save Watched Progress: 'Vista framvindu áhorfs'
-    Clear Search Cache: 'Hreinsa skyndiminni leitar'
-    Are you sure you want to clear out your search cache?: 'Ertu viss um að þú viljir eyða skyndiminni leitar?'
-    Search cache has been cleared: 'Skyndiminni leitar var hreinsað'
-    Remove Watch History: 'Fjarlægja áhorfsferil'
-    Are you sure you want to remove your entire watch history?: 'Ertu viss um að þú viljir fjarlægja allan áhorfsferilinn þinn?'
-    Watch history has been cleared: 'Áhorfsferill var hreinsaður'
-    Remove All Subscriptions / Profiles: 'Fjarlægja allar áskriftir / notkunarsnið'
-    Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.: 'Ertu viss um að þú viljir fjarlægja allar áskriftir og notkunarsnið? Ekki er hægt að afturkalla þetta.'
+    Privacy Settings: "Gagnaleynd"
+    Remember History: "Muna áhorfsferil"
+    Save Watched Progress: "Vista framvindu áhorfs"
+    Clear Search Cache: "Hreinsa skyndiminni leitar"
+    Are you sure you want to clear out your search cache?: "Ertu viss um að þú viljir eyða skyndiminni leitar?"
+    Search cache has been cleared: "Skyndiminni leitar var hreinsað"
+    Remove Watch History: "Fjarlægja áhorfsferil"
+    Are you sure you want to remove your entire watch history?: "Ertu viss um að þú viljir fjarlægja allan áhorfsferilinn þinn?"
+    Watch history has been cleared: "Áhorfsferill var hreinsaður"
+    Remove All Subscriptions / Profiles: "Fjarlægja allar áskriftir / notkunarsnið"
+    Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.: "Ertu viss um að þú viljir fjarlægja allar áskriftir og notkunarsnið? Ekki er hægt að afturkalla þetta."
     Save Watched Videos With Last Viewed Playlist: Vista myndskeið sem horft var á með síðast notaða spilunarlista
     Remove All Playlists: Fjarlægja alla spilunarlista
     Are you sure you want to remove all your playlists?: Ertu viss um að þú viljir fjarlægja alla spilunarlistana þína?
@@ -458,27 +461,27 @@ Settings:
         Semi-auto: Hálfsjálfvirkt
         Never: Aldrei
   Subscription Settings:
-    Subscription Settings: 'Áskrift'
-    Fetch Feeds from RSS: 'Ná í streymi úr RSS'
+    Subscription Settings: "Áskrift"
+    Fetch Feeds from RSS: "Ná í streymi úr RSS"
     Fetch Automatically: Sækja streymi sjálfvirkt
     Confirm Before Unsubscribing: Staðfesta uppsögn áskriftar
     To: Við
-    'Limit the number of videos displayed for each channel': Takmarka fjölda myndskeiða sem birt eru fyrir hverja rás
+    "Limit the number of videos displayed for each channel": Takmarka fjölda myndskeiða sem birt eru fyrir hverja rás
   Distraction Free Settings:
-    Distraction Free Settings: 'Truflanaminnkandi'
-    Hide Video Views: 'Fela fjölda áhorfa á myndskeið'
-    Hide Video Likes And Dislikes: 'Fela hve mörgum líkar eða mislíkar myndskeið'
-    Hide Channel Subscribers: 'Fela fjölda áskrifenda myndskeiða'
-    Hide Comment Likes: 'Fela hve mörgum líkar athugasemdir'
-    Hide Recommended Videos: 'Fela myndskeið sem mælt er með'
-    Hide Trending Videos: 'Fela myndskeið í umræðunni'
-    Hide Popular Videos: 'Fela vinsæl myndskeið'
-    Hide Playlists: 'Fela spilunarlista'
-    Hide Live Chat: 'Fela spjall í beinni'
-    Hide Active Subscriptions: 'Fela virkar áskriftir'
+    Distraction Free Settings: "Truflanaminnkandi"
+    Hide Video Views: "Fela fjölda áhorfa á myndskeið"
+    Hide Video Likes And Dislikes: "Fela hve mörgum líkar eða mislíkar myndskeið"
+    Hide Channel Subscribers: "Fela fjölda áskrifenda myndskeiða"
+    Hide Comment Likes: "Fela hve mörgum líkar athugasemdir"
+    Hide Recommended Videos: "Fela myndskeið sem mælt er með"
+    Hide Trending Videos: "Fela myndskeið í umræðunni"
+    Hide Popular Videos: "Fela vinsæl myndskeið"
+    Hide Playlists: "Fela spilunarlista"
+    Hide Live Chat: "Fela spjall í beinni"
+    Hide Active Subscriptions: "Fela virkar áskriftir"
     Hide Live Streams: Fela streymi í beinni
     Hide Sharing Actions: Fela deiliaðgerðir
-    Hide Videos on Watch: 'Fela myndskeið eftir áhorf'
+    Hide Videos on Watch: "Fela myndskeið eftir áhorf"
     Hide Video Description: Fela lýsingu á myndskeiði
     Hide Comments: Fela athugasemdir
     Hide Chapters: Fela kafla
@@ -513,30 +516,30 @@ Settings:
     Hide Channel Posts: Fela "Færslur"-flipa rása
     Hide Subscriptions Posts: Fela áskriftarfærslur
   Data Settings:
-    Data Settings: 'Gögn'
-    Select Export Type: 'Veldu tegund útflutnings'
-    Import Subscriptions: 'Flytja inn áskriftir'
-    Export Subscriptions: 'Flytja út áskriftir'
-    Export FreeTube: 'Flytja út FreeTube'
-    Export YouTube: 'Flytja út YouTube'
-    Export NewPipe: 'Flytja út NewPipe'
-    Import History: 'Flytja inn áhorfsferil'
-    Export History: 'Flytja út áhorfsferil'
-    Profile object has insufficient data, skipping item: 'Atriði notkunarsniðs er ekki með næg gögn, sleppi þessu'
-    All subscriptions and profiles have been successfully imported: 'Innflutningur á öllum áskriftum og notkunarsniðum tókst'
-    All subscriptions have been successfully imported: 'Innflutningur á öllum áskriftum tókst'
-    Invalid subscriptions file: 'Ógild áskriftaskrá'
-    This might take a while, please wait: 'Þetta getur tekið dálítinn tíma, sýndu smá þolinmæði'
-    Invalid history file: 'Ógild áhorfsferilskrá'
-    Subscriptions have been successfully exported: 'Úflutningur á áskriftum tókst'
-    History object has insufficient data, skipping item: 'Atriði áhorfsferils er ekki með næg gögn, sleppi þessu'
-    All watched history has been successfully imported: 'Allur áhorfsferillinn var fluttur inn'
-    All watched history has been successfully exported: 'Allur áhorfsferillinn var fluttur út'
-    Unable to read file: 'Gat ekki lesið skrá'
-    Unable to write file: 'Gat ekki skrifað skrá'
-    Unknown data key: 'Óþekktur gagnalykill'
-    How do I import my subscriptions?: 'Hvernig flyt ég inn áskriftirnar mínar?'
-    Manage Subscriptions: 'Sýsla með áskriftir'
+    Data Settings: "Gögn"
+    Select Export Type: "Veldu tegund útflutnings"
+    Import Subscriptions: "Flytja inn áskriftir"
+    Export Subscriptions: "Flytja út áskriftir"
+    Export FreeTube: "Flytja út FreeTube"
+    Export YouTube: "Flytja út YouTube"
+    Export NewPipe: "Flytja út NewPipe"
+    Import History: "Flytja inn áhorfsferil"
+    Export History: "Flytja út áhorfsferil"
+    Profile object has insufficient data, skipping item: "Atriði notkunarsniðs er ekki með næg gögn, sleppi þessu"
+    All subscriptions and profiles have been successfully imported: "Innflutningur á öllum áskriftum og notkunarsniðum tókst"
+    All subscriptions have been successfully imported: "Innflutningur á öllum áskriftum tókst"
+    Invalid subscriptions file: "Ógild áskriftaskrá"
+    This might take a while, please wait: "Þetta getur tekið dálítinn tíma, sýndu smá þolinmæði"
+    Invalid history file: "Ógild áhorfsferilskrá"
+    Subscriptions have been successfully exported: "Úflutningur á áskriftum tókst"
+    History object has insufficient data, skipping item: "Atriði áhorfsferils er ekki með næg gögn, sleppi þessu"
+    All watched history has been successfully imported: "Allur áhorfsferillinn var fluttur inn"
+    All watched history has been successfully exported: "Allur áhorfsferillinn var fluttur út"
+    Unable to read file: "Gat ekki lesið skrá"
+    Unable to write file: "Gat ekki skrifað skrá"
+    Unknown data key: "Óþekktur gagnalykill"
+    How do I import my subscriptions?: "Hvernig flyt ég inn áskriftirnar mínar?"
+    Manage Subscriptions: "Sýsla með áskriftir"
     Import Playlists: Flytja inn spilunarlista
     Export Playlists: Flytja út spilunarlista
     Playlist insufficient data: Ónóg gögn fyrir "{playlist}" spilunarlista, sleppi atriðinu
@@ -549,23 +552,23 @@ Settings:
       Label: Flytja út spilunarlista fyrir eldri útgáfur FreeTube
       Tooltip: "Þessi valkostur flytur út myndskeið úr öllum spilunarlistum inn í einn spilunarlista sem kallast 'Eftirlæti'.\nHér er skýrt hvernig eigi að flytja út eða inn myndskeið í spilunarlistum fyrir eldri útgáfur FreeTube:\n 1. Flyttu út spilunarlistana þína með þennan valkost virkann.\n2. Eyddu út öllum fyrirliggjandi spilunarlistum hjá þér með valkostinum 'Fjarlægja alla spilunarlista' í stillingum gagnaleyndar.\n3. Ræstu eldri útgáfu FreeTube og flyttu inn spilunarlistana sem þú fluttir út.\""
   Proxy Settings:
-    Proxy Settings: 'Milliþjónn (proxy)'
-    Enable Tor / Proxy: 'Virkja Tor / milliþjón'
-    Proxy Protocol: 'Samskiptamáti milliþjóns'
-    Proxy Host: 'Hýsilvél milliþjóns'
-    Proxy Port Number: 'Númer á gátt milliþjóns'
-    Clicking on Test Proxy will send a request to: 'Ef smellt er á ''Prófa milliþjón'' verður send beiðni á'
-    Test Proxy: 'Prófa milliþjón'
-    Your Info: 'Upplýsingar um þig'
-    Ip: 'IP-vistfang'
-    Country: 'Land'
-    Region: 'Hérað'
-    City: 'Borg/Sveitarfélag'
-    Error getting network information. Is your proxy configured properly?: 'Það tókst ekki að sækja upplýsingar um netkerfið. Er milliþjónninn rétt uppsettur?'
+    Proxy Settings: "Milliþjónn (proxy)"
+    Enable Tor / Proxy: "Virkja Tor / milliþjón"
+    Proxy Protocol: "Samskiptamáti milliþjóns"
+    Proxy Host: "Hýsilvél milliþjóns"
+    Proxy Port Number: "Númer á gátt milliþjóns"
+    Clicking on Test Proxy will send a request to: "Ef smellt er á 'Prófa milliþjón' verður send beiðni á"
+    Test Proxy: "Prófa milliþjón"
+    Your Info: "Upplýsingar um þig"
+    Ip: "IP-vistfang"
+    Country: "Land"
+    Region: "Hérað"
+    City: "Borg/Sveitarfélag"
+    Error getting network information. Is your proxy configured properly?: "Það tókst ekki að sækja upplýsingar um netkerfið. Er milliþjónninn rétt uppsettur?"
     Proxy Warning: FreeTube er ekki með innbyggðan milliþjón en getur tengst við utanaðkomandi milliþjóna, til dæmis einhvern sem keyrir á vélinni þinni eins og Tor eða fjartengdan milliþjón á borð við SOCKS5-milliþjóna sem sumar VPN-þjónustur bjóða. Ef þetta er virkt skaltu ganga úr skugga um að milliþjónninn/Tor sé rétt stillt, annars mun FreeTube ekki geta sótt nein gögn.
   SponsorBlock Settings:
     Notify when sponsor segment is skipped: Láta vita þegar kostaður hluti er hunsaður
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': SponsorBlock API-slóð (sjálfgefið er https://sponsor.ajay.app)
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)": SponsorBlock API-slóð (sjálfgefið er https://sponsor.ajay.app)
     Enable SponsorBlock: Virkja SponsorBlock
     SponsorBlock Settings: SponsorBlock
     Skip Options:
@@ -577,7 +580,7 @@ Settings:
     Category Color: Litur flokks
     UseDeArrowTitles: Nota DeArrow myndskeiðatitla
     UseDeArrowThumbnails: Nota DeArrow fyrir smámyndir
-    'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': Slóð á API-kerfisviðmót DeArrow Thumbnail Generator smámyndagerðar (sjálfgefið er https://dearrow-thumb.ajay.app)
+    "DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)": Slóð á API-kerfisviðmót DeArrow Thumbnail Generator smámyndagerðar (sjálfgefið er https://dearrow-thumb.ajay.app)
   External Player Settings:
     Custom External Player Arguments: Sérsniðin viðföng fyrir utanaðkomandi spilara
     Custom External Player Executable: Sérsniðin skipun fyrir utanaðkomandi spilara
@@ -616,68 +619,67 @@ Settings:
   Return to Settings Menu: Fara aftur í stillingavalmynd
 About:
   #On About page
-  About: 'Um hugbúnaðinn'
-  Beta: 'Beta-prófunarútgáfa'
-  Source code: 'Grunnkóði'
-  Downloads / Changelog: 'Sóttar skrár / Breytingaskrá'
-  GitHub releases: 'Útgáfur af GitHub'
-  Help: 'Hjálp'
-  FreeTube Wiki: 'FreeTube wikivefur'
-  FAQ: 'FAQ / Algengar spurningar'
-  Report a problem: 'Tilkynna vandamál'
-  GitHub issues: 'GitHub verkbeiðnir'
-  Please check for duplicates before posting: 'Athugaðu hvort fyrir séu eins fyrirspurnir áður en þú sendir nýja'
-  Website: 'Vefsvæði'
-  Blog: 'Blogg'
-  Email: 'Tölvupóstur'
-  Mastodon: 'Mastodon'
-  Chat on Matrix: 'Spjall á Matrix'
-  Please read the: 'Endilega lestu'
-  room rules: 'reglur spjallsins'
-  Translate: 'Þýða'
-  Credits: 'Framlög'
-  FreeTube is made possible by: 'FreeTube er gert mögulegt af'
-  these people and projects: 'þessu fólki og verkefnum'
-  Donate: 'Styrkja'
+  About: "Um hugbúnaðinn"
+  Beta: "Beta-prófunarútgáfa"
+  Source code: "Grunnkóði"
+  Downloads / Changelog: "Sóttar skrár / Breytingaskrá"
+  GitHub releases: "Útgáfur af GitHub"
+  Help: "Hjálp"
+  FreeTube Wiki: "FreeTube wikivefur"
+  FAQ: "FAQ / Algengar spurningar"
+  Report a problem: "Tilkynna vandamál"
+  GitHub issues: "GitHub verkbeiðnir"
+  Please check for duplicates before posting: "Athugaðu hvort fyrir séu eins fyrirspurnir áður en þú sendir nýja"
+  Website: "Vefsvæði"
+  Blog: "Blogg"
+  Email: "Tölvupóstur"
+  Mastodon: "Mastodon"
+  Chat on Matrix: "Spjall á Matrix"
+  Please read the: "Endilega lestu"
+  room rules: "reglur spjallsins"
+  Translate: "Þýða"
+  Credits: "Framlög"
+  FreeTube is made possible by: "FreeTube er gert mögulegt af"
+  these people and projects: "þessu fólki og verkefnum"
+  Donate: "Styrkja"
 
   Discussions: Umræður
   Licensed under the: Gefið út með notkunarleyfinu
   AGPLv3: AGPLv3
 Profile:
-  Profile Select: 'Val á notkunarsniði'
-  Profile Filter: 'Sía notkunarsnið'
-  All Channels: 'Allar rásir'
-  Profile Manager: 'Sýsla með notkunarsnið'
-  Create New Profile: 'Búa til nýtt notkunarsnið'
-  Edit Profile: 'Breyta notkunarsniði'
-  Color Picker: 'Litaplokkari'
-  Custom Color: 'Sérsniðinn litur'
-  Profile Preview: 'Forskoðun notkunarsniðs'
-  Create Profile: 'Búa til notkunarsnið'
-  Update Profile: 'Uppfæra notkunarsnið'
-  Make Default Profile: 'Gera að sjálfgefnu notkunarsniði'
-  Delete Profile: 'Eyða notkunarsniði'
-  Are you sure you want to delete this profile?: 'Ertu viss um að þú viljir eyða þessu notkunarsniði?'
-  All subscriptions will also be deleted.: 'Öllum áskriftum verður einnig eytt.'
-  Your profile name cannot be empty: 'Nafn notkunarsniðsins má ekki vera tómt'
-  Profile has been created: 'Notkunarsnið hefur verið útbúið'
-  Profile has been updated: 'Notkunarsnið hefur verið uppfært'
-  Your default profile has been set to {profile}: 'Sjálfgefið notandasnið þitt hefur stillt sem {profile}'
-  Removed {profile} from your profiles: 'Fjarlægði {profile} úr notkunarsniðunum þínum'
-  Your default profile has been changed to your primary profile: 'Sjálfgefið notandasnið þitt hefur stillt á aðalnotkunarsniðið þitt'
-  '{profile} is now the active profile': '{profile} er núna virka notkunarsniðið'
-  Subscription List: 'Áskriftalisti'
-  Other Channels: 'Aðrar rásir'
-  '{number} selected': '{number} valið'
-  Select All: 'Velja allt'
-  Select None: 'Velja ekkert'
-  Delete Selected: 'Eyða völdu'
-  Add Selected To Profile: 'Breyta völdu við notkunarsnið'
-  No channel(s) have been selected: 'Engin rás hefur verið valin'
-  ? This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.
-  : 'Þetta er aðalnotkunarsnið þitt. Ertu viss um að þú viljir eyða völdu rásunum? Þessum sömu rásum verður eytt úr öllum þeim notkunarsniðum þar sem þær finnast.'
-  Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: 'Ertu viss um að þú viljir eyða völdu rásunum? Þetta mun ekki eyða rásunum úr öðrum notkunarsniðum.'
-#On Channel Page
+  Profile Select: "Val á notkunarsniði"
+  Profile Filter: "Sía notkunarsnið"
+  All Channels: "Allar rásir"
+  Profile Manager: "Sýsla með notkunarsnið"
+  Create New Profile: "Búa til nýtt notkunarsnið"
+  Edit Profile: "Breyta notkunarsniði"
+  Color Picker: "Litaplokkari"
+  Custom Color: "Sérsniðinn litur"
+  Profile Preview: "Forskoðun notkunarsniðs"
+  Create Profile: "Búa til notkunarsnið"
+  Update Profile: "Uppfæra notkunarsnið"
+  Make Default Profile: "Gera að sjálfgefnu notkunarsniði"
+  Delete Profile: "Eyða notkunarsniði"
+  Are you sure you want to delete this profile?: "Ertu viss um að þú viljir eyða þessu notkunarsniði?"
+  All subscriptions will also be deleted.: "Öllum áskriftum verður einnig eytt."
+  Your profile name cannot be empty: "Nafn notkunarsniðsins má ekki vera tómt"
+  Profile has been created: "Notkunarsnið hefur verið útbúið"
+  Profile has been updated: "Notkunarsnið hefur verið uppfært"
+  Your default profile has been set to {profile}: "Sjálfgefið notandasnið þitt hefur stillt sem {profile}"
+  Removed {profile} from your profiles: "Fjarlægði {profile} úr notkunarsniðunum þínum"
+  Your default profile has been changed to your primary profile: "Sjálfgefið notandasnið þitt hefur stillt á aðalnotkunarsniðið þitt"
+  "{profile} is now the active profile": "{profile} er núna virka notkunarsniðið"
+  Subscription List: "Áskriftalisti"
+  Other Channels: "Aðrar rásir"
+  "{number} selected": "{number} valið"
+  Select All: "Velja allt"
+  Select None: "Velja ekkert"
+  Delete Selected: "Eyða völdu"
+  Add Selected To Profile: "Breyta völdu við notkunarsnið"
+  No channel(s) have been selected: "Engin rás hefur verið valin"
+  This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.: "Þetta er aðalnotkunarsnið þitt. Ertu viss um að þú viljir eyða völdu rásunum? Þessum sömu rásum verður eytt úr öllum þeim notkunarsniðum þar sem þær finnast."
+  Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: "Ertu viss um að þú viljir eyða völdu rásunum? Þetta mun ekki eyða rásunum úr öðrum notkunarsniðum."
+  #On Channel Page
   Profile Settings: Notkunarsnið
   Toggle Profile List: Víxla lista með notkunarsniðum af/á
   Profile Name: Heiti notkunarsniðs
@@ -686,31 +688,31 @@ Profile:
   Open Profile Dropdown: Opna fellivalmynd notkunarsniðs
   Close Profile Dropdown: Loka fellivalmynd notkunarsniðs
 Channel:
-  Subscribe: 'Gerast áskrifandi'
-  Unsubscribe: 'Segja upp áskrift'
-  Channel has been removed from your subscriptions: 'Rás var fjarlægð úr áskriftunum þínum'
-  Removed subscription from {count} other channel(s): 'Fjarlægði áskrift úr {count} rás(um) til viðbótar'
-  Added channel to your subscriptions: 'Bætti rás í áskriftirnar þínar'
-  Search Channel: 'Leita á rás'
-  Your search results have returned 0 results: 'Leitin skilaði 0 niðurstöðum'
+  Subscribe: "Gerast áskrifandi"
+  Unsubscribe: "Segja upp áskrift"
+  Channel has been removed from your subscriptions: "Rás var fjarlægð úr áskriftunum þínum"
+  Removed subscription from {count} other channel(s): "Fjarlægði áskrift úr {count} rás(um) til viðbótar"
+  Added channel to your subscriptions: "Bætti rás í áskriftirnar þínar"
+  Search Channel: "Leita á rás"
+  Your search results have returned 0 results: "Leitin skilaði 0 niðurstöðum"
   Videos:
-    Videos: 'Myndskeið'
-    This channel does not currently have any videos: 'Þessi rás er ekki með nein myndskeið'
+    Videos: "Myndskeið"
+    This channel does not currently have any videos: "Þessi rás er ekki með nein myndskeið"
     Sort Types:
-      Newest: 'Nýjast'
-      Oldest: 'Elst'
-      Most Popular: 'Vinsælast'
+      Newest: "Nýjast"
+      Oldest: "Elst"
+      Most Popular: "Vinsælast"
   Playlists:
-    Playlists: 'Spilunarlistar'
-    This channel does not currently have any playlists: 'Þessi rás er ekki með neina spilunarlista'
+    Playlists: "Spilunarlistar"
+    This channel does not currently have any playlists: "Þessi rás er ekki með neina spilunarlista"
     Sort Types:
-      Last Video Added: 'Síðast viðbætta myndskeið'
-      Newest: 'Nýjast'
-      Oldest: 'Elst'
+      Last Video Added: "Síðast viðbætta myndskeið"
+      Newest: "Nýjast"
+      Oldest: "Elst"
   About:
-    About: 'Um rásina'
-    Channel Description: 'Lýsing á rás'
-    Featured Channels: 'Rásir í deiglunni'
+    About: "Um rásina"
+    Channel Description: "Lýsing á rás"
+    Featured Channels: "Rásir í deiglunni"
     Tags:
       Tags: Merki
       Search for: Leita að „{tag}“
@@ -728,7 +730,7 @@ Channel:
     This channel currently does not have any posts: Þessi rás er ekki með neinar færslur
     Reveal Answers: Birta svör
     Hide Answers: Fela svör
-    votes: '{votes} atkvæði'
+    votes: "{votes} atkvæði"
     Video hidden by FreeTube: Myndskeið falið af FreeTube
     View Full Post: Skoða alla færsluna
     Viewing Posts Only Supported By Invidious: Einungis er hægt að skoða innsendar færslur á Invidious. Farðu á samfélagsflipa rásar til að skoða efni þar án Invidious.
@@ -747,49 +749,49 @@ Channel:
     Courses: Kennsluefni
     This channel does not currently have any courses: Þessi rás er ekki með neitt kennsluefni
 Video:
-  Mark As Watched: 'Merkja sem búið að horfa á'
-  Remove From History: 'Fjarlægja úr áhorfsferli'
-  Video has been marked as watched: 'Myndskeið hefur verið merkt sem skoðað'
-  Video has been removed from your history: 'Myndskeið hefur verið fjarlægt úr áhorfsferlinum þínum'
-  Save Video: 'Vista myndskeið'
-  Video has been saved: 'Myndskeið hefur verið vistað'
-  Video has been removed from your saved list: 'Myndskeið hefur verið fjarlægt úr listanum yfir vistað'
-  Open in YouTube: 'Opna í YouTube'
-  Copy YouTube Link: 'Afrita YouTube-tengil'
-  Open YouTube Embedded Player: 'Opna ívafinn YouTube-spilara'
-  Copy YouTube Embedded Player Link: 'Afrita tengil á ívafinn YouTube-spilara'
-  Open in Invidious: 'Opna í Invidious'
-  Copy Invidious Link: 'Afrita Invidious-tengil'
-  Open Channel in YouTube: 'Opna rás í YouTube'
-  Copy YouTube Channel Link: 'Afrita tengil YouTube-rásar'
-  Open Channel in Invidious: 'Opna rás í Invidious'
-  Copy Invidious Channel Link: 'Afrita tengil Invidious-rásar'
-  Views: 'Áhorf'
-  Loop Playlist: 'Endurtaka spilunarlista endalaust'
-  Shuffle Playlist: 'Stokka spilunarlista'
-  Reverse Playlist: 'Snúa við spilunarlista'
-  Play Next Video: 'Spila næsta myndskeið'
-  Play Previous Video: 'Spila fyrra myndskeið'
-  Watched: 'Búið að horfa'
-  Autoplay: 'Spila sjálfkrafa'
-  Starting soon, please refresh the page to check again: 'Byrjar bráðum, endurlestu síðuna til að fylgjast með'
+  Mark As Watched: "Merkja sem búið að horfa á"
+  Remove From History: "Fjarlægja úr áhorfsferli"
+  Video has been marked as watched: "Myndskeið hefur verið merkt sem skoðað"
+  Video has been removed from your history: "Myndskeið hefur verið fjarlægt úr áhorfsferlinum þínum"
+  Save Video: "Vista myndskeið"
+  Video has been saved: "Myndskeið hefur verið vistað"
+  Video has been removed from your saved list: "Myndskeið hefur verið fjarlægt úr listanum yfir vistað"
+  Open in YouTube: "Opna í YouTube"
+  Copy YouTube Link: "Afrita YouTube-tengil"
+  Open YouTube Embedded Player: "Opna ívafinn YouTube-spilara"
+  Copy YouTube Embedded Player Link: "Afrita tengil á ívafinn YouTube-spilara"
+  Open in Invidious: "Opna í Invidious"
+  Copy Invidious Link: "Afrita Invidious-tengil"
+  Open Channel in YouTube: "Opna rás í YouTube"
+  Copy YouTube Channel Link: "Afrita tengil YouTube-rásar"
+  Open Channel in Invidious: "Opna rás í Invidious"
+  Copy Invidious Channel Link: "Afrita tengil Invidious-rásar"
+  Views: "Áhorf"
+  Loop Playlist: "Endurtaka spilunarlista endalaust"
+  Shuffle Playlist: "Stokka spilunarlista"
+  Reverse Playlist: "Snúa við spilunarlista"
+  Play Next Video: "Spila næsta myndskeið"
+  Play Previous Video: "Spila fyrra myndskeið"
+  Watched: "Búið að horfa"
+  Autoplay: "Spila sjálfkrafa"
+  Starting soon, please refresh the page to check again: "Byrjar bráðum, endurlestu síðuna til að fylgjast með"
   # As in a Live Video
-  Live: 'Beint'
-  Live Now: 'Í beinni útsendingu núna'
-  Live Chat: 'Spjall í beinni'
-  Enable Live Chat: 'Virkja spjall í beinni'
-  Live Chat is currently not supported in this build.: 'Spjall í beinni er ekki stutt í þessari byggingarútgáfu.'
-  Live chat is enabled. Chat messages will appear here once sent.: 'Beint spjall er virkt. Skilaboð spjallsins munu birtast hér.'
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': 'Spjall í beinni er ekki stutt í Invidious API-kerfisviðmótinu. Nauðsynlegt er að vera með beina tengingu við YouTube.'
-  Download Video: 'Sækja myndskeið'
-  video only: 'einungis myndmerki'
-  audio only: 'einungis hljóð'
+  Live: "Beint"
+  Live Now: "Í beinni útsendingu núna"
+  Live Chat: "Spjall í beinni"
+  Enable Live Chat: "Virkja spjall í beinni"
+  Live Chat is currently not supported in this build.: "Spjall í beinni er ekki stutt í þessari byggingarútgáfu."
+  Live chat is enabled. Chat messages will appear here once sent.: "Beint spjall er virkt. Skilaboð spjallsins munu birtast hér."
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.": "Spjall í beinni er ekki stutt í Invidious API-kerfisviðmótinu. Nauðsynlegt er að vera með beina tengingu við YouTube."
+  Download Video: "Sækja myndskeið"
+  video only: "einungis myndmerki"
+  audio only: "einungis hljóð"
   Published:
     In less than a minute: eftir minna en mínútu
-  Published on: 'Gefið út'
-  Streamed on: 'Streymt'
-  Started streaming on: 'Byrjaði streymi'
-#& Videos
+  Published on: "Gefið út"
+  Streamed on: "Streymt"
+  Started streaming on: "Byrjaði streymi"
+  #& Videos
   Sponsor Block category:
     music offtopic: Tónlist óskyld efni
     interaction: Gagnvirkni
@@ -799,6 +801,7 @@ Video:
     outro: Afkynning
     recap: Upprifjun
     filler: Uppfylling
+    hook: Hook
   External Player:
     Unsupported Actions:
       looping playlists: endurtaka spilunarlista
@@ -808,7 +811,7 @@ Video:
       setting a playback rate: stilla hraða afspilunar
       starting video at offset: byrja myndskeið á hliðrun
       opening specific video in a playlist (falling back to opening the video): opna tiltekið myndskeið í spilunarlista (til vara að opna myndskeiðið)
-    UnsupportedActionTemplate: '{externalPlayer} styður ekki: {action}'
+    UnsupportedActionTemplate: "{externalPlayer} styður ekki: {action}"
     OpeningTemplate: Opna {videoOrPlaylist} eftir {externalPlayer}...
     playlist: spilunarlisti
     video: myndskeið
@@ -817,25 +820,25 @@ Video:
   Show Super Chat Comment: Birta athugasemd Super Chat
   Scroll to Bottom: Skruna neðst
   Upcoming: Á næstunni
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': Spjall í beinni er ekki tiltækt fyrir þetta streymi. Sá sem sendi þetta inn gæti hafa gert það óvirkt.
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.": Spjall í beinni er ekki tiltækt fyrir þetta streymi. Sá sem sendi þetta inn gæti hafa gert það óvirkt.
   Unhide Channel: Birta rás
   Hide Channel: Fela rás
   More Options: Fleiri valkostir
   Player:
     Stats:
-      Player Dimensions: 'Stærðir spilara: {width}x{height}'
-      Bitrate: 'Bitahraði: {bitrate} kbps'
-      Resolution: 'Upplausn: {width}x{height}@{frameRate}'
-      Volume: 'Hljóðstyrkur: {volumePercentage}%'
+      Player Dimensions: "Stærðir spilara: {width}x{height}"
+      Bitrate: "Bitahraði: {bitrate} kbps"
+      Resolution: "Upplausn: {width}x{height}@{frameRate}"
+      Volume: "Hljóðstyrkur: {volumePercentage}%"
       Stats: Tölfræði
-      Bandwidth: 'Bandbreidd: {bandwidth} kbps'
-      Buffered: 'Biðminni: {bufferedPercentage}%'
-      CodecsVideoAudio: 'Kóðunarlyklar: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})'
-      CodecsVideoAudioNoItags: 'Kóðunarlyklar: {videoCodec} / {audioCodec}'
-      Video ID: 'Auðkenni myndskeiðs: {videoId}'
-      Media Formats: 'Snið efnis: {formats}'
-      CodecAudio: 'Kóðunarlykill: {audioCodec} ({audioItag})'
-      Dropped Frames / Total Frames: 'Römmum sleppt: {droppedFrames} / Rammar alls: {totalFrames}'
+      Bandwidth: "Bandbreidd: {bandwidth} kbps"
+      Buffered: "Biðminni: {bufferedPercentage}%"
+      CodecsVideoAudio: "Kóðunarlyklar: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})"
+      CodecsVideoAudioNoItags: "Kóðunarlyklar: {videoCodec} / {audioCodec}"
+      Video ID: "Auðkenni myndskeiðs: {videoId}"
+      Media Formats: "Snið efnis: {formats}"
+      CodecAudio: "Kóðunarlykill: {audioCodec} ({audioItag})"
+      Dropped Frames / Total Frames: "Römmum sleppt: {droppedFrames} / Rammar alls: {totalFrames}"
     TranslatedCaptionTemplate: '{language} (þýtt úr "{originalLanguage}")'
     Take Screenshot: Taka skjámynd
     Hide Stats: Fela tölfræði
@@ -858,17 +861,17 @@ Video:
     Show Original Details: Birta upprunalegar nánari upplýsingar
     Show Modified Details: Birta breyttar nánari upplýsingar
   DRMProtected: Ekki er hægt að spila DRM-varin myndskeið í FreeTube, þar sem þau krefjast notkunar lokaðs séreignarhugbúnaðar. Ef þú vilt endilega horfa á þetta myndskeið, skaltu gera það á opinbera YouTube-vefsvæðinu í vafra með uppsettum DRM-hugbúnaði.
-#& Playlists
+  #& Playlists
   Save Watched Progress: Vista áhorfsferil
   Watched Progress Saved: Áhorfsferill vistaður
 Playlist:
   #& About
-  View Full Playlist: 'Sjá allan spilunarlistann'
-  Last Updated On: 'Síðast uppfært'
+  View Full Playlist: "Sjá allan spilunarlistann"
+  Last Updated On: "Síðast uppfært"
 
-# On Video Watch Page
-#* Published
-#& Views
+  # On Video Watch Page
+  #* Published
+  #& Views
   Playlist: Spilunarlisti
   Sort By:
     AuthorAscending: Höfundur (A-Ö)
@@ -883,46 +886,46 @@ Playlist:
     PublishedOldest: Elsta útgefna myndskeið fyrst
     PublishedNewest: Síðast útgefna myndskeið fyrst
 Change Format:
-  Change Media Formats: 'Skipta um myndskeiðasnið'
-  Use Dash Formats: 'Nota DASH-skráasnið'
-  Use Legacy Formats: 'Nota eldri skráasnið'
-  Use Audio Formats: 'Nota hljóðskráasnið'
-  Dash formats are not available for this video: 'DASH-skráasnið eru ekki tiltæk fyrir þetta myndskeið'
-  Audio formats are not available for this video: 'Hljóðskráasnið eru ekki tiltæk fyrir þetta myndskeið'
+  Change Media Formats: "Skipta um myndskeiðasnið"
+  Use Dash Formats: "Nota DASH-skráasnið"
+  Use Legacy Formats: "Nota eldri skráasnið"
+  Use Audio Formats: "Nota hljóðskráasnið"
+  Dash formats are not available for this video: "DASH-skráasnið eru ekki tiltæk fyrir þetta myndskeið"
+  Audio formats are not available for this video: "Hljóðskráasnið eru ekki tiltæk fyrir þetta myndskeið"
   Legacy formats are not available for this video: Eldri snið eru ekki tiltæk fyrir þetta myndskeið
 Share:
-  Share Video: 'Deila myndskeiði'
-  Share Playlist: 'Deila spilunarlista'
-  Include Timestamp: 'Hafa með tímamerki'
-  Copy Link: 'Afrita tengil'
-  Open Link: 'Opna tengil'
-  Copy Embed: 'Afrita ívafið'
-  Open Embed: 'Opna ívafið'
+  Share Video: "Deila myndskeiði"
+  Share Playlist: "Deila spilunarlista"
+  Include Timestamp: "Hafa með tímamerki"
+  Copy Link: "Afrita tengil"
+  Open Link: "Opna tengil"
+  Copy Embed: "Afrita ívafið"
+  Open Embed: "Opna ívafið"
   # On Click
-  Invidious URL copied to clipboard: 'Invidious-slóð afrituð á klippispjaldið'
-  Invidious Embed URL copied to clipboard: 'Ívafin Invidious-slóð afrituð á klippispjaldið'
-  Invidious Channel URL copied to clipboard: 'Slóð Invidious-rásar afrituð á klippispjaldið'
-  YouTube URL copied to clipboard: 'YouTube-slóð afrituð á klippispjaldið'
-  YouTube Embed URL copied to clipboard: 'Ívafin YouTube-slóð afrituð á klippispjaldið'
-  YouTube Channel URL copied to clipboard: 'Slóð YouTube-rásar afrituð á klippispjaldið'
+  Invidious URL copied to clipboard: "Invidious-slóð afrituð á klippispjaldið"
+  Invidious Embed URL copied to clipboard: "Ívafin Invidious-slóð afrituð á klippispjaldið"
+  Invidious Channel URL copied to clipboard: "Slóð Invidious-rásar afrituð á klippispjaldið"
+  YouTube URL copied to clipboard: "YouTube-slóð afrituð á klippispjaldið"
+  YouTube Embed URL copied to clipboard: "Ívafin YouTube-slóð afrituð á klippispjaldið"
+  YouTube Channel URL copied to clipboard: "Slóð YouTube-rásar afrituð á klippispjaldið"
 
   Share Channel: Deila rás
-Mini Player: 'Smáspilari'
+Mini Player: "Smáspilari"
 Comments:
-  Comments: 'Athugasemdir'
-  Click to View Comments: 'Smelltu til að skoða athugasemdir'
-  Getting comment replies, please wait: 'Sæki svör við athugasemdum, bíddu aðeins'
-  There are no more comments for this video: 'Það eru engar fleiri athugasemdir við þetta myndskeið'
-  Hide Comments: 'Fela athugasemdir'
-  Top comments: 'Efstu athugasemdir'
-  Newest first: 'Nýjasta fyrst'
+  Comments: "Athugasemdir"
+  Click to View Comments: "Smelltu til að skoða athugasemdir"
+  Getting comment replies, please wait: "Sæki svör við athugasemdum, bíddu aðeins"
+  There are no more comments for this video: "Það eru engar fleiri athugasemdir við þetta myndskeið"
+  Hide Comments: "Fela athugasemdir"
+  Top comments: "Efstu athugasemdir"
+  Newest first: "Nýjasta fyrst"
   # Context: View 10 Replies, View 1 Reply
-  View: 'Skoða'
-  Hide: 'Fela'
-  Replies: 'Svör'
-  Reply: 'Svara'
-  There are no comments available for this video: 'Engar athugasemdir eru tiltækar fyrir þetta myndskeið'
-  Load More Comments: 'Hlaða inn fleiri athugasemdum'
+  View: "Skoða"
+  Hide: "Fela"
+  Replies: "Svör"
+  Reply: "Svara"
+  There are no comments available for this video: "Engar athugasemdir eru tiltækar fyrir þetta myndskeið"
+  Load More Comments: "Hlaða inn fleiri athugasemdum"
   Show More Replies: Birta fleiri svör
   From {channelName}: frá {channelName}
   And others: og fleirum
@@ -932,27 +935,27 @@ Comments:
   Hearted: Líkað
   Subscribed: Áskrifandi
   There are no comments available for this post: Engar athugasemdir finnast fyrir þessa færslu
-Up Next: 'Næst í spilun'
+Up Next: "Næst í spilun"
 
 #Tooltips
 Tooltips:
   General Settings:
-    Preferred API Backend: 'Veldu bakendann sem FreeTube notar til að ná í gögn. Staðværa API-kerfisviðmótið er innbyggður skrapari. Invidious API-kerfisviðmótið krefst tengingar við Invidious-netþjón.'
-    Fallback to Non-Preferred Backend on Failure: 'Þegar forgangsbakendi API-kerfisviðmóts á í vandræðum, mun FreeTube reyna sjálfkrafa að nota ekki-forgangsbakenda API-kerfisviðmóts sem varaleið, þegar þetta er virkjað.'
-    Thumbnail Preference: 'Öllum smámyndum í FreeTube verður skipt út fyrir ramma með myndskeiðinu, móskaðan eða falinn, í stað sjálfgefinnar smámyndar.'
-    Invidious Instance: 'Tilvik Invidious-netþjóns sem FreeTube mun tengjast fyrir beiðnir í API-kerfisviðmót.'
-    Region for Trending: 'Landssvæði sem skal miða vinsældir við gerir þér kleift að velja í hvaða landi aukning á vinsældum í umræðunni skal miða við.'
+    Preferred API Backend: "Veldu bakendann sem FreeTube notar til að ná í gögn. Staðværa API-kerfisviðmótið er innbyggður skrapari. Invidious API-kerfisviðmótið krefst tengingar við Invidious-netþjón."
+    Fallback to Non-Preferred Backend on Failure: "Þegar forgangsbakendi API-kerfisviðmóts á í vandræðum, mun FreeTube reyna sjálfkrafa að nota ekki-forgangsbakenda API-kerfisviðmóts sem varaleið, þegar þetta er virkjað."
+    Thumbnail Preference: "Öllum smámyndum í FreeTube verður skipt út fyrir ramma með myndskeiðinu, móskaðan eða falinn, í stað sjálfgefinnar smámyndar."
+    Invidious Instance: "Tilvik Invidious-netþjóns sem FreeTube mun tengjast fyrir beiðnir í API-kerfisviðmót."
+    Region for Trending: "Landssvæði sem skal miða vinsældir við gerir þér kleift að velja í hvaða landi aukning á vinsældum í umræðunni skal miða við."
     External Link Handling: "Veldu sjálfgefna hegðun þegar smellt er á tengil sem ekki er hægt að opna í FreeTube.\nSjálfgefið mun FreeTube opna viðkomandi tengil í sjálfgefna vafranum þínum.\n"
     Open Deep Links In New Window: Slóðir sem beint er til FreeTube, til dæmis með endurbeiningum vafraviðbóta eða skipanalínuviðföngum, verða opnaðar í nýjum glugga.
   Player Settings:
-    Proxy Videos Through Invidious: 'Mun tengjast við Invidious til að miðla myndskeiðum í stað þess að tengjast beint við YouTube.'
-    Default Video Format: 'Stillu skráasniðin sem notuð eru við afspilun myndskeiða. DASH-snið (Dynamic Adaptive Streaming over HTTP) er hægt að spila í meiri gæðum. Eldri snið takmarkast við 360p en nota minni bandbreidd. Hljóðsnið eru streymi einungis með hljóði.'
+    Proxy Videos Through Invidious: "Mun tengjast við Invidious til að miðla myndskeiðum í stað þess að tengjast beint við YouTube."
+    Default Video Format: "Stillu skráasniðin sem notuð eru við afspilun myndskeiða. DASH-snið (Dynamic Adaptive Streaming over HTTP) er hægt að spila í meiri gæðum. Eldri snið takmarkast við 360p en nota minni bandbreidd. Hljóðsnið eru streymi einungis með hljóði."
     Scroll Playback Rate Over Video Player: Á meðan bendillinn er yfir myndspilaranum, ýttu og haltu niðri Ctrl-lyklinum ('Command' slaufulykill á Mac) og skrunaðu með músarhjólinu áfram eða afturábak til að stýra hraða afspilunar. Ýttu og haltu niðri Ctrl-lyklinum ('Command' slaufulykill á Mac) og smelltu með vinstri músarhnappnum til að snúa aftur í sjálfgefinn hraða (1x nema ef því hefur verið breytt í stillingunum).
     Skip by Scrolling Over Video Player: Nota skrunhjólið til að fletta í gegnum myndskeið, svipað og í MPV.
   Subscription Settings:
-    Fetch Feeds from RSS: 'Þegar þetta er virkt, mun FreeTube nota RSS í stað sjálfgefinnar aðferðar við að safna streymi áskriftarinnar þinnar. RSS er hraðvirkara og kemur í veg fyrir útilokun IP-vistfanga, en nær ekki að birta ákveðnar upplýsingar á borð við tímalengd myndskeiða, stöðu í beinni útsendingu eða færslur'
+    Fetch Feeds from RSS: "Þegar þetta er virkt, mun FreeTube nota RSS í stað sjálfgefinnar aðferðar við að safna streymi áskriftarinnar þinnar. RSS er hraðvirkara og kemur í veg fyrir útilokun IP-vistfanga, en nær ekki að birta ákveðnar upplýsingar á borð við tímalengd myndskeiða, stöðu í beinni útsendingu eða færslur"
 
-# Toast Messages
+    # Toast Messages
     Fetch Automatically: Þegar þetta er virkt, mun FreeTube sækja sjálfkrafa áskriftarstreymin þín í ræsingu og þegar nýr gluggi er opnaður.
   External Player Settings:
     Custom External Player Arguments: Öll sérsniðin skipanaviðföng og rofar, sem beina á til utanaðkomandi spilarans.
@@ -970,24 +973,24 @@ Tooltips:
   SponsorBlock Settings:
     UseDeArrowTitles: Skipta út titlum myndskeiða fyrir titla sem notendur hafa sent inn á DeArrow.
     UseDeArrowThumbnails: Skipta út smámyndum myndskeiða fyrir smámyndir frá DeArrow.
-Local API Error (Click to copy): 'Villa í staðværu API-kerfisviðmóti (smella til að afrita)'
-Invidious API Error (Click to copy): 'Villa í Invidious API-kerfisviðmóti (smella til að afrita)'
-Falling back to Invidious API: 'Nota til vara Invidious API-kerfisviðmót'
-Falling back to Local API: 'Nota til vara staðvært API-kerfisviðmót'
-This video is unavailable because of missing formats. This can happen due to country unavailability.: 'Þetta myndskeiðer ekki tiltækt vegna þess að það vantar skráasnið. Þetta getur gest ef þau eru ekki tiltæk í viðkomandi landi.'
-Loop is now disabled: 'Endurtekning er núna óvirk'
-Loop is now enabled: 'Endurtekning er núna virk'
-Shuffle is now disabled: 'Stokkun er núna óvirk'
-Shuffle is now enabled: 'Stokkun er núna virk'
-The playlist has been reversed: 'Spilunarlistanum hefur verið snúið'
-Playing Next Video: 'Spila næsta myndskeið'
-Playing Previous Video: 'Spila fyrra myndskeið'
-Playing Next Video Interval: 'Spila næsta myndskeið strax. Smelltu til að hætta við. | Spila næsta myndskeið eftir {nextVideoInterval} sekúndu. Smelltu til að hætta við. | Spila næsta myndskeið eftir {nextVideoInterval} sekúndur. Smelltu til að hætta við.'
-Canceled next video autoplay: 'Hætti við sjálfvirka afspilun næsta myndskeiðs'
-'The playlist has ended. Enable loop to continue playing': 'Spilunarlistinn er kominn út á enda. Virkjaðu óendanlega endurtekningu til að halda afspilun áfram'
+Local API Error (Click to copy): "Villa í staðværu API-kerfisviðmóti (smella til að afrita)"
+Invidious API Error (Click to copy): "Villa í Invidious API-kerfisviðmóti (smella til að afrita)"
+Falling back to Invidious API: "Nota til vara Invidious API-kerfisviðmót"
+Falling back to Local API: "Nota til vara staðvært API-kerfisviðmót"
+This video is unavailable because of missing formats. This can happen due to country unavailability.: "Þetta myndskeiðer ekki tiltækt vegna þess að það vantar skráasnið. Þetta getur gest ef þau eru ekki tiltæk í viðkomandi landi."
+Loop is now disabled: "Endurtekning er núna óvirk"
+Loop is now enabled: "Endurtekning er núna virk"
+Shuffle is now disabled: "Stokkun er núna óvirk"
+Shuffle is now enabled: "Stokkun er núna virk"
+The playlist has been reversed: "Spilunarlistanum hefur verið snúið"
+Playing Next Video: "Spila næsta myndskeið"
+Playing Previous Video: "Spila fyrra myndskeið"
+Playing Next Video Interval: "Spila næsta myndskeið strax. Smelltu til að hætta við. | Spila næsta myndskeið eftir {nextVideoInterval} sekúndu. Smelltu til að hætta við. | Spila næsta myndskeið eftir {nextVideoInterval} sekúndur. Smelltu til að hætta við."
+Canceled next video autoplay: "Hætti við sjálfvirka afspilun næsta myndskeiðs"
+"The playlist has ended. Enable loop to continue playing": "Spilunarlistinn er kominn út á enda. Virkjaðu óendanlega endurtekningu til að halda afspilun áfram"
 
-Yes: 'Já'
-No: 'Nei'
+Yes: "Já"
+No: "Nei"
 Unknown YouTube url type, cannot be opened in app: Óþekkt gerð YouTube-slóðar, er ekki hægt að opna í forritinu
 Open New Window: Opna í nýjum glugga
 Default Invidious instance has been cleared: Sjálfgefið Invidious-tilvik hefur verið hreinsað út
@@ -1005,7 +1008,7 @@ Screenshot Success: Vistaði skjámynd
 New Window: Nýr gluggi
 Channels:
   Search bar placeholder: Leita í rásum
-  Count: '{number} rás/rásir fundust.'
+  Count: "{number} rás/rásir fundust."
   Empty: Rásalistinn þinn er tómur.
   Unsubscribe Prompt: Ertu viss um að þú viljir hætta áskrift að "{channelName}"?
   Channels: Rásir
@@ -1015,8 +1018,8 @@ Clipboard:
   Cannot access clipboard without a secure connection: Get ekki tengst klippispjaldi án öruggrar tengingar
 Chapters:
   Chapters: Kaflar
-  'Chapters list visible, current chapter: {chapterName}': 'Listi yfir kafla sýnilegur, núverandi kafli: {chapterName}'
-  'Chapters list hidden, current chapter: {chapterName}': 'Listi yfir kafla falinn, núverandi kafli: {chapterName}'
+  "Chapters list visible, current chapter: {chapterName}": "Listi yfir kafla sýnilegur, núverandi kafli: {chapterName}"
+  "Chapters list hidden, current chapter: {chapterName}": "Listi yfir kafla falinn, núverandi kafli: {chapterName}"
   Key Moments: Helstu augnablik
 Preferences: Kjörstillingar
 Ok: Í lagi
@@ -1024,17 +1027,17 @@ Hashtag:
   Hashtag: Myllumerki
   This hashtag does not currently have any videos: Þetta myllumerki er í augnablikinu ekki með nein myndskeið
 Go to page: Fara á {page}
-Channel Hidden: '{channel} bætt við rásasíu'
-Channel Unhidden: '{channel} fjarlægt úr rásasíu'
+Channel Hidden: "{channel} bætt við rásasíu"
+Channel Unhidden: "{channel} fjarlægt úr rásasíu"
 Close Banner: Loka borða
 Age Restricted:
   This video is age restricted: Þetta myndskeið er með aldurstakmörkunum
   This channel is age restricted: Þessi rás er með aldurstakmörkunum
 Tag already exists: '"{tagName}" merkið er þegar til staðar'
-Display Label: '{label}: {value}'
+Display Label: "{label}: {value}"
 Feed:
   Refresh Feed: Endurlesa {subscriptionName}
-  Feed Last Updated: '{feedName}-streymi síðast uppfært: {date}'
+  Feed Last Updated: "{feedName}-streymi síðast uppfært: {date}"
 Search character limit: Leitarstrengurinn er kominn yfir hámarksfjöldann {searchCharacterLimit} stafi
 Yes, Restart: Já, endurræsa
 Yes, Open Link: Já, opna tengil
@@ -1064,11 +1067,11 @@ Keys:
   enter: Enter
   plus: Plús
 Right-click or hold to see history: Hægri-smelltu til að sjá feril
-KeyboardShortcutTemplate: '{label} ({shortcut})'
+KeyboardShortcutTemplate: "{label} ({shortcut})"
 shortcutJoinOperator: +
 Autoplay Interruption Timer: Hætt sjálfvirkri spilun vegna {autoplayInterruptionIntervalHours} klst án aðgerða
 Description:
-  Expand Description: '...meira'
+  Expand Description: "...meira"
   Collapse Description: Birta minna
 KeyboardShortcutPrompt:
   Sections:
@@ -1076,7 +1079,7 @@ KeyboardShortcutPrompt:
       Playback: Myndskeið: Afspilun
       General: Myndskeið: Almennt
     App:
-      Situational: 'Forrit: Aðstaða'
+      Situational: "Forrit: Aðstaða"
       General: Forrit: Almennt
   Show Keyboard Shortcuts: Birta flýtivísanir á lyklaborði
   Captions: Víxla skýringartextum af/á

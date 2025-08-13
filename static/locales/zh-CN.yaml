@@ -1,37 +1,37 @@
 # Webkit Menu Bar
-File: '文件'
-Quit: '退出'
-Edit: '编辑'
-Undo: '撤销'
-Redo: '恢复'
-Cut: '剪切'
-Copy: '复制'
-Paste: '粘贴'
-Delete: '删除'
-Select all: '全选'
-Reload: '重载'
-Force Reload: '强制重载'
-Toggle Developer Tools: '切换开发者工具'
-Actual size: '实际尺寸'
-Zoom in: '放大'
-Zoom out: '缩小'
-Toggle fullscreen: '切换全屏'
-Window: '窗口'
-Minimize: '最小化'
-Close: '关闭'
-Back: '后退'
-Forward: '前进'
+File: "文件"
+Quit: "退出"
+Edit: "编辑"
+Undo: "撤销"
+Redo: "恢复"
+Cut: "剪切"
+Copy: "复制"
+Paste: "粘贴"
+Delete: "删除"
+Select all: "全选"
+Reload: "重载"
+Force Reload: "强制重载"
+Toggle Developer Tools: "切换开发者工具"
+Actual size: "实际尺寸"
+Zoom in: "放大"
+Zoom out: "缩小"
+Toggle fullscreen: "切换全屏"
+Window: "窗口"
+Minimize: "最小化"
+Close: "关闭"
+Back: "后退"
+Forward: "前进"
 
 # Global
 # Anything shared among components / views should be put here
 Global:
-  Videos: '视频'
+  Videos: "视频"
   Shorts: 短视频
   Live: 直播
   Posts: 帖子
   Sort By: 排序依据
 
-# Search Bar
+  # Search Bar
   Counts:
     Video Count: 1 个视频 | {count} 个视频
     Channel Count: 1 个频道 | {count} 个频道
@@ -40,41 +40,42 @@ Global:
     Watching Count: 1 人正在观看 | {count} 人正在观看
     Like Count: 1 个赞 | {count} 个赞
     Comment Count: 1 条评论 | {count} 条评论
-Search / Go to URL: '搜索 / 前往URL'
+Search / Go to URL:
+  "搜索 / 前往URL"
   # In Filter Button
 Search Filters:
-  Search Filters: '搜索过滤'
+  Search Filters: "搜索过滤"
   Sort By:
-    Most Relevant: '最相关'
-    Rating: '评分'
-    Upload Date: '上传日期'
-    View Count: '观看数量'
+    Most Relevant: "最相关"
+    Rating: "评分"
+    Upload Date: "上传日期"
+    View Count: "观看数量"
   Time:
-    Time: '发布时间'
-    Any Time: '任何时间'
-    Last Hour: '一小时内'
-    Today: '今天'
-    This Week: '本周'
-    This Month: '本月'
-    This Year: '本年'
+    Time: "发布时间"
+    Any Time: "任何时间"
+    Last Hour: "一小时内"
+    Today: "今天"
+    This Week: "本周"
+    This Month: "本月"
+    This Year: "本年"
   Type:
-    Type: '类型'
-    All Types: '所有类型'
-    Videos: '视频'
-    Channels: '频道'
+    Type: "类型"
+    All Types: "所有类型"
+    Videos: "视频"
+    Channels: "频道"
     #& Playlists
     Movies: 电影
   Duration:
-    Duration: '时长'
-    All Durations: '所有时长'
-    Short (< 4 minutes): '短（< 4分钟）'
-    Long (> 20 minutes): '长（> 20分钟）'
-  # On Search Page
+    Duration: "时长"
+    All Durations: "所有时长"
+    Short (< 4 minutes): "短（< 4分钟）"
+    Long (> 20 minutes): "长（> 20分钟）"
+    # On Search Page
     Medium (4 - 20 minutes): 中等（4-20 分钟）
-  Search Results: '搜索结果'
-  Fetching results. Please wait: '摘取结果中。请稍候'
-  Fetch more results: '摘取更多结果'
-# Sidebar
+  Search Results: "搜索结果"
+  Fetching results. Please wait: "摘取结果中。请稍候"
+  Fetch more results: "摘取更多结果"
+  # Sidebar
   There are no more results for this search: 对于本搜索没有更多结果
   Features:
     Subtitles: 字幕
@@ -90,9 +91,9 @@ Search Filters:
     VR180: VR180
   Clear Filters: 清除筛选器
 Subscriptions:
-    # On Subscriptions Page
-  Subscriptions: '订阅'
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': '您的订阅列表目前是空的。如果想要导入订阅，可以转到“数据设置”并选择“导入订阅”，或者搜索频道并订阅。'
+  # On Subscriptions Page
+  Subscriptions: "订阅"
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.": "您的订阅列表目前是空的。如果想要导入订阅，可以转到“数据设置”并选择“导入订阅”，或者搜索频道并订阅。"
   This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: 这个配置文件有大量订阅。 强制RSS已防止速率限制
   Load More Videos: 加载更多视频
   Error Channels: 有错误的频道
@@ -103,16 +104,16 @@ Subscriptions:
   Load More Posts: 加载更多帖子
   Empty Posts: 你已订阅的频道当前没有任何帖子。
 Trending:
-  Trending: '热门'
+  Trending: "热门"
   Trending Tabs: 流行标签
   Movies: 电影
   Gaming: 游戏
   Music: 音乐
   Default: 默认
-Most Popular: '最流行'
-Playlists: '播放列表'
+Most Popular: "最流行"
+Playlists: "播放列表"
 User Playlists:
-  Your Playlists: '您的播放列表'
+  Your Playlists: "您的播放列表"
   Search bar placeholder: 搜索播放列表
   Empty Search Message: 此播放列表中没有匹配你搜索的视频
   AddVideoPrompt:
@@ -196,8 +197,8 @@ User Playlists:
   TotalTimePlaylist: 总时间：{duration}
 History:
   # On History Page
-  History: '历史记录'
-  Watch History: '观看历史记录'
+  History: "历史记录"
+  Watch History: "观看历史记录"
   Your history list is currently empty.: 您的历史记录列表目前是空的。
   Search bar placeholder: 在播放历史中搜索
   Empty Search Message: 历史记录中没有匹配你搜索的视频
@@ -206,31 +207,32 @@ History:
   DateNewestHistory: 最近观看的优先
 Settings:
   # On Settings Page
-  Settings: '设置'
+  Settings: "设置"
   General Settings:
-    General Settings: '常规'
-    Fallback to Non-Preferred Backend on Failure: '失败时回撤到非首选后端'
-    Enable Search Suggestions: '允许搜索建议'
-    Default Landing Page: '默认加载页面'
-    Locale Preference: '地域偏好'
+    General Settings: "常规"
+    Fallback to Non-Preferred Backend on Failure: "失败时回撤到非首选后端"
+    Enable Search Suggestions: "允许搜索建议"
+    Default Landing Page: "默认加载页面"
+    Locale Preference: "地域偏好"
     Preferred API Backend:
-      Preferred API Backend: '首选API后端'
-      Local API: '本地API'
-      Invidious API: 'Invidious API'
+      Preferred API Backend: "首选API后端"
+      Local API: "本地API"
+      Invidious API: "Invidious API"
     Video View Type:
-      Video View Type: '视频观看类型'
-      Grid: '网格'
-      List: '列表'
+      Video View Type: "视频观看类型"
+      Grid: "网格"
+      List: "列表"
     Thumbnail Preference:
-      Thumbnail Preference: '缩略图偏好'
-      Default: '默认'
-      Beginning: '开始'
-      Middle: '中间'
-      End: '结尾'
+      Thumbnail Preference: "缩略图偏好"
+      Default: "默认"
+      Beginning: "开始"
+      Middle: "中间"
+      End: "结尾"
       Hidden: 隐藏缩略图
       Blur: 模糊
-    Region for Trending: '热门区域'
-        #! List countries
+    Region for Trending:
+      "热门区域"
+      #! List countries
     Check for Updates: 检查更新
     Check for Latest Blog Posts: 检查最新的博客贴
     View all Invidious instance information: 浏览所有Invidious实例
@@ -251,14 +253,14 @@ Settings:
       Tooltip: 自动加载额外页面和评论。
     Open Deep Links In New Window: 在新窗口打开传递到 FreeTube 的 URL
   Theme Settings:
-    Theme Settings: '主题'
-    Match Top Bar with Main Color: '顶部菜单栏对应主颜色'
+    Theme Settings: "主题"
+    Match Top Bar with Main Color: "顶部菜单栏对应主颜色"
     Base Theme:
-      Base Theme: '基本主题'
-      Black: '黑'
-      Dark: '深'
-      Light: '浅'
-      Dracula: 'Dracula'
+      Base Theme: "基本主题"
+      Black: "黑"
+      Dark: "深"
+      Light: "浅"
+      Dracula: "Dracula"
       System Default: 系统默认
       Catppuccin Mocha: Catppuccin Mocha
       Pastel Pink: 淡粉
@@ -276,30 +278,30 @@ Settings:
       Everforest Light Low: Everforest Light （弱）
       Everforest Light Hard: Everforest Light （强）
     Main Color Theme:
-      Main Color Theme: '主题色'
-      Red: '红'
-      Pink: '粉'
-      Purple: '紫'
-      Deep Purple: '深紫'
-      Indigo: '靛蓝'
-      Blue: '蓝'
-      Light Blue: '浅蓝'
-      Cyan: '青'
-      Teal: '浅灰'
-      Green: '绿'
-      Light Green: '浅绿'
-      Lime: '青柠绿'
-      Yellow: '黄'
-      Amber: '黄褐'
-      Orange: '橙'
-      Deep Orange: '深橙'
-      Dracula Cyan: 'Dracula 青'
-      Dracula Green: 'Dracula 绿'
-      Dracula Orange: 'Dracula 橙'
-      Dracula Pink: 'Dracula 粉'
-      Dracula Purple: 'Dracula 紫'
-      Dracula Red: 'Dracula 红'
-      Dracula Yellow: 'Dracula 黄'
+      Main Color Theme: "主题色"
+      Red: "红"
+      Pink: "粉"
+      Purple: "紫"
+      Deep Purple: "深紫"
+      Indigo: "靛蓝"
+      Blue: "蓝"
+      Light Blue: "浅蓝"
+      Cyan: "青"
+      Teal: "浅灰"
+      Green: "绿"
+      Light Green: "浅绿"
+      Lime: "青柠绿"
+      Yellow: "黄"
+      Amber: "黄褐"
+      Orange: "橙"
+      Deep Orange: "深橙"
+      Dracula Cyan: "Dracula 青"
+      Dracula Green: "Dracula 绿"
+      Dracula Orange: "Dracula 橙"
+      Dracula Pink: "Dracula 粉"
+      Dracula Purple: "Dracula 紫"
+      Dracula Red: "Dracula 红"
+      Dracula Yellow: "Dracula 黄"
       Catppuccin Mocha Pink: Catppuccin Mocha 粉
       Catppuccin Mocha Peach: Catppuccin Mocha 桃红
       Catppuccin Mocha Yellow: Catppuccin Mocha 黄
@@ -360,40 +362,41 @@ Settings:
       Everforest Light Aqua: Everforest Light Aqua
       Everforest Light Blue: Everforest Light 蓝
       Everforest Light Purple: Everforest 淡紫
-    Secondary Color Theme: '次主题色'
-        #* Main Color Theme
+    Secondary Color Theme:
+      "次主题色"
+      #* Main Color Theme
     UI Scale: UI缩放
     Expand Side Bar by Default: 默认展开侧边栏
     Disable Smooth Scrolling: 禁用平滑滚动
     Hide Side Bar Labels: 隐藏侧边栏标签
     Hide FreeTube Header Logo: 隐藏 FreeTube 标题徽标
   Player Settings:
-    Player Settings: '播放器'
-    Play Next Video: '自动播放推荐的视频'
-    Turn on Subtitles by Default: '默认开启字幕'
-    Autoplay Videos: '自动开始视频'
-    Proxy Videos Through Invidious: '通过Invidious代理视频'
-    Autoplay Playlists: '自动播放播放列表视频'
-    Enable Theatre Mode by Default: '默认允许剧场模式'
-    Default Volume: '默认音量'
-    Default Playback Rate: '默认回放速率'
+    Player Settings: "播放器"
+    Play Next Video: "自动播放推荐的视频"
+    Turn on Subtitles by Default: "默认开启字幕"
+    Autoplay Videos: "自动开始视频"
+    Proxy Videos Through Invidious: "通过Invidious代理视频"
+    Autoplay Playlists: "自动播放播放列表视频"
+    Enable Theatre Mode by Default: "默认允许剧场模式"
+    Default Volume: "默认音量"
+    Default Playback Rate: "默认回放速率"
     Default Video Format:
-      Default Video Format: '默认视频格式'
-      Dash Formats: 'Dash格式'
-      Legacy Formats: '传统格式'
-      Audio Formats: '音频格式'
+      Default Video Format: "默认视频格式"
+      Dash Formats: "Dash格式"
+      Legacy Formats: "传统格式"
+      Audio Formats: "音频格式"
     Default Quality:
-      Default Quality: '默认质量'
-      Auto: '自动'
-      144p: '144p'
-      240p: '240p'
-      360p: '360p'
-      480p: '480p'
-      720p: '720p'
-      1080p: '1080p'
-      1440p: '1440p'
-      4k: '4k'
-      8k: '8k'
+      Default Quality: "默认质量"
+      Auto: "自动"
+      144p: "144p"
+      240p: "240p"
+      360p: "360p"
+      480p: "480p"
+      720p: "720p"
+      1080p: "1080p"
+      1440p: "1440p"
+      4k: "4k"
+      8k: "8k"
     Next Video Interval: 自动播放倒计时器
     Display Play Button In Video Player: 在视频播放器上显示播放按钮
     Scroll Volume Over Video Player: 在视频播放器上滑动音量
@@ -423,12 +426,12 @@ Settings:
       Theater: 影院
       Full Screen: 全屏
   Subscription Settings:
-    Subscription Settings: '订阅'
+    Subscription Settings: "订阅"
     Fetch Feeds from RSS: 从RSS摘取推送
     Fetch Automatically: 自动抓取订阅源
     Confirm Before Unsubscribing: 避免意外取消订阅
 
-    'Limit the number of videos displayed for each channel': 限制每个频道展示的视频数
+    "Limit the number of videos displayed for each channel": 限制每个频道展示的视频数
     To: 到
   Privacy Settings:
     Are you sure you want to remove your entire watch history?: 您确认想移除您的全部观看历史记录？
@@ -506,7 +509,7 @@ Settings:
     Hide Playlists: 隐藏播放列表
     Hide Live Streams: 隐藏直播
     Hide Sharing Actions: 隐藏分享操作
-    Hide Videos on Watch: '观看时隐藏视频'
+    Hide Videos on Watch: "观看时隐藏视频"
     Hide Comments: 隐藏评论
     Hide Video Description: 隐藏视频描述
     Hide Chapters: 隐藏章节
@@ -558,7 +561,7 @@ Settings:
     Proxy Warning: FreeTube 没有内置的代理，但可以连接到外部代理，例如像 Tor 这样运行在你机器上的代理，或者如某些 VPN 提供的 SOCKS5 代理这样的外部代理。如果开启了代理选项，请确保你的代理/Tor 正确配置，否则 FreeTube 无法获取任何数据。
   SponsorBlock Settings:
     Notify when sponsor segment is skipped: 当赞助商时间被跳过时通知
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': 赞助商区域调用的API地址（默认是 https://sponsor.ajay.app）
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)": 赞助商区域调用的API地址（默认是 https://sponsor.ajay.app）
     Enable SponsorBlock: 开启赞助商区域
     SponsorBlock Settings: SponsorBlock
     Skip Options:
@@ -570,7 +573,7 @@ Settings:
     Category Color: 类别颜色
     UseDeArrowTitles: 使用 DeArrow 视频标题
     UseDeArrowThumbnails: 对缩略图使用 DeArrow
-    'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': DeArrow 缩略图生成器 API Url （默认值 https://dearrow-thumb.ajay.app）
+    "DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)": DeArrow 缩略图生成器 API Url （默认值 https://dearrow-thumb.ajay.app）
   External Player Settings:
     Custom External Player Arguments: 定制外部播放器的参数
     Custom External Player Executable: 自定义外部播放器的可执行文件
@@ -610,9 +613,9 @@ Settings:
   Return to Settings Menu: 返回设置菜单
 About:
   #On About page
-  About: '关于'
+  About: "关于"
   #& About
-#On Channel Page
+  #On Channel Page
   Source code: 源代码
   Beta: 测试版
   Website: 网站
@@ -639,28 +642,28 @@ About:
   Licensed under the: 许可依据
   AGPLv3: AGPLv3
 Channel:
-  Subscribe: '订阅'
-  Unsubscribe: '取消订阅'
-  Search Channel: '搜索频道'
-  Your search results have returned 0 results: '您的搜索结果是0结果'
+  Subscribe: "订阅"
+  Unsubscribe: "取消订阅"
+  Search Channel: "搜索频道"
+  Your search results have returned 0 results: "您的搜索结果是0结果"
   Videos:
-    Videos: '视频'
-    This channel does not currently have any videos: '这个频道目前没有任何视频'
+    Videos: "视频"
+    This channel does not currently have any videos: "这个频道目前没有任何视频"
     Sort Types:
-      Newest: '最新'
-      Oldest: '最老'
-      Most Popular: '最流行'
+      Newest: "最新"
+      Oldest: "最老"
+      Most Popular: "最流行"
   Playlists:
-    Playlists: '播放列表'
-    This channel does not currently have any playlists: '这个频道目前没有任何播放列表'
+    Playlists: "播放列表"
+    This channel does not currently have any playlists: "这个频道目前没有任何播放列表"
     Sort Types:
-      Last Video Added: '最新添加的视频'
-      Newest: '最新'
-      Oldest: '最老'
+      Last Video Added: "最新添加的视频"
+      Newest: "最新"
+      Oldest: "最老"
   About:
-    About: '关于'
-    Channel Description: '频道描述'
-    Featured Channels: '列出频道'
+    About: "关于"
+    Channel Description: "频道描述"
+    Featured Channels: "列出频道"
     Tags:
       Search for: 搜索“{tag}”标签
       Tags: 标签
@@ -676,7 +679,7 @@ Channel:
   This channel does not allow searching: 此频道不允许搜索
   Posts:
     This channel currently does not have any posts: 此频道当前没有任何帖子
-    votes: '{votes} 票'
+    votes: "{votes} 票"
     Reveal Answers: 揭晓答案
     Hide Answers: 隐藏答案
     Video hidden by FreeTube: 视频被 FreeTube 隐藏
@@ -700,26 +703,26 @@ Channel:
     Courses: 课程
     This channel does not currently have any courses: 此频道当前没有任何课程
 Video:
-  Open in YouTube: '在YouTube中打开'
-  Copy YouTube Link: '复制YouTube链接'
-  Open YouTube Embedded Player: '打开YouTube内嵌播放器'
-  Copy YouTube Embedded Player Link: '复制YouTube内嵌播放器链接'
-  Open in Invidious: '在Invidious中打开'
-  Copy Invidious Link: '复制Invidious链接'
-  Views: '观看'
-  Watched: '已观看'
+  Open in YouTube: "在YouTube中打开"
+  Copy YouTube Link: "复制YouTube链接"
+  Open YouTube Embedded Player: "打开YouTube内嵌播放器"
+  Copy YouTube Embedded Player Link: "复制YouTube内嵌播放器链接"
+  Open in Invidious: "在Invidious中打开"
+  Copy Invidious Link: "复制Invidious链接"
+  Views: "观看"
+  Watched: "已观看"
   # As in a Live Video
-  Live: '直播'
-  Live Now: '现在直播'
-  Live Chat: '在线聊天'
-  Enable Live Chat: '允许在线聊天'
-  Live Chat is currently not supported in this build.: '在线聊天在此版本中目前不被支持。'
-  Live chat is enabled. Chat messages will appear here once sent.: '在线聊天结束。 聊天信息一旦发送将出现在这里。'
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': '在线聊天目前不被Invidious API支持。 需要直接连接YouTube。'
+  Live: "直播"
+  Live Now: "现在直播"
+  Live Chat: "在线聊天"
+  Enable Live Chat: "允许在线聊天"
+  Live Chat is currently not supported in this build.: "在线聊天在此版本中目前不被支持。"
+  Live chat is enabled. Chat messages will appear here once sent.: "在线聊天结束。 聊天信息一旦发送将出现在这里。"
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.": "在线聊天目前不被Invidious API支持。 需要直接连接YouTube。"
   Published:
     In less than a minute: 不到一分钟
-  Published on: '发布于'
-#& Videos
+  Published on: "发布于"
+  #& Videos
   Video has been removed from your history: 视频已从您的历史记录中移除
   Mark As Watched: 标记为已观看
   Video has been marked as watched: 视频已标记为已观看
@@ -747,7 +750,7 @@ Video:
     OpenInTemplate: 在 {externalPlayer} 中打开
     video: 视频
     playlist: 播放列表
-    UnsupportedActionTemplate: '{externalPlayer} 不支持：{action}'
+    UnsupportedActionTemplate: "{externalPlayer} 不支持：{action}"
     OpeningTemplate: 在 {externalPlayer} 中打开 {videoOrPlaylist} …
     Unsupported Actions:
       setting a playback rate: 设置播放速率
@@ -766,11 +769,12 @@ Video:
     sponsor: 赞助者
     recap: 回顾
     filler: 过滤器
+    hook: Hook
   Premieres: 首映
   Scroll to Bottom: 滚动到底部
   Show Super Chat Comment: 显示超级聊天评论
   Upcoming: 即将到来
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': 实时聊天对此音视频流不可用。上传者可能禁用了它。
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.": 实时聊天对此音视频流不可用。上传者可能禁用了它。
   Unhide Channel: 显示频道
   Hide Channel: 隐藏频道
   More Options: 更多选项
@@ -811,17 +815,17 @@ Video:
     Show Modified Details: 显示修改过的详情
     Show Original Details: 显示原始详情
   DRMProtected: FreeTube 无法播放受 DRM 保护的视频，因它们需要专有的、闭源的部件。如果要观看此视频，，请在启用了 DRM 的网页浏览器中在官方 YouTube 网站上观看。
-#& Playlists
+  #& Playlists
   Watched Progress Saved: 保存了已观看进度
   Save Watched Progress: 保存已观看进度
 Playlist:
   #& About
-  View Full Playlist: '查看完整播放列表'
-  Last Updated On: '最后更新于'
+  View Full Playlist: "查看完整播放列表"
+  Last Updated On: "最后更新于"
 
-# On Video Watch Page
-#* Published
-#& Views
+  # On Video Watch Page
+  #* Published
+  #& Views
   Playlist: 播放列表
   Sort By:
     DateAddedNewest: 最近添加的优先
@@ -836,42 +840,42 @@ Playlist:
     PublishedOldest: 最早发布的优先
     PublishedNewest: 最新发布的优先
 Change Format:
-  Change Media Formats: '更换视频格式'
-  Use Dash Formats: '使用Dash格式'
-  Use Legacy Formats: '使用传统格式'
-  Use Audio Formats: '使用音频格式'
+  Change Media Formats: "更换视频格式"
+  Use Dash Formats: "使用Dash格式"
+  Use Legacy Formats: "使用传统格式"
+  Use Audio Formats: "使用音频格式"
   Audio formats are not available for this video: 这个视频没有音频格式
   Dash formats are not available for this video: 这个视频没有Dash格式
   Legacy formats are not available for this video: 旧格式对这个视频不可用
 Share:
-  Share Video: '分享视频'
-  Share Playlist: '分享播放列表'
-  Copy Link: '复制链接'
-  Open Link: '打开链接'
-  Copy Embed: '复制内嵌'
-  Open Embed: '打开内嵌'
+  Share Video: "分享视频"
+  Share Playlist: "分享播放列表"
+  Copy Link: "复制链接"
+  Open Link: "打开链接"
+  Copy Embed: "复制内嵌"
+  Open Embed: "打开内嵌"
   # On Click
-  Invidious URL copied to clipboard: '复制Invidious URL到剪贴板'
-  Invidious Embed URL copied to clipboard: '复制Invidious内嵌URL到剪贴板'
-  YouTube URL copied to clipboard: '复制YouTube URL到剪切板'
-  YouTube Embed URL copied to clipboard: '复制YouTube内嵌URL到剪贴板'
+  Invidious URL copied to clipboard: "复制Invidious URL到剪贴板"
+  Invidious Embed URL copied to clipboard: "复制Invidious内嵌URL到剪贴板"
+  YouTube URL copied to clipboard: "复制YouTube URL到剪切板"
+  YouTube Embed URL copied to clipboard: "复制YouTube内嵌URL到剪贴板"
   Include Timestamp: 包含时间戳
   YouTube Channel URL copied to clipboard: YouTube频道URL已复制到剪贴板
   Invidious Channel URL copied to clipboard: Invidious频道URL已复制到剪贴板
   Share Channel: 分享频道
-Mini Player: '迷你播放器'
+Mini Player: "迷你播放器"
 Comments:
-  Comments: '评论'
-  Click to View Comments: '点击观看评论'
-  Getting comment replies, please wait: '获取评论中，请稍候'
-  Hide Comments: '隐藏评论'
+  Comments: "评论"
+  Click to View Comments: "点击观看评论"
+  Getting comment replies, please wait: "获取评论中，请稍候"
+  Hide Comments: "隐藏评论"
   # Context: View 10 Replies, View 1 Reply
-  View: '观看'
-  Hide: '隐藏'
-  Replies: '回复'
-  Reply: '回复'
-  There are no comments available for this video: '这个视频没有评论'
-  Load More Comments: '加载更多评论'
+  View: "观看"
+  Hide: "隐藏"
+  Replies: "回复"
+  Reply: "回复"
+  There are no comments available for this video: "这个视频没有评论"
+  Load More Comments: "加载更多评论"
   There are no more comments for this video: 此视频无更多评论
   Newest first: 最新优先
   Top comments: 最热评论
@@ -884,27 +888,27 @@ Comments:
   View {replyCount} replies: 查看 {replyCount} 条回复
   Subscribed: 已订阅
   There are no comments available for this post: 此帖子没有评论
-Up Next: 'Up Next'
+Up Next: "Up Next"
 
 # Toast Messages
-Local API Error (Click to copy): '本地API错误（点击复制）'
-Invidious API Error (Click to copy): 'Invidious API错误（点击复制）'
-Falling back to Invidious API: '回退到Invidious API'
-Falling back to Local API: '回退到本地API'
-Loop is now disabled: '循环播放现在被禁用'
-Loop is now enabled: '循环播放现在被允许'
-Shuffle is now disabled: '随机播放现在被禁用'
-Shuffle is now enabled: '随机播放现在被禁用'
-Playing Next Video: '将播放下一视频'
-Playing Previous Video: '将播放上一视频'
-Canceled next video autoplay: '取消的自动播放下一视频'
-'The playlist has ended. Enable loop to continue playing': '播放列表已结束。 允许循环播放以继续播放'
+Local API Error (Click to copy): "本地API错误（点击复制）"
+Invidious API Error (Click to copy): "Invidious API错误（点击复制）"
+Falling back to Invidious API: "回退到Invidious API"
+Falling back to Local API: "回退到本地API"
+Loop is now disabled: "循环播放现在被禁用"
+Loop is now enabled: "循环播放现在被允许"
+Shuffle is now disabled: "随机播放现在被禁用"
+Shuffle is now enabled: "随机播放现在被禁用"
+Playing Next Video: "将播放下一视频"
+Playing Previous Video: "将播放上一视频"
+Canceled next video autoplay: "取消的自动播放下一视频"
+"The playlist has ended. Enable loop to continue playing": "播放列表已结束。 允许循环播放以继续播放"
 
-Yes: '是'
-No: '否'
+Yes: "是"
+No: "否"
 Locale Name: 简体中文
 Profile:
-  '{profile} is now the active profile': '{profile}现在是使用中的配置文件'
+  "{profile} is now the active profile": "{profile}现在是使用中的配置文件"
   Removed {profile} from your profiles: 已从您的配置文件移除{profile}
   Your default profile has been set to {profile}: 您的默认配置文件已设定为{profile}
   Your default profile has been changed to your primary profile: 您的默认配置文件已变为您的主配置文件
@@ -928,9 +932,8 @@ Profile:
   Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: 您确定您想删除选择的频道？ 这不会从其他配置文件中删除频道。
   Add Selected To Profile: 添加选择的到配置文件
   Delete Selected: 删除选择的
-  '{number} selected': '{number}选择的'
-  ? This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.
-  : 这是您的主配置文件。 您确定您想删除选择的频道？ 相同的频道中任何找到的配置文件会被删除。
+  "{number} selected": "{number}选择的"
+  This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.: 这是您的主配置文件。 您确定您想删除选择的频道？ 相同的频道中任何找到的配置文件会被删除。
   No channel(s) have been selected: 无频道已选择
   Select None: 全不选
   Select All: 全选
@@ -1014,8 +1017,8 @@ Clipboard:
   Cannot access clipboard without a secure connection: 没有安全连接无法访问剪贴板
 Chapters:
   Chapters: 章节
-  'Chapters list visible, current chapter: {chapterName}': 章节列表可见，当前章节：{chapterName}
-  'Chapters list hidden, current chapter: {chapterName}': 章节列表隐藏，当前章节：{chapterName}
+  "Chapters list visible, current chapter: {chapterName}": 章节列表可见，当前章节：{chapterName}
+  "Chapters list hidden, current chapter: {chapterName}": 章节列表隐藏，当前章节：{chapterName}
   Key Moments: 关键时刻
 Preferences: 选项
 Ok: 好
@@ -1023,7 +1026,7 @@ Hashtag:
   Hashtag: 话题标签
   This hashtag does not currently have any videos: 此话题标签下当前没有任何短视频
 Go to page: 转到页{page}
-Channel Hidden: '{channel} 频道已添加到频道过滤器'
+Channel Hidden: "{channel} 频道已添加到频道过滤器"
 Channel Unhidden: 从频道过滤器删除了{channel} 频道
 Tag already exists: '"{tagName}" 标签已存在'
 Trimmed input must be at least N characters long: 缩减输入的长度需至少为 1 个字符 | 缩减输入的长度需至少为 {length} 个字符
@@ -1032,10 +1035,10 @@ Age Restricted:
   This video is age restricted: 此视频有年龄限制
   This channel is age restricted: 此频道有年龄限制
 checkmark: ✓
-Display Label: '{label}: {value}'
+Display Label: "{label}: {value}"
 Moments Ago: 片刻前
 Feed:
-  Feed Last Updated: '{feedName} 上次更新: {date}'
+  Feed Last Updated: "{feedName} 上次更新: {date}"
   Refresh Feed: 刷新 {subscriptionName}
 Yes, Open Link: 是，打开链接
 Cancel: 取消
@@ -1062,12 +1065,12 @@ Keys:
   enter: Enter
   shift: Shift
   plus: +
-KeyboardShortcutTemplate: '{label} ({shortcut})'
+KeyboardShortcutTemplate: "{label} ({shortcut})"
 shortcutJoinOperator: +
 Right-click or hold to see history: 右键单击或静止不动查看历史记录
 Autoplay Interruption Timer: 由于 {autoplayInterruptionIntervalHours} 小时不活跃，自动播放被取消
 Description:
-  Expand Description: '...更多'
+  Expand Description: "...更多"
   Collapse Description: 显示较少
 KeyboardShortcutPrompt:
   Keyboard Shortcuts: 键盘快捷键

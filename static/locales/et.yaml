@@ -1,38 +1,38 @@
 # Put the name of your locale in the same language
-Locale Name: 'eesti keel'
+Locale Name: "eesti keel"
 
 # Webkit Menu Bar
-File: 'Fail'
-Quit: 'Välju'
-Edit: 'Muuda'
-Undo: 'Võta tagasi'
-Redo: 'Tee uuesti'
-Cut: 'Lõika'
-Copy: 'Kopeeri'
-Paste: 'Aseta'
-Delete: 'Kustuta'
-Select all: 'Vali kõik'
-Reload: 'Laadi uuesti'
-Force Reload: 'Sunni uuesti laadima'
-Toggle Developer Tools: 'Lülita arendustööriistad sisse/välja'
-Actual size: 'Tegelik suurus'
-Zoom in: 'Suurenda'
-Zoom out: 'Suumi välja'
-Toggle fullscreen: 'Lülita täisekraan sisse/välja'
-Window: 'Aken'
-Minimize: 'Vähenda'
-Close: 'Sulge'
-Back: 'Tagasi'
-Forward: 'Edasi'
+File: "Fail"
+Quit: "Välju"
+Edit: "Muuda"
+Undo: "Võta tagasi"
+Redo: "Tee uuesti"
+Cut: "Lõika"
+Copy: "Kopeeri"
+Paste: "Aseta"
+Delete: "Kustuta"
+Select all: "Vali kõik"
+Reload: "Laadi uuesti"
+Force Reload: "Sunni uuesti laadima"
+Toggle Developer Tools: "Lülita arendustööriistad sisse/välja"
+Actual size: "Tegelik suurus"
+Zoom in: "Suurenda"
+Zoom out: "Suumi välja"
+Toggle fullscreen: "Lülita täisekraan sisse/välja"
+Window: "Aken"
+Minimize: "Vähenda"
+Close: "Sulge"
+Back: "Tagasi"
+Forward: "Edasi"
 
 # Global
 # Anything shared among components / views should be put here
 Global:
-  Videos: 'Videod'
+  Videos: "Videod"
   Shorts: Lühivideod
   Live: Otse
   Posts: Postitused
-  Sort By: 'Järjestus'
+  Sort By: "Järjestus"
 
   Counts:
     Video Count: 1 video | {count} videot
@@ -42,52 +42,53 @@ Global:
     Watching Count: 1 vaatamas | {count} vaatamas
     Like Count: 1 meeldimine | {count} meeldimist
     Comment Count: 1 kommentaar | {count} kommentaari
-Version {versionNumber} is now available!  Click for more details: 'Versioon {versionNumber} in nüüd saadaval! Lisateavet leiad siit'
-Download From Site: 'Laadi veebisaidist alla'
-A new blog is now available, {blogTitle}. Click to view more: 'Uus blogiartikkel on saadaval. Loe siit {blogTitle}'
+Version {versionNumber} is now available!  Click for more details: "Versioon {versionNumber} in nüüd saadaval! Lisateavet leiad siit"
+Download From Site: "Laadi veebisaidist alla"
+A new blog is now available, {blogTitle}. Click to view more: "Uus blogiartikkel on saadaval. Loe siit {blogTitle}"
 
 # Search Bar
-Search / Go to URL: 'Otsi aadressi või ava see'
+Search / Go to URL:
+  "Otsi aadressi või ava see"
   # In Filter Button
 Search Filters:
-  Search Filters: 'Otsingufiltrid'
+  Search Filters: "Otsingufiltrid"
   Sort By:
-    Most Relevant: 'Kõige asjakohasemad'
-    Rating: 'Hinnagud'
-    Upload Date: 'Üleslaadimise kuupäev'
-    View Count: 'Vaatamiste arv'
+    Most Relevant: "Kõige asjakohasemad"
+    Rating: "Hinnagud"
+    Upload Date: "Üleslaadimise kuupäev"
+    View Count: "Vaatamiste arv"
   Time:
-    Time: 'Aeg'
-    Any Time: 'Millal iganes'
-    Last Hour: 'Viimase tunni kestel'
-    Today: 'Täna'
-    This Week: 'Sel nädalal'
-    This Month: 'Sel kuul'
-    This Year: 'Sel aastal'
+    Time: "Aeg"
+    Any Time: "Millal iganes"
+    Last Hour: "Viimase tunni kestel"
+    Today: "Täna"
+    This Week: "Sel nädalal"
+    This Month: "Sel kuul"
+    This Year: "Sel aastal"
   Type:
-    Type: 'Tüüp'
-    All Types: 'Kõik tüübid'
-    Videos: 'Videod'
-    Channels: 'Kanalid'
+    Type: "Tüüp"
+    All Types: "Kõik tüübid"
+    Videos: "Videod"
+    Channels: "Kanalid"
     #& Playlists
     Movies: Filmid
   Duration:
-    Duration: 'Kestus'
-    All Durations: 'Kõik kestused'
-    Short (< 4 minutes): 'Lühikesed (alla 4 minuti)'
-    Long (> 20 minutes): 'Pikad (üle 20 minuti)'
-  # On Search Page
+    Duration: "Kestus"
+    All Durations: "Kõik kestused"
+    Short (< 4 minutes): "Lühikesed (alla 4 minuti)"
+    Long (> 20 minutes): "Pikad (üle 20 minuti)"
+    # On Search Page
     Medium (4 - 20 minutes): Keskmine (4 - 20 minutit)
-  Search Results: 'Otsingutulemused'
-  Fetching results. Please wait: 'Laadin tulemusi. Palun oota üks hetk'
-  Fetch more results: 'Laadi veel andmeid'
-# Sidebar
+  Search Results: "Otsingutulemused"
+  Fetching results. Please wait: "Laadin tulemusi. Palun oota üks hetk"
+  Fetch more results: "Laadi veel andmeid"
+  # Sidebar
   There are no more results for this search: Sellel otsingul pole rohkem vastuseid
   Features:
     Creative Commons: Litsentseeritud Creative Commonsi alusel
     3D: 3D-sisu
-    HD: 'Kõrgresolutsiooniga video: HD'
-    4K: 'Kõrgresolutsiooniga video: 4K'
+    HD: "Kõrgresolutsiooniga video: HD"
+    4K: "Kõrgresolutsiooniga video: 4K"
     360 Video: 360 Video
     HDR: HDR-video
     Features: Videote omadused
@@ -97,9 +98,9 @@ Search Filters:
     VR180: VR180-video
   Clear Filters: Eemalda filtrid
 Subscriptions:
-    # On Subscriptions Page
-  Subscriptions: 'Tellimused'
-  'Your Subscription list is currently empty. Start adding subscriptions to see them here.': 'Sinu tellimuste loend on hetkel tühi. Kui sa soovid importida oma tellimusi, siis ava seadistustest „Andmehaldus“ ja vali „Impordi tellimused“, aga samuti võid kanaleid lihtsalt otsida ning seejärel tellida.'
+  # On Subscriptions Page
+  Subscriptions: "Tellimused"
+  "Your Subscription list is currently empty. Start adding subscriptions to see them here.": "Sinu tellimuste loend on hetkel tühi. Kui sa soovid importida oma tellimusi, siis ava seadistustest „Andmehaldus“ ja vali „Impordi tellimused“, aga samuti võid kanaleid lihtsalt otsida ning seejärel tellida."
   Load More Videos: Laadi veel videosid
   This profile has a large number of subscriptions. Forcing RSS to avoid rate limiting: Sellel profiilil on väga palju tellimusi. Vältimaks serveripoolseid piiranguid teeme RSS-voo päringud harvemini
   Error Channels: Vigadega kanalid
@@ -110,16 +111,16 @@ Subscriptions:
   Load More Posts: Lisa järgmised postitused
   Empty Posts: Sinu tellitud kanalites hetkel pole ühtegi postitust.
 Trending:
-  Trending: 'Populaarsust koguvad videod'
+  Trending: "Populaarsust koguvad videod"
   Trending Tabs: Populaarsust koguvad kaardid
   Movies: Filmid
   Gaming: Arvutimängud
   Music: Muusika
   Default: Vaikimisi
-Most Popular: 'Populaarseimad'
-Playlists: 'Esitusloendid'
+Most Popular: "Populaarseimad"
+Playlists: "Esitusloendid"
 User Playlists:
-  Your Playlists: 'Sinu esitusloendid'
+  Your Playlists: "Sinu esitusloendid"
   Search bar placeholder: Otsi esindusloendeid
   Empty Search Message: Selles esitusloendis pole sinu otsingule vastavaid videosid
   You have no playlists. Click on the create new playlist button to create a new one.: Sul pole esitusloendeid. Uue esitusloendi loomiseks vajuta nuppu „Uus esitusloend“.
@@ -145,11 +146,11 @@ User Playlists:
       "{videoCount} video(s) added to 1 playlist": 1 video on lisatud 1'te esitusloendisse | {videoCount} videot on lisatud 1'te esitusloendisse
       You haven't selected any playlist yet.: Sa pole veel ühtegi esitusloendit valinud.
     Select a playlist to add your N videos to: Vali esitusloend, kuhu soovid oma video lisada | Vali esitusloend, kuhu soovid oma {videoCount} videot lisada
-    N playlists selected: '{playlistCount} valitud'
+    N playlists selected: "{playlistCount} valitud"
     Added {count} Times: Juba lisatud {count} kord(a)
     "{videoCount}/{totalVideoCount} Videos Will Be Added": Lisame {videoCount}/{totalVideoCount} videot
     Allow Adding Duplicate Video(s): Luba topeltvideo(te) lisamist
-    "{videoCount}/{totalVideoCount} Videos Already Added": '{videoCount}/{totalVideoCount} videot on juba lisatud'
+    "{videoCount}/{totalVideoCount} Videos Already Added": "{videoCount}/{totalVideoCount} videot on juba lisatud"
   SinglePlaylistView:
     Toast:
       There were no videos to remove.: Ei leidnud ühtegi videot, mida saaks eemaldada.
@@ -165,7 +166,7 @@ User Playlists:
       There was a problem with removing this video: Video eemaldamisel tekkis viga
       "{videoCount} video(s) have been removed": 1 video on eemaldatud | {videoCount} videot on eemaldatud
       This video cannot be moved down.: Seda videot ei saa allapoole liigutada.
-      This playlist is now used for quick bookmark instead of {oldPlaylistName}. Click here to undo: '{oldPlaylistName} asemel on nüüd see esitusloend kasutusel kiirjärjehoidjate jaoks. Selle otsuse tühistamiseks klõpsi siin'
+      This playlist is now used for quick bookmark instead of {oldPlaylistName}. Click here to undo: "{oldPlaylistName} asemel on nüüd see esitusloend kasutusel kiirjärjehoidjate jaoks. Selle otsuse tühistamiseks klõpsi siin"
       This playlist is now used for quick bookmark: See esitusloend on kasutusel kiirjärjehoidjate jaoks
       Reverted to use {oldPlaylistName} for quick bookmark: Võtsime {oldPlaylistName} uuesti kasutusele kiirjärjehoidjate jaoks
       This playlist is already being used for quick bookmark.: See esitusloend juba on kasutusel kiirjärjehoidjate jaoks.
@@ -200,12 +201,12 @@ User Playlists:
   Are you sure you want to remove {playlistItemCount} watched videos from this playlist? This cannot be undone: Kas sa oled kindel, et soovid sellest esitusloendist eemaldada 1 vaadatud video? Seda tegevust ei saa tagasi pöörata. | Kas sa oled kindel, et soovid sellest esitusloendist eemaldada {playlistItemCount} vaadatud videot? Seda tegevust ei saa tagasi pöörata.
   Export Playlist: Ekspordi see esitusloend
   The playlist has been successfully exported: Esitusloendi eksportimine õnnestus
-  TotalTimePlaylist: 'Kestus kokku: {duration}'
+  TotalTimePlaylist: "Kestus kokku: {duration}"
 History:
   # On History Page
-  History: 'Ajalugu'
-  Watch History: 'Vaatamiste ajalugu'
-  Your history list is currently empty.: 'Sinu ajalugu on hetkel tühi.'
+  History: "Ajalugu"
+  Watch History: "Vaatamiste ajalugu"
+  Your history list is currently empty.: "Sinu ajalugu on hetkel tühi."
   Search bar placeholder: Otsi ajaloost
   Empty Search Message: Sinu ajaloos pole sinu otsingule vastavaid videosid
   Case Sensitive Search: Tõstutundlik otsing
@@ -213,33 +214,34 @@ History:
   DateNewestHistory: Esmalt hiljemvaadatu
 Settings:
   # On Settings Page
-  Settings: 'Seadistused'
+  Settings: "Seadistused"
   General Settings:
-    General Settings: 'Üldist'
-    Check for Updates: 'Kontrolli uuendusi'
-    Check for Latest Blog Posts: 'Vaata viimaseid blogipostitusi'
-    Fallback to Non-Preferred Backend on Failure: 'Luba vigade korral kasutada teist taustateenust'
-    Enable Search Suggestions: 'Kasuta otsingusoovitusi'
-    Default Landing Page: 'Vaikimisi avaleht'
-    Locale Preference: 'Lokaadi eelistus'
+    General Settings: "Üldist"
+    Check for Updates: "Kontrolli uuendusi"
+    Check for Latest Blog Posts: "Vaata viimaseid blogipostitusi"
+    Fallback to Non-Preferred Backend on Failure: "Luba vigade korral kasutada teist taustateenust"
+    Enable Search Suggestions: "Kasuta otsingusoovitusi"
+    Default Landing Page: "Vaikimisi avaleht"
+    Locale Preference: "Lokaadi eelistus"
     Preferred API Backend:
-      Preferred API Backend: 'Eelistatud taustateenuste API'
-      Local API: 'API kohalikus arvutis'
-      Invidious API: 'API Invidious''e veebirakenduses'
+      Preferred API Backend: "Eelistatud taustateenuste API"
+      Local API: "API kohalikus arvutis"
+      Invidious API: "API Invidious'e veebirakenduses"
     Video View Type:
-      Video View Type: 'Kasutatav videote vaade'
-      Grid: 'Ruudustik'
-      List: 'Loend'
+      Video View Type: "Kasutatav videote vaade"
+      Grid: "Ruudustik"
+      List: "Loend"
     Thumbnail Preference:
-      Thumbnail Preference: 'Pisipiltide eelistus'
-      Default: 'Vaikimisi'
-      Beginning: 'Alguses'
-      Middle: 'Keskel'
-      End: 'Lõpus'
+      Thumbnail Preference: "Pisipiltide eelistus"
+      Default: "Vaikimisi"
+      Beginning: "Alguses"
+      Middle: "Keskel"
+      End: "Lõpus"
       Hidden: Peidetud
       Blur: Hägusta pildid
-    Region for Trending: 'Mis geograafia alusel tuvastame hetkel menukad ehk populaarsust koguvad videod'
-        #! List countries
+    Region for Trending:
+      "Mis geograafia alusel tuvastame hetkel menukad ehk populaarsust koguvad videod"
+      #! List countries
     System Default: Arvuti vaikeseadistused
     View all Invidious instance information: Vaata kõike teavet kasutatava Invidious'e veebirakenduse kohta
     Clear Default Instance: Eemalda vaikimisi teenus
@@ -258,14 +260,14 @@ Settings:
       Tooltip: Laadi järgmised lehed ja kommentaarid automaatselt.
     Open Deep Links In New Window: Ava FreeTube'ile antud võrguaadressid uues aknas
   Theme Settings:
-    Theme Settings: 'Kujundus'
-    Match Top Bar with Main Color: 'Kasuta ülaribal põhivärvi'
+    Theme Settings: "Kujundus"
+    Match Top Bar with Main Color: "Kasuta ülaribal põhivärvi"
     Base Theme:
-      Base Theme: 'Põhiteema'
-      Black: 'Must'
-      Dark: 'Tume'
-      Light: 'Hele'
-      Dracula: 'Dracula'
+      Base Theme: "Põhiteema"
+      Black: "Must"
+      Dark: "Tume"
+      Light: "Hele"
+      Dracula: "Dracula"
       System Default: Süsteemi vaikeseadistus
       Catppuccin Mocha: Catppuccin Mocha
       Pastel Pink: Pastelne roosa
@@ -283,30 +285,30 @@ Settings:
       Everforest Light Medium: Keskmine ja hele alatine mets (Everforest Light Medium)
       Everforest Dark Medium: Keskmine ja tume alatine mets (Everforest Dark Medium)
     Main Color Theme:
-      Main Color Theme: 'Põhiline värviteema'
-      Red: 'Punane'
-      Pink: 'Roosa'
-      Purple: 'Purpurpunane'
-      Deep Purple: 'Sügavpurpurpunane'
-      Indigo: 'Indigosinine'
-      Blue: 'Sinine'
-      Light Blue: 'Helesinine'
-      Cyan: 'Rohekassinine'
-      Teal: 'Sinakasroheline'
-      Green: 'Roheline'
-      Light Green: 'Heleroheline'
-      Lime: 'Kollakasroheline'
-      Yellow: 'Kollane'
-      Amber: 'Merevaigukollane'
-      Orange: 'Oranž'
-      Deep Orange: 'Sügavoranž'
-      Dracula Cyan: 'Dracula rohekassinine'
-      Dracula Green: 'Dracula roheline'
-      Dracula Orange: 'Dracula oranž'
-      Dracula Pink: 'Dracula roosa'
-      Dracula Purple: 'Dracula purpurpunane'
-      Dracula Red: 'Dracula punane'
-      Dracula Yellow: 'Dracula kollane'
+      Main Color Theme: "Põhiline värviteema"
+      Red: "Punane"
+      Pink: "Roosa"
+      Purple: "Purpurpunane"
+      Deep Purple: "Sügavpurpurpunane"
+      Indigo: "Indigosinine"
+      Blue: "Sinine"
+      Light Blue: "Helesinine"
+      Cyan: "Rohekassinine"
+      Teal: "Sinakasroheline"
+      Green: "Roheline"
+      Light Green: "Heleroheline"
+      Lime: "Kollakasroheline"
+      Yellow: "Kollane"
+      Amber: "Merevaigukollane"
+      Orange: "Oranž"
+      Deep Orange: "Sügavoranž"
+      Dracula Cyan: "Dracula rohekassinine"
+      Dracula Green: "Dracula roheline"
+      Dracula Orange: "Dracula oranž"
+      Dracula Pink: "Dracula roosa"
+      Dracula Purple: "Dracula purpurpunane"
+      Dracula Red: "Dracula punane"
+      Dracula Yellow: "Dracula kollane"
       Catppuccin Mocha Blue: Catppuccin Mocha Sinine
       Catppuccin Mocha Maroon: Catppuccin Mocha Kastanipunane
       Catppuccin Mocha Pink: Catppuccin Mocha Roosa
@@ -367,40 +369,41 @@ Settings:
       Everforest Light Blue: Helesinine alatine mets (Everforest Light Blue)
       Everforest Dark Purple: Tume purpurpunane alatine mets (Everforest Dark Purple)
       Everforest Dark Aqua: Tume veesinine alatine mets (Everforest Dark Aqua)
-    Secondary Color Theme: 'Värvide alamteema'
-        #* Main Color Theme
+    Secondary Color Theme:
+      "Värvide alamteema"
+      #* Main Color Theme
     UI Scale: Kasutajaliidese suurus
     Disable Smooth Scrolling: Ära kasuta sujuvat kerimist
     Expand Side Bar by Default: Vaikimisi näita külgriba laiana
     Hide Side Bar Labels: Peida külgriba sildid
     Hide FreeTube Header Logo: Peida FreeTube'i päise logo
   Player Settings:
-    Player Settings: 'Meediamängija'
-    Play Next Video: 'Esita soovitatud videoid automaatselt'
-    Turn on Subtitles by Default: 'Vaikimisi näita subtiitreid'
-    Autoplay Videos: 'Alusta videote esitust automaatselt'
-    Proxy Videos Through Invidious: 'Puhverda videosid Invidious''e veebiteenuse kaudu'
-    Autoplay Playlists: 'Mängi esitusloendi videoid automaatselt'
-    Enable Theatre Mode by Default: 'Vaikimisi kasuta teatrivaadet (laia vaadet)'
-    Default Volume: 'Vaikimisi helivaljus'
-    Default Playback Rate: 'Vaikimisi videoesituse kiirus'
+    Player Settings: "Meediamängija"
+    Play Next Video: "Esita soovitatud videoid automaatselt"
+    Turn on Subtitles by Default: "Vaikimisi näita subtiitreid"
+    Autoplay Videos: "Alusta videote esitust automaatselt"
+    Proxy Videos Through Invidious: "Puhverda videosid Invidious'e veebiteenuse kaudu"
+    Autoplay Playlists: "Mängi esitusloendi videoid automaatselt"
+    Enable Theatre Mode by Default: "Vaikimisi kasuta teatrivaadet (laia vaadet)"
+    Default Volume: "Vaikimisi helivaljus"
+    Default Playback Rate: "Vaikimisi videoesituse kiirus"
     Default Video Format:
-      Default Video Format: 'Vaikimisi videovorming'
-      Dash Formats: 'DASH-vormingud'
-      Legacy Formats: 'Pärandvormingud'
-      Audio Formats: 'Helivormingud'
+      Default Video Format: "Vaikimisi videovorming"
+      Dash Formats: "DASH-vormingud"
+      Legacy Formats: "Pärandvormingud"
+      Audio Formats: "Helivormingud"
     Default Quality:
-      Default Quality: 'Vaikimisi videokvaliteet'
-      Auto: 'Vali automaatselt'
-      144p: '144p'
-      240p: '240p'
-      360p: '360p'
-      480p: '480p'
-      720p: '720p'
-      1080p: '1080p'
-      1440p: '1440p'
-      4k: '4k'
-      8k: '8k'
+      Default Quality: "Vaikimisi videokvaliteet"
+      Auto: "Vali automaatselt"
+      144p: "144p"
+      240p: "240p"
+      360p: "360p"
+      480p: "480p"
+      720p: "720p"
+      1080p: "1080p"
+      1440p: "1440p"
+      4k: "4k"
+      8k: "8k"
     Next Video Interval: Viivituse taimer järgmise video esitamisel
     Display Play Button In Video Player: Kuva videomängijas esitamise nuppu
     Scroll Volume Over Video Player: Muuda helivaljust videovaate kohal kerides
@@ -430,17 +433,17 @@ Settings:
       Default Viewing Mode: Vaikimisi vaade
       Picture in Picture: Pilt pildis vaade
   Privacy Settings:
-    Privacy Settings: 'Privaatsus'
-    Remember History: 'Jäta vaatamiste ajalugu meelde'
-    Save Watched Progress: 'Salvesta vaatamise järg'
-    Clear Search Cache: 'Kustuta otsingute ajalugu'
-    Are you sure you want to clear out your search cache?: 'Kas sa oled kindel, et soovid kustutada sinu otsingute ajaloo?'
-    Search cache has been cleared: 'Otsingute ajalugu on nüüd kustutatud'
-    Remove Watch History: 'Kustuta vaatamiste ajalugu'
-    Are you sure you want to remove your entire watch history?: 'Kas sa oled kindel, et soovid kustutada kogu sinu vaatamiste ajaloo?'
-    Watch history has been cleared: 'Vaatamiste ajalugu on nüüd kustutatud'
-    Remove All Subscriptions / Profiles: 'Kustuta kõik tellimused / profiilid'
-    Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.: 'Kas sa oled kindel, et soovid kustutada kõik tellimused/profiilid? Seda tegevust ei saa tagasi pöörata.'
+    Privacy Settings: "Privaatsus"
+    Remember History: "Jäta vaatamiste ajalugu meelde"
+    Save Watched Progress: "Salvesta vaatamise järg"
+    Clear Search Cache: "Kustuta otsingute ajalugu"
+    Are you sure you want to clear out your search cache?: "Kas sa oled kindel, et soovid kustutada sinu otsingute ajaloo?"
+    Search cache has been cleared: "Otsingute ajalugu on nüüd kustutatud"
+    Remove Watch History: "Kustuta vaatamiste ajalugu"
+    Are you sure you want to remove your entire watch history?: "Kas sa oled kindel, et soovid kustutada kogu sinu vaatamiste ajaloo?"
+    Watch history has been cleared: "Vaatamiste ajalugu on nüüd kustutatud"
+    Remove All Subscriptions / Profiles: "Kustuta kõik tellimused / profiilid"
+    Are you sure you want to remove all subscriptions and profiles?  This cannot be undone.: "Kas sa oled kindel, et soovid kustutada kõik tellimused/profiilid? Seda tegevust ei saa tagasi pöörata."
     Save Watched Videos With Last Viewed Playlist: Salvesta vaadatud videod viimati vaadatud videote esitusloendisse
     All playlists have been removed: Kõik esitusloendid on eemaldatud
     Remove All Playlists: Eemalda kõik esitusloendid
@@ -456,36 +459,36 @@ Settings:
         Never: Mitte kunagi
       Tooltip: Automaatne = Kui video lõppes või tekkis viga (nt tehnilise piirangu või vaatamissessiooni aegumisel), siis salvesta. Poolautomaatne = Sama, nagu automaatne, välja arvatud videovaatest väljumisel ning lisaks saad käsitsi salvestamiseks kasutada videoesitaja all asuvat nuppu „Salvesta vaatamise järg“.
   Subscription Settings:
-    Subscription Settings: 'Tellimused'
-    Fetch Feeds from RSS: 'Laadi RSS-uudisvood'
+    Subscription Settings: "Tellimused"
+    Fetch Feeds from RSS: "Laadi RSS-uudisvood"
     Fetch Automatically: Laadi tellimuste voog automaatselt
     Confirm Before Unsubscribing: Väldi ekslikku ja juhuslikku tellimusest loobumist
     To: Kuni
-    'Limit the number of videos displayed for each channel': Piira igas kanalis näidatavate videote arvu
+    "Limit the number of videos displayed for each channel": Piira igas kanalis näidatavate videote arvu
   Data Settings:
-    Data Settings: 'Andmehaldus'
-    Select Export Type: 'Vali eksporditava faili vorming'
-    Import Subscriptions: 'Impordi tellimused'
-    Export Subscriptions: 'Ekspordi tellimused'
-    Export FreeTube: 'Ekspordi FreeTube vormingus'
-    Export YouTube: 'Ekspordi YouTube vormingus'
-    Export NewPipe: 'Ekspordi NewPipe vormingus'
-    Import History: 'Impordi ajalugu'
-    Export History: 'Ekspordi ajalugu'
-    Profile object has insufficient data, skipping item: 'Osal profiilis pole piisavalt andmeid ja selle jätan vahele'
-    All subscriptions and profiles have been successfully imported: 'Kõikide tellimuste ja profiilide import õnnestus'
-    All subscriptions have been successfully imported: 'Kõikide tellimuste import õnnestus'
-    Invalid subscriptions file: 'Vigane tellimuste fail'
-    This might take a while, please wait: 'Nüüd võib natuke aega kuluda, palun oota'
-    Invalid history file: 'Vigane ajaloofail'
-    Subscriptions have been successfully exported: 'Tellimuste eksportimine õnnestus'
-    History object has insufficient data, skipping item: 'Jätan vahele puuduliku ajalookirje importimise'
-    All watched history has been successfully imported: 'Kogu vaatamiste ajalugu on edukalt imporditud'
-    All watched history has been successfully exported: 'Kogu vaatamiste ajalugu on edukalt eksporditud'
-    Unable to read file: 'Faili lugemine ei õnnestu'
-    Unable to write file: 'Faili kirjutamine ei õnnestu'
-    Unknown data key: 'Tundmatu andmevõti'
-    How do I import my subscriptions?: 'Kuidas ma saan oma tellimusi importida?'
+    Data Settings: "Andmehaldus"
+    Select Export Type: "Vali eksporditava faili vorming"
+    Import Subscriptions: "Impordi tellimused"
+    Export Subscriptions: "Ekspordi tellimused"
+    Export FreeTube: "Ekspordi FreeTube vormingus"
+    Export YouTube: "Ekspordi YouTube vormingus"
+    Export NewPipe: "Ekspordi NewPipe vormingus"
+    Import History: "Impordi ajalugu"
+    Export History: "Ekspordi ajalugu"
+    Profile object has insufficient data, skipping item: "Osal profiilis pole piisavalt andmeid ja selle jätan vahele"
+    All subscriptions and profiles have been successfully imported: "Kõikide tellimuste ja profiilide import õnnestus"
+    All subscriptions have been successfully imported: "Kõikide tellimuste import õnnestus"
+    Invalid subscriptions file: "Vigane tellimuste fail"
+    This might take a while, please wait: "Nüüd võib natuke aega kuluda, palun oota"
+    Invalid history file: "Vigane ajaloofail"
+    Subscriptions have been successfully exported: "Tellimuste eksportimine õnnestus"
+    History object has insufficient data, skipping item: "Jätan vahele puuduliku ajalookirje importimise"
+    All watched history has been successfully imported: "Kogu vaatamiste ajalugu on edukalt imporditud"
+    All watched history has been successfully exported: "Kogu vaatamiste ajalugu on edukalt eksporditud"
+    Unable to read file: "Faili lugemine ei õnnestu"
+    Unable to write file: "Faili kirjutamine ei õnnestu"
+    Unknown data key: "Tundmatu andmevõti"
+    How do I import my subscriptions?: "Kuidas ma saan oma tellimusi importida?"
     Manage Subscriptions: Halda tellimusi
     Export Playlists: Ekspordi esitusloendeid
     All playlists has been successfully imported: Kõikide esitusloendite import õnnestus
@@ -514,7 +517,7 @@ Settings:
     Hide Comments: Peida kommentaarid
     Hide Live Streams: Peida otseülekanded
     Hide Sharing Actions: Peida jagamisega seotud toimingud
-    Hide Videos on Watch: 'Vaatamisel peida videod'
+    Hide Videos on Watch: "Vaatamisel peida videod"
     Hide Upcoming Premieres: Peida tulevased esilinastused
     Hide Chapters: Peida peatükid
     Hide Channels: Peida kanalites leiduvad videod
@@ -564,7 +567,7 @@ Settings:
   The app needs to restart for changes to take effect. Restart and apply change?: See rakendus vajab muudatuste jõustamiseks uuesti käivitamist. Kas teeme seda nüüd?
   SponsorBlock Settings:
     Notify when sponsor segment is skipped: Anna teada, kui toetajate vaade jääb vahele
-    'SponsorBlock API Url (Default is https://sponsor.ajay.app)': Sponsorite blokeerija API URL (vaikimisi https://sponsor.ajay.app)
+    "SponsorBlock API Url (Default is https://sponsor.ajay.app)": Sponsorite blokeerija API URL (vaikimisi https://sponsor.ajay.app)
     Enable SponsorBlock: Kasuta sponsorite blokeerijat
     SponsorBlock Settings: Sponsorite blokeerija
     Skip Options:
@@ -576,7 +579,7 @@ Settings:
     Category Color: Kategooria värv
     UseDeArrowTitles: Laadi video pealkirjad DeArrow teenusest
     UseDeArrowThumbnails: Pisipiltide jaoks kasuta DeArrow teenust
-    'DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)': DeArrow pisipiltide loomise teenuse API url (Vaikimisi on see https://dearrow-thumb.ajay.app)
+    "DeArrow Thumbnail Generator API Url (Default is https://dearrow-thumb.ajay.app)": DeArrow pisipiltide loomise teenuse API url (Vaikimisi on see https://dearrow-thumb.ajay.app)
   External Player Settings:
     External Player: Väline meediamängija
     External Player Settings: Väline meediamängija
@@ -616,7 +619,7 @@ Settings:
   Return to Settings Menu: Tagasi seadistuste menüü juurde
 About:
   #On About page
-  About: 'Teave'
+  About: "Teave"
   #& About
   Email: E-post
   Donate: Toeta meid
@@ -644,39 +647,38 @@ About:
   Licensed under the: Avaldatud ja litsentseeritud
   AGPLv3: AGPLv3 alusel
 Profile:
-  Profile Select: 'Vali profiil'
-  All Channels: 'Kõik kanalid'
-  Profile Manager: 'Profiilihaldur'
-  Create New Profile: 'Loo uus profiil'
-  Edit Profile: 'Muuda profiili'
-  Color Picker: 'Vali värv'
-  Custom Color: 'Vali täpne värv'
-  Profile Preview: 'Profiili eelvaade'
-  Create Profile: 'Loo profiil'
-  Update Profile: 'Uuenda profiili'
-  Make Default Profile: 'Määra vaikimisi profiiliks'
-  Delete Profile: 'Kustuta profiil'
-  Are you sure you want to delete this profile?: 'Kas sa kindlasti soovid selle profiili kustutada?'
-  All subscriptions will also be deleted.: 'Samaga kustutame ka kõik tellimused.'
-  Your profile name cannot be empty: 'Profiilil peab olema nimi'
-  Profile has been created: 'Profiili loomine õnnestus'
-  Profile has been updated: 'Profiili uuendamine õnnestus'
-  Your default profile has been set to {profile}: 'Määrasin {profile} sinu vaikimisi profiiliks'
-  Removed {profile} from your profiles: 'Kustutasin {profile} sinu profiilide loendist'
-  Your default profile has been changed to your primary profile: 'Muutsin sinu esmase profiili vaikimisi kasutatavaks profiiliks'
-  '{profile} is now the active profile': '{profile} on nüüd kasutusel olev profiil'
-  Subscription List: 'Tellimuste loend'
-  Other Channels: 'Muud kanalid'
-  '{number} selected': '{number} on valitud'
-  Select All: 'Vali kõik'
-  Select None: 'Ära vali mitte midagi'
-  Delete Selected: 'Kustuta valik'
-  Add Selected To Profile: 'Lisa valik profiilile'
-  No channel(s) have been selected: 'Sa pole kanaleid valinud'
-  ? This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.
-  : 'See on sinu algne profiil. Kas sa kindlasti soovid kustutada valitud kanalid? Me kustutame nad sel juhul ka kõikidest profiilidest.'
-  Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: 'Kas sa kindlasti soovid kustutada valitud kanalid? Sellega me ei kustuta neid teistest profiilidest.'
-#On Channel Page
+  Profile Select: "Vali profiil"
+  All Channels: "Kõik kanalid"
+  Profile Manager: "Profiilihaldur"
+  Create New Profile: "Loo uus profiil"
+  Edit Profile: "Muuda profiili"
+  Color Picker: "Vali värv"
+  Custom Color: "Vali täpne värv"
+  Profile Preview: "Profiili eelvaade"
+  Create Profile: "Loo profiil"
+  Update Profile: "Uuenda profiili"
+  Make Default Profile: "Määra vaikimisi profiiliks"
+  Delete Profile: "Kustuta profiil"
+  Are you sure you want to delete this profile?: "Kas sa kindlasti soovid selle profiili kustutada?"
+  All subscriptions will also be deleted.: "Samaga kustutame ka kõik tellimused."
+  Your profile name cannot be empty: "Profiilil peab olema nimi"
+  Profile has been created: "Profiili loomine õnnestus"
+  Profile has been updated: "Profiili uuendamine õnnestus"
+  Your default profile has been set to {profile}: "Määrasin {profile} sinu vaikimisi profiiliks"
+  Removed {profile} from your profiles: "Kustutasin {profile} sinu profiilide loendist"
+  Your default profile has been changed to your primary profile: "Muutsin sinu esmase profiili vaikimisi kasutatavaks profiiliks"
+  "{profile} is now the active profile": "{profile} on nüüd kasutusel olev profiil"
+  Subscription List: "Tellimuste loend"
+  Other Channels: "Muud kanalid"
+  "{number} selected": "{number} on valitud"
+  Select All: "Vali kõik"
+  Select None: "Ära vali mitte midagi"
+  Delete Selected: "Kustuta valik"
+  Add Selected To Profile: "Lisa valik profiilile"
+  No channel(s) have been selected: "Sa pole kanaleid valinud"
+  This is your primary profile.  Are you sure you want to delete the selected channels?  The same channels will be deleted in any profile they are found in.: "See on sinu algne profiil. Kas sa kindlasti soovid kustutada valitud kanalid? Me kustutame nad sel juhul ka kõikidest profiilidest."
+  Are you sure you want to delete the selected channels?  This will not delete the channel from any other profile.: "Kas sa kindlasti soovid kustutada valitud kanalid? Sellega me ei kustuta neid teistest profiilidest."
+  #On Channel Page
   Profile Filter: Sirvi profiile
   Profile Settings: Profiil
   Toggle Profile List: Lülita profiilide loend sisse/välja
@@ -686,31 +688,31 @@ Profile:
   Open Profile Dropdown: Ava profiili rippmenüü
   Close Profile Dropdown: Sulge profiili rippmenüü
 Channel:
-  Subscribe: 'Telli'
-  Unsubscribe: 'Lõpeta tellimus'
-  Channel has been removed from your subscriptions: 'Kustutasin kanali sinu tellimustest'
-  Removed subscription from {count} other channel(s): 'Kustutasin tellimuse ka {count}''st muust kanalist'
-  Added channel to your subscriptions: 'Lisasin kanali sinu tellimuste hulka'
-  Search Channel: 'Otsi kanalit'
-  Your search results have returned 0 results: 'Otsingul on 0 tulemust'
+  Subscribe: "Telli"
+  Unsubscribe: "Lõpeta tellimus"
+  Channel has been removed from your subscriptions: "Kustutasin kanali sinu tellimustest"
+  Removed subscription from {count} other channel(s): "Kustutasin tellimuse ka {count}'st muust kanalist"
+  Added channel to your subscriptions: "Lisasin kanali sinu tellimuste hulka"
+  Search Channel: "Otsi kanalit"
+  Your search results have returned 0 results: "Otsingul on 0 tulemust"
   Videos:
-    Videos: 'Videod'
-    This channel does not currently have any videos: 'Sellel kanalik pole hetkel ühtegi videot'
+    Videos: "Videod"
+    This channel does not currently have any videos: "Sellel kanalik pole hetkel ühtegi videot"
     Sort Types:
-      Newest: 'Uusimad'
-      Oldest: 'Vanimad'
-      Most Popular: 'Kõike populaarsemad'
+      Newest: "Uusimad"
+      Oldest: "Vanimad"
+      Most Popular: "Kõike populaarsemad"
   Playlists:
-    Playlists: 'Esitusloendid'
-    This channel does not currently have any playlists: 'Sellel kanalil pole hetkel ühtegi esitusloendit'
+    Playlists: "Esitusloendid"
+    This channel does not currently have any playlists: "Sellel kanalil pole hetkel ühtegi esitusloendit"
     Sort Types:
-      Last Video Added: 'Viimati lisatud video'
-      Newest: 'Uusimad'
-      Oldest: 'Vanimad'
+      Last Video Added: "Viimati lisatud video"
+      Newest: "Uusimad"
+      Oldest: "Vanimad"
   About:
-    About: 'Kanali teave'
-    Channel Description: 'Kanali kirjeldus'
-    Featured Channels: 'Soovitatud kanalid'
+    About: "Kanali teave"
+    Channel Description: "Kanali kirjeldus"
+    Featured Channels: "Soovitatud kanalid"
     Details: Üksikasjad
     Location: Asukoht
     Tags:
@@ -728,7 +730,7 @@ Channel:
     This channel currently does not have any posts: Sellel kanalil pole hetkel postitusi
     Reveal Answers: Näita vastuseid
     Hide Answers: Peida vastused
-    votes: '{votes} häält'
+    votes: "{votes} häält"
     Video hidden by FreeTube: FreeTube'i poolt peidetud video
     View Full Post: Vaata kogu postitust
     Viewing Posts Only Supported By Invidious: Postituste vaatamine toimib vaid Invidiouse liidestusega. Ilma selleta saad lugeda sisu, mida näed kanali kogukonna vaatest.
@@ -747,37 +749,37 @@ Channel:
     Courses: Kursused
     This channel does not currently have any courses: Sellel kanalil pole hetkel kursuseid
 Video:
-  Mark As Watched: 'Märgi vaadatuks'
-  Remove From History: 'Kustuta ajaloost'
-  Video has been marked as watched: 'Video on märgitud vaadatuks'
-  Video has been removed from your history: 'Video on kustutatud sinu vaatamiste ajaloost'
-  Open in YouTube: 'Ava YouTube''is'
-  Copy YouTube Link: 'Kopeeri YouTube''i link'
-  Open YouTube Embedded Player: 'Ava YouTube''i lõimitud meediamängija'
-  Copy YouTube Embedded Player Link: 'Kopeeri YouTube''i lõimitud meediamängija link'
-  Open in Invidious: 'Ava Invidious''e veebirakenduses'
-  Copy Invidious Link: 'Kopeeri Invidious''e veebirakenduse link'
-  Views: 'Vaatamist'
-  Loop Playlist: 'Korda esitusloendit'
-  Shuffle Playlist: 'Sega esitusloend'
-  Reverse Playlist: 'Pööra esitusloend tagurpidi'
-  Play Next Video: 'Esita järgmist videot'
-  Play Previous Video: 'Esita eelmist videot'
-  Watched: 'Vaadatud'
-  Autoplay: 'Automaatne esitus'
-  Starting soon, please refresh the page to check again: 'Kuvamine algab varsti, vajadusel värskenda uuesti kontrollimiseks lehte'
+  Mark As Watched: "Märgi vaadatuks"
+  Remove From History: "Kustuta ajaloost"
+  Video has been marked as watched: "Video on märgitud vaadatuks"
+  Video has been removed from your history: "Video on kustutatud sinu vaatamiste ajaloost"
+  Open in YouTube: "Ava YouTube'is"
+  Copy YouTube Link: "Kopeeri YouTube'i link"
+  Open YouTube Embedded Player: "Ava YouTube'i lõimitud meediamängija"
+  Copy YouTube Embedded Player Link: "Kopeeri YouTube'i lõimitud meediamängija link"
+  Open in Invidious: "Ava Invidious'e veebirakenduses"
+  Copy Invidious Link: "Kopeeri Invidious'e veebirakenduse link"
+  Views: "Vaatamist"
+  Loop Playlist: "Korda esitusloendit"
+  Shuffle Playlist: "Sega esitusloend"
+  Reverse Playlist: "Pööra esitusloend tagurpidi"
+  Play Next Video: "Esita järgmist videot"
+  Play Previous Video: "Esita eelmist videot"
+  Watched: "Vaadatud"
+  Autoplay: "Automaatne esitus"
+  Starting soon, please refresh the page to check again: "Kuvamine algab varsti, vajadusel värskenda uuesti kontrollimiseks lehte"
   # As in a Live Video
-  Live: 'Otse eetris'
-  Live Now: 'Hetkel otseeetris'
-  Live Chat: 'Vestlus reaalajas'
-  Enable Live Chat: 'Luba reaalajas vestlust'
-  Live Chat is currently not supported in this build.: 'Reaalajas vestlus ei ole selles versioonis toetatud.'
-  Live chat is enabled. Chat messages will appear here once sent.: 'Reaalajas vestlus on kasutusel. Sõnumid on nähtaval kohe pärast saatmist.'
-  'Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.': 'Kui kasutad Invidious''e veebiteenuse-põhist API''t, siis reaalajas vestlus ei ole toetatud. Selleks on vajalik otseliidestus YouTube''ga.'
+  Live: "Otse eetris"
+  Live Now: "Hetkel otseeetris"
+  Live Chat: "Vestlus reaalajas"
+  Enable Live Chat: "Luba reaalajas vestlust"
+  Live Chat is currently not supported in this build.: "Reaalajas vestlus ei ole selles versioonis toetatud."
+  Live chat is enabled. Chat messages will appear here once sent.: "Reaalajas vestlus on kasutusel. Sõnumid on nähtaval kohe pärast saatmist."
+  "Live Chat is currently not supported with the Invidious API. A direct connection to YouTube is required.": "Kui kasutad Invidious'e veebiteenuse-põhist API't, siis reaalajas vestlus ei ole toetatud. Selleks on vajalik otseliidestus YouTube'ga."
   Published:
     In less than a minute: Vähem kui minuti pärast
-  Published on: 'Avaldatud'
-#& Videos
+  Published on: "Avaldatud"
+  #& Videos
   Copy Invidious Channel Link: Kopeeri kanali link Invidious'e veebirakenduses
   Open Channel in Invidious: Ava kanal Invidious'e veebirakenduses
   Copy YouTube Channel Link: Kopeeri YouTube'i kanali link
@@ -798,9 +800,10 @@ Video:
     outro: Lõputiitrid
     sponsor: Sponsor
     filler: Täitevideo
+    hook: Hook
     recap: Kokkuvõte
   External Player:
-    UnsupportedActionTemplate: 'Rakenduses {externalPlayer} puudub tugi: {action}'
+    UnsupportedActionTemplate: "Rakenduses {externalPlayer} puudub tugi: {action}"
     OpeningTemplate: Avan {videoOrPlaylist} {externalPlayer} rakendusega...
     playlist: esitusloend
     video: video
@@ -817,7 +820,7 @@ Video:
   Show Super Chat Comment: Näita Super Chat'i kommentaare
   Scroll to Bottom: Keri alla
   Upcoming: Tulemas
-  'Live Chat is unavailable for this stream. It may have been disabled by the uploader.': Otsevestlus pole selle videovoo puhul saadaval. Võib-olla on üleslaadija vestluse keelanud.
+  "Live Chat is unavailable for this stream. It may have been disabled by the uploader.": Otsevestlus pole selle videovoo puhul saadaval. Võib-olla on üleslaadija vestluse keelanud.
   Unhide Channel: Näita kanalit
   Hide Channel: Peida kanal
   More Options: Veel valikuid
@@ -829,21 +832,21 @@ Video:
     Take Screenshot: Tee ekraanitõmmis
     Show Stats: Näita statistikat
     Stats:
-      Video ID: 'Video tunnus: {videoId}'
-      Media Formats: 'Meediavormingud: {formats}'
-      Bitrate: 'Bitikiirus: {bitrate} kbps'
-      Volume: 'Valjus: {volumePercentage}%'
-      Bandwidth: 'Ribalaius: {bandwidth} kbps'
-      Buffered: 'Puhverdatud: {bufferedPercentage}%'
-      CodecAudio: 'Koodek: {audioCodec} ({audioItag})'
-      CodecsVideoAudio: 'Koodekid: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})'
-      CodecsVideoAudioNoItags: 'Koodekid: {videoCodec} / {audioCodec}'
+      Video ID: "Video tunnus: {videoId}"
+      Media Formats: "Meediavormingud: {formats}"
+      Bitrate: "Bitikiirus: {bitrate} kbps"
+      Volume: "Valjus: {volumePercentage}%"
+      Bandwidth: "Ribalaius: {bandwidth} kbps"
+      Buffered: "Puhverdatud: {bufferedPercentage}%"
+      CodecAudio: "Koodek: {audioCodec} ({audioItag})"
+      CodecsVideoAudio: "Koodekid: {videoCodec} ({videoItag}) / {audioCodec} ({audioItag})"
+      CodecsVideoAudioNoItags: "Koodekid: {videoCodec} / {audioCodec}"
       Stats: Statistika
-      Resolution: 'Mõõdud ja kaadrisagedus: {width}x{height}@{frameRate}'
-      Player Dimensions: 'Meediamängija mõõdud: {width}x{height}'
-      Dropped Frames / Total Frames: 'Vahelejäetud kaadreid: {droppedFrames} / Kaadreid kokku: {totalFrames}'
+      Resolution: "Mõõdud ja kaadrisagedus: {width}x{height}@{frameRate}"
+      Player Dimensions: "Meediamängija mõõdud: {width}x{height}"
+      Dropped Frames / Total Frames: "Vahelejäetud kaadreid: {droppedFrames} / Kaadreid kokku: {totalFrames}"
     Skipped segment: Vahelejäetud {segmentCategory} segment
-    TranslatedCaptionTemplate: '{language} (algne keel „{originalLanguage}“)'
+    TranslatedCaptionTemplate: "{language} (algne keel „{originalLanguage}“)"
     Exit Full Window: Välju täisekraanivaatest
     Hide Stats: Peida statistika
     Playback will resume automatically when your connection comes back: Taasesitus jätkub automaatselt niipea, kui sinu seadme võrguühendus taastub.
@@ -858,17 +861,17 @@ Video:
     Show Original Details: Näita algseid üksikasju
     Show Modified Details: Näita muudetud üksikasju
   DRMProtected: Kuna vajalikud on suletud lähtekoodil põhinevad komponendid, siis DRMiga kaitstud videoid FreeTube esitada ei saa. Kui soovid seda videot vaadata, siis tee seda otse YouTube'i saidis kasutades DRMi-suutlikku brauserit.
-#& Playlists
+  #& Playlists
   Save Watched Progress: Salvesta vaatamise järg
   Watched Progress Saved: Vaatamise järg on salvestatud
 Playlist:
   #& About
-  View Full Playlist: 'Näita kogu esitusloendit'
-  Last Updated On: 'Viimati uuendatud'
+  View Full Playlist: "Näita kogu esitusloendit"
+  Last Updated On: "Viimati uuendatud"
 
-# On Video Watch Page
-#* Published
-#& Views
+  # On Video Watch Page
+  #* Published
+  #& Views
   Playlist: Esitusloend
   Sort By:
     Custom: Kohandatud
@@ -883,43 +886,43 @@ Playlist:
     PublishedOldest: Esmalt varaseimalt avaldatu
     PublishedNewest: Esmalt viimatiavaldatu
 Change Format:
-  Change Media Formats: 'Muuda videovorminguid'
-  Use Dash Formats: 'Kasuta DASH-vorminguid'
-  Use Legacy Formats: 'Kasuta pärandvorminguid'
-  Use Audio Formats: 'Kasuta helivorminguid'
-  Dash formats are not available for this video: 'DASH-vormingud ei ole selle video jaoks saadaval'
-  Audio formats are not available for this video: 'Helivormingud ei ole selle video jaoks saadaval'
+  Change Media Formats: "Muuda videovorminguid"
+  Use Dash Formats: "Kasuta DASH-vorminguid"
+  Use Legacy Formats: "Kasuta pärandvorminguid"
+  Use Audio Formats: "Kasuta helivorminguid"
+  Dash formats are not available for this video: "DASH-vormingud ei ole selle video jaoks saadaval"
+  Audio formats are not available for this video: "Helivormingud ei ole selle video jaoks saadaval"
   Legacy formats are not available for this video: Pärandvormingud pole selle video jaoks saadaval
 Share:
-  Share Video: 'Jaga videot'
-  Share Playlist: 'Jaga esitusloendit'
-  Include Timestamp: 'Lisa ajale järjehoidja'
-  Copy Link: 'Kopeeri link'
-  Open Link: 'Ava link'
-  Copy Embed: 'Kopeeri lõiming'
-  Open Embed: 'Ava lõiming'
+  Share Video: "Jaga videot"
+  Share Playlist: "Jaga esitusloendit"
+  Include Timestamp: "Lisa ajale järjehoidja"
+  Copy Link: "Kopeeri link"
+  Open Link: "Ava link"
+  Copy Embed: "Kopeeri lõiming"
+  Open Embed: "Ava lõiming"
   # On Click
-  Invidious URL copied to clipboard: 'Kopeerisin Invidious''e API aadressi lõikelauale'
-  Invidious Embed URL copied to clipboard: 'Kopeerisin Invidious''e API aadressi lõikelauale'
-  YouTube URL copied to clipboard: 'Kopeerisin YouTube''i aadressi lõikelauale'
-  YouTube Embed URL copied to clipboard: 'Kopeerisin YouTube''i lõimingu aadressi lõikelauale'
+  Invidious URL copied to clipboard: "Kopeerisin Invidious'e API aadressi lõikelauale"
+  Invidious Embed URL copied to clipboard: "Kopeerisin Invidious'e API aadressi lõikelauale"
+  YouTube URL copied to clipboard: "Kopeerisin YouTube'i aadressi lõikelauale"
+  YouTube Embed URL copied to clipboard: "Kopeerisin YouTube'i lõimingu aadressi lõikelauale"
   YouTube Channel URL copied to clipboard: Kopeerisin YouTube'i kanali aadressi lõikelauale
   Invidious Channel URL copied to clipboard: Kopeerisin kanali aadressi Invidious'e API'st lõikelauale
   Share Channel: Jaga kanalit
-Mini Player: 'Kompaktne vaade'
+Mini Player: "Kompaktne vaade"
 Comments:
-  Comments: 'Kommentaarid'
-  Click to View Comments: 'Kommentaaride vaatamiseks klõpsi'
-  Getting comment replies, please wait: 'Laadin kommentaari vastuseid, palun oota'
-  There are no more comments for this video: 'Sellel videol ei ole rohkem kommentaare'
-  Hide Comments: 'Peida kommentaarid'
+  Comments: "Kommentaarid"
+  Click to View Comments: "Kommentaaride vaatamiseks klõpsi"
+  Getting comment replies, please wait: "Laadin kommentaari vastuseid, palun oota"
+  There are no more comments for this video: "Sellel videol ei ole rohkem kommentaare"
+  Hide Comments: "Peida kommentaarid"
   # Context: View 10 Replies, View 1 Reply
-  View: 'Näita'
-  Hide: 'Peida'
-  Replies: 'vastust'
-  Reply: 'vastus'
-  There are no comments available for this video: 'Seda videot pole veel kommenteeritud'
-  Load More Comments: 'Laadi veel kommentaare'
+  View: "Näita"
+  Hide: "Peida"
+  Replies: "vastust"
+  Reply: "vastus"
+  There are no comments available for this video: "Seda videot pole veel kommenteeritud"
+  Load More Comments: "Laadi veel kommentaare"
   Newest first: Uuemad esimesena
   Top comments: Parimad esimesena
   Show More Replies: Näita järgmisi vastuseid
@@ -931,26 +934,26 @@ Comments:
   View {replyCount} replies: Näita {replyCount} vastust
   Subscribed: Tellitud
   There are no comments available for this post: Sellel postitusel pole ühtegi kommentaari
-Up Next: 'Järgmisena'
+Up Next: "Järgmisena"
 
 # Toast Messages
-Local API Error (Click to copy): 'Kohaliku API viga (kopeerimiseks klõpsi)'
-Invidious API Error (Click to copy): 'Invidious''e API viga (kopeerimiseks klõpsi)'
-Falling back to Invidious API: 'Varuvariandina kasutan Invidious''e API''t'
-Falling back to Local API: 'Varuvariandina kasutan kohalikku API''t'
-This video is unavailable because of missing formats. This can happen due to country unavailability.: 'Kuna vajalikke vorminguid ei leidu, siis see video pole saadaval. Niisugune viga võib juhtuda ka maapiirangute tõttu.'
-Loop is now disabled: 'Esituse kordamine ei ole nüüd kasutusel'
-Loop is now enabled: 'Esituse kordamine on nüüd kasutusel'
-Shuffle is now disabled: 'Juhuslik esitus ei ole nüüd kasutusel'
-Shuffle is now enabled: 'Juhuslik esitus on nüüd kasutusel'
-The playlist has been reversed: 'Esitusloendi järjekord on nüüd teistpidi'
-Playing Next Video: 'Esitan järgmist videot'
-Playing Previous Video: 'Esitan eelmist videot'
-Canceled next video autoplay: 'Tühistasin järgmise video automaatse esituse'
-'The playlist has ended. Enable loop to continue playing': 'Esitusloend on läbi. Esituse jätkamiseks luba lugude kordamine'
+Local API Error (Click to copy): "Kohaliku API viga (kopeerimiseks klõpsi)"
+Invidious API Error (Click to copy): "Invidious'e API viga (kopeerimiseks klõpsi)"
+Falling back to Invidious API: "Varuvariandina kasutan Invidious'e API't"
+Falling back to Local API: "Varuvariandina kasutan kohalikku API't"
+This video is unavailable because of missing formats. This can happen due to country unavailability.: "Kuna vajalikke vorminguid ei leidu, siis see video pole saadaval. Niisugune viga võib juhtuda ka maapiirangute tõttu."
+Loop is now disabled: "Esituse kordamine ei ole nüüd kasutusel"
+Loop is now enabled: "Esituse kordamine on nüüd kasutusel"
+Shuffle is now disabled: "Juhuslik esitus ei ole nüüd kasutusel"
+Shuffle is now enabled: "Juhuslik esitus on nüüd kasutusel"
+The playlist has been reversed: "Esitusloendi järjekord on nüüd teistpidi"
+Playing Next Video: "Esitan järgmist videot"
+Playing Previous Video: "Esitan eelmist videot"
+Canceled next video autoplay: "Tühistasin järgmise video automaatse esituse"
+"The playlist has ended. Enable loop to continue playing": "Esitusloend on läbi. Esituse jätkamiseks luba lugude kordamine"
 
-Yes: 'Jah'
-No: 'Ei'
+Yes: "Jah"
+No: "Ei"
 More: Veel
 Open New Window: Ava uus aken
 Unknown YouTube url type, cannot be opened in app: Tundmatu YouTube'i urli tüüp, mida ei saa rakenduses avada
@@ -1014,17 +1017,17 @@ Clipboard:
   Cannot access clipboard without a secure connection: Ilma turvalise ühenduseta ei pääse ligi lõikelauale
 Chapters:
   Chapters: Peatükid
-  'Chapters list visible, current chapter: {chapterName}': 'Peatükkide loend on nähtav, praegune peatükk: {chapterName}'
-  'Chapters list hidden, current chapter: {chapterName}': 'Peatükkide loend on peidetud, praegune peatükk: {chapterName}'
+  "Chapters list visible, current chapter: {chapterName}": "Peatükkide loend on nähtav, praegune peatükk: {chapterName}"
+  "Chapters list hidden, current chapter: {chapterName}": "Peatükkide loend on peidetud, praegune peatükk: {chapterName}"
   Key Moments: Olulised hetked
 Ok: Sobib
 Preferences: Eelistused
 Hashtag:
   Hashtag: Teemaviide
   This hashtag does not currently have any videos: Selle teemaviite ehk haaksõna alusel ei leidu hetkel ühtegi videot
-Channel Hidden: '{channel} on lisatud kanalite filtrisse'
-Go to page: 'Ava leht: {page}'
-Channel Unhidden: '{channel} on eemaldatud kanalite filtrist'
+Channel Hidden: "{channel} on lisatud kanalite filtrisse"
+Go to page: "Ava leht: {page}"
+Channel Unhidden: "{channel} on eemaldatud kanalite filtrist"
 Tag already exists: Silt „{tagName}“ on juba olemas
 Trimmed input must be at least N characters long: Kärbitud sisend peab olema vähemalt 1 tähemärgi pikkune | Kärbitud sisend peab olema vähemalt {length} tähemärgi pikkune
 Age Restricted:
@@ -1032,9 +1035,9 @@ Age Restricted:
   This video is age restricted: Video vaatamisel on vanusepiirang
 Close Banner: Sulge rekaampilt
 checkmark: ✓
-Display Label: '{label}: {value}'
+Display Label: "{label}: {value}"
 Feed:
-  Feed Last Updated: 'Tellimustevoo „{feedName}“ viimane uuendus: {date}'
+  Feed Last Updated: "Tellimustevoo „{feedName}“ viimane uuendus: {date}"
   Refresh Feed: Uuenda {subscriptionName} andmed
 Moments Ago: hetk tagasi
 Yes, Restart: Jah, käivita uuesti
@@ -1053,7 +1056,7 @@ Search Listing:
     VR180: VR180
     360 Video: 360°
 shortcutJoinOperator: +
-KeyboardShortcutTemplate: '{label} ({shortcut})'
+KeyboardShortcutTemplate: "{label} ({shortcut})"
 Keys:
   arrowup: Nool üles
   alt: Alt
@@ -1067,17 +1070,17 @@ Keys:
 Right-click or hold to see history: Ajaloo nägemiseks klõpsa parema hiireklahviga ja hoia klahvi all
 Autoplay Interruption Timer: Automaatne esitamine katkes peale {autoplayInterruptionIntervalHours} tundi jõudeolekut
 Description:
-  Expand Description: '...vaata lisaks'
+  Expand Description: "...vaata lisaks"
   Collapse Description: Näita vähem
 KeyboardShortcutPrompt:
   Keyboard Shortcuts: Klaviatuuri kiirklahvid
   Sections:
     Video:
-      General: 'Video: Üldine'
-      Playback: 'Video: taasesitus'
+      General: "Video: Üldine"
+      Playback: "Video: taasesitus"
     App:
-      Situational: 'Rakendus: Olukorrateadlik'
-      General: 'Rakendus: Üldine'
+      Situational: "Rakendus: Olukorrateadlik"
+      General: "Rakendus: Üldine"
   Show Keyboard Shortcuts: Näita kiirklahve
   History Backward: Tagasi ühe lehe võrra
   History Forward: Edasi ühe lehe võrra

@@ -440,6 +440,9 @@ export default defineComponent({
           case 'filler':
             sponsorVal = store.getters.getSponsorBlockFiller
             break
+          case 'hook':
+            sponsorVal = store.getters.getSponsorBlockHook
+            break
         }
 
         if (sponsorVal.skip !== 'doNothing') {
